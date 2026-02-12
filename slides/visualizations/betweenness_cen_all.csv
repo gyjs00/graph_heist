@@ -1,0 +1,6063 @@
+﻿station,betweenness
+"""Cuzorn""",48.0
+"""Gamarde-les-Bains""",520.0
+"""Vars""",NaN
+"""Monte-Carlo-Country-Club""",NaN
+"""La Boussac""",472.0
+"""La Pauline-Hyères""",NaN
+"""Le Tréport-Mers""",0.0
+"""Le Méridien""",NaN
+"""Buno-Gironville""",NaN
+"""Muret""",NaN
+"""St-Christoly-de-Blaye""",0.0
+"""Servon-Tanis""",616.0
+"""Noyant-Méon""",NaN
+"""Paimboeuf""",0.0
+"""Serves-sur-Rhône-Erome""",NaN
+"""Chantenay-St-Imbert""",NaN
+"""St-Clair-les-Roches""",NaN
+"""La Grave-d'Ambarès-Gare-Inférieure""",NaN
+"""Civaux""",24.0
+"""Vallois""",24.0
+"""Punerot""",185.0
+"""Paris-Bercy""",NaN
+"""St-Cergues-les-Voirons""",NaN
+"""Fougeray-Langon""",24.0
+"""Breteuil-Embranchement""",NaN
+"""St-Brice-sur-Vienne""",1296.0
+"""Schalbach""",1.0
+"""Bouy""",6.0
+"""Vrigne-Meuse""",96.0
+"""Méréville""",NaN
+"""Blanc-Misseron""",0.0
+"""Verneuil-sur-Serre""",3.0
+"""Nogent-sur-Marne""",NaN
+"""Munster-Badischhof""",10.000000000000002
+"""Plancoët""",66.0
+"""St-Léon-sur-l'Isle""",200.0
+"""Argagnon""",NaN
+"""Salindres""",0.0
+"""St-Symphorien (Deux-Sèvres)""",NaN
+"""Robiac""",10.0
+"""Marcelcave""",NaN
+"""Neufchâteau""",437.0
+"""Mulhouse-Ville""",NaN
+"""Flies""",NaN
+"""Joncherey""",NaN
+"""Rosières""",NaN
+"""Roye-sur-Matz""",0.0
+"""Aubigny-au-Bac""",NaN
+"""Bessé-sur-Braye""",NaN
+"""St-Front-sur-Lémance""",55.0
+"""Luc""",1128.0
+"""St-Jean-et-St-Paul""",481.0
+"""Caudiès""",266.0
+"""Giroux""",119.0
+"""Ablon""",NaN
+"""Amagne-Village""",510.0
+"""Hasenrain""",NaN
+"""Adamswiller""",570.0
+"""Saverne""",NaN
+"""Ampèrevielle""",NaN
+"""Nogent-le-Rotrou""",NaN
+"""Sathonay-Rillieux""",NaN
+"""Vaires-Torcy""",NaN
+"""Conteville""",NaN
+"""La Crau""",NaN
+"""Cazoules""",NaN
+"""St-Georges-de-la-Rivière""",16.0
+"""St-Flour-Chaudes-Aigues""",96.0
+"""Bretigny-Norges""",NaN
+"""Lamotte-Brebière""",NaN
+"""Garabit""",184.0
+"""Angers-St-Laud""",NaN
+"""St-Jacut""",130.0
+"""St-Laurent-du-Var""",NaN
+"""Pont-du-Château (FRET)""",NaN
+"""Villefranche-sur-Saône""",NaN
+"""Moyenneville""",77.0
+"""Cournonterral""",30.0
+"""Vias""",NaN
+"""Le Garric""",136.0
+"""Novéant""",256.0
+"""St-Vidal""",NaN
+"""Gruson""",NaN
+"""Porte Maillot""",NaN
+"""Loos-lez-Lille""",NaN
+"""Cerizay""",560.0
+"""Arzembouy""",6.0
+"""Ailly-sur-Noye""",NaN
+"""Cier-de-Luchon""",12.0
+"""Sauto""",NaN
+"""Poggio-Riventosa""",350.0
+"""Grattery""",NaN
+"""Oudon""",NaN
+"""Maurs""",44.0
+"""La Côte-St-André-le-Rival""",8.0
+"""St-Julien-en-Genevois""",NaN
+"""Contrexéville""",216.0
+"""Ingrandes-Mérigny""",4.0
+"""Gueures-Brachy""",120.0
+"""Mauves-Corbon""",8.0
+"""Hachette""",NaN
+"""Embrun""",72.0
+"""Hombourg-Haut""",310.0
+"""Mettray""",20.0
+"""Abbeville""",NaN
+"""Pontrieux-Halte""",NaN
+"""Mesnil-sur-Oger""",11.0
+"""Auchy-lès-Hesdin""",24.0
+"""Farschviller""",882.0
+"""St-Juéry""",0.0
+"""St-Étienne-de-Lisse""",38.0
+"""La Membrolle-sur-Choisille""",11.0
+"""Cap-d'Ail""",NaN
+"""Les Mars""",1064.0
+"""Mouzon""",544.0
+"""La Cave""",242.0
+"""St-Jory""",NaN
+"""Martigues""",42.0
+"""Monnetier-Mornex""",NaN
+"""Gammal""",38.0
+"""Les Sables-Blancs""",10.0
+"""St-Sébastien""",NaN
+"""Beuvrages""",NaN
+"""Lamativie""",16.0
+"""Bourmont""",440.0
+"""Metz-devant-les-Ponts""",555.0
+"""St-Seurin-Lijardières""",NaN
+"""Marnaval""",NaN
+"""Fontainebleau-Avon""",NaN
+"""Le Cheylas-La Buissière""",252.0
+"""Gensac-la-Pallue""",28.0
+"""Ermont-Eaubonne""",NaN
+"""Lège""",15.0
+"""Angerville""",NaN
+"""Champigneulles""",NaN
+"""Rimaucourt""",117.0
+"""Le Burg""",10.0
+"""Bénestroff""",0.0
+"""Boynes""",NaN
+"""Domgermain""",41.0
+"""St-Étienne-du-Bois""",0.0
+"""Carpiquet""",966.0
+"""Theil-Cerisiers""",NaN
+"""La Ciotat""",NaN
+"""Petite-Synthe""",NaN
+"""Villeneuve-Prairie""",NaN
+"""Aytré""",NaN
+"""Épinay-sur-Seine""",NaN
+"""Pont-Maugis""",225.0
+"""Chasseneuil-sur-Bonnieure""",575.0
+"""Aubin-St-Vaast""",30.0
+"""Barneville""",9.0
+"""Trans""",1.0
+"""Paray-le-Monial""",0.0
+"""Épehy""",NaN
+"""Caussade (Hautes-Pyrénées)""",NaN
+"""Tieffenbach-Struth""",522.0
+"""Bouglon""",3.0
+"""Airans""",NaN
+"""Cambrai""",NaN
+"""Urzy""",0.0
+"""Willerwald""",21.0
+"""St-Joseph-Le Castellas""",NaN
+"""Vaulry""",10.0
+"""Villers-sur-Thère""",NaN
+"""La Paperie""",NaN
+"""Folligny""",816.0
+"""Douzies""",NaN
+"""St-Capraise-de-Lalinde""",90.0
+"""Chaville-Rive-Gauche""",NaN
+"""Fontafie""",684.0
+"""Mesves-Bulcy""",NaN
+"""Épinay-Villetaneuse TT""",NaN
+"""Rochy-Condé""",0.0
+"""Picquigny""",NaN
+"""Larnagol-Calvignac""",NaN
+"""Cuinchy""",NaN
+"""St-Martin-d'Écublei""",NaN
+"""Ars-sur-Moselle""",372.0
+"""Brionne""",NaN
+"""Cordesse-Igornay""",0.0
+"""Pontrieux""",NaN
+"""Ste-Musse""",NaN
+"""Cépie""",116.0
+"""Dommartin-le-Franc""",15.0
+"""Err""",0.0
+"""Biarritz""",340.0
+"""Floure-Barbaira""",NaN
+"""Vallorcine""",0.0
+"""Bouleternère""",NaN
+"""St-Laurent-d'Aigouze""",10.0
+"""Grainville-la-Teinturière""",105.0
+"""Chessy""",NaN
+"""St-Mihiel""",96.0
+"""Neau""",NaN
+"""Millery-Montagny""",0.0
+"""Suresnes-Puteaux""",NaN
+"""Hargicourt-Pierrepont""",65.0
+"""Sermizelles-Vézelay""",120.0
+"""Pontcharra-sur-Breda-Allevard""",287.0
+"""St-Martin-du-Vivier""",NaN
+"""Pont-de-Chabestan""",NaN
+"""Agen""",NaN
+"""Montdidier""",0.0
+"""Jullianges""",4.0
+"""Laissac""",84.0
+"""Villemur (Haute-Garonne)""",0.0
+"""Montrond-les-Bains""",NaN
+"""Domfessel""",660.0
+"""Bitche-Camp""",702.0
+"""Vaux-sur-Seine""",NaN
+"""Marseille-St-Charles""",NaN
+"""Folembray""",NaN
+"""Crotelles""",NaN
+"""Castelnau-d'Estrétefonds""",NaN
+"""Pannecé-Riaillé""",20.0
+"""Le Vaudioux""",210.0
+"""Tucquegnieux""",0.0
+"""Colmar""",0.0
+"""Beauvais""",NaN
+"""Gisors-Boisgeloup""",NaN
+"""Septèmes""",NaN
+"""Ugine""",0.0
+"""Thennelières""",0.0
+"""Nîmes""",154.5
+"""Landos""",0.0
+"""Lambersart-Halte""",NaN
+"""Prémian""",35.0
+"""Saujon""",3.0
+"""Forges-d'Abel""",0.0
+"""Vendeuvre-Jort""",20.0
+"""Gravelines""",NaN
+"""Auriol-St-Zacharie""",2.0
+"""Fenières""",NaN
+"""Sèvres-Rive-Gauche""",NaN
+"""Matzenheim""",NaN
+"""Route-de-Launaguet""",NaN
+"""Pinède-de-la-Siagne""",NaN
+"""St-Planchers""",14.0
+"""Farebout""",NaN
+"""Péreire-Levallois""",NaN
+"""Montbrison""",NaN
+"""Oulchy-Breny""",18.0
+"""Corneville-St-Paul""",20.0
+"""Lasserre""",15.0
+"""Culoz""",0.0
+"""Guérande""",0.0
+"""Fierville-les-Parcs""",9.0
+"""Lamarche-sur-Saône""",10.0
+"""Chocques""",NaN
+"""Bénesse-Maremne""",732.0
+"""Mennevret""",0.0
+"""St-Yorre""",44.0
+"""Chepy-Valines""",NaN
+"""Nielles-lès-Blequin""",NaN
+"""Esternay""",0.0
+"""Creil""",NaN
+"""Marigny-lès-Usages""",NaN
+"""Buzy (Meuse)""",756.0
+"""Vendenheim""",NaN
+"""Voutré""",NaN
+"""Clamart""",NaN
+"""Lugny-lès-Charolles""",0.0
+"""Lalinde""",68.0
+"""Bourg-Madame""",NaN
+"""Angoulême""",NaN
+"""St-Ouen-l'Aumône-Église""",NaN
+"""Cannes-Marchandises""",NaN
+"""Fontaines-Mercurey""",NaN
+"""La Flamengrie-St-Waast""",NaN
+"""Ucciani""",198.0
+"""Meymac""",NaN
+"""La Ferté-Milon""",20.0
+"""La Baule-Escoublac""",9.0
+"""Neuilly""",522.0
+"""Verneuil-sur-Vienne""",1484.0
+"""Couliboeuf""",38.0
+"""Balsièges""",336.0
+"""St-Senoux-Pléchâtel""",30.0
+"""Sérézin-de-la-Tour""",NaN
+"""Cahors""",NaN
+"""Ceilhes-Roqueredonde""",400.0
+"""Bonnard-Bassou""",NaN
+"""Viam""",NaN
+"""Lézignan (Aude)""",NaN
+"""Vannes""",210.0
+"""Gimel""",0.0
+"""Fontaine-sur-Somme""",NaN
+"""Praye-sous-Vaudémont""",NaN
+"""St-Florent-sur-Auzonnet""",37.0
+"""Nébing""",256.0
+"""Cazères-sur-l'Adour""",NaN
+"""Vaugris""",NaN
+"""Noyal-Acigné""",NaN
+"""Bernay""",702.0
+"""Tincourt-Boucly""",NaN
+"""Avignonet""",NaN
+"""Bas-Monistrol""",NaN
+"""École-Valentin""",NaN
+"""Mainvillers""",66.0
+"""Ste-Colombe-les-Vienne-St-Romain-en-Gal""",NaN
+"""Le Lude""",0.0
+"""Parc-des-Expositions""",0.0
+"""Gan""",NaN
+"""Port-Ste-Marie""",NaN
+"""TGV Haute-Picardie""",0.0
+"""Reuilly""",NaN
+"""Les Rosiers-sur-Loire""",NaN
+"""Chamarande""",NaN
+"""Montfort-sur-Meu""",NaN
+"""Queyrac-Montalivet""",340.0
+"""Challerange""",0.0
+"""Meuse-Montigny-le-Roi""",117.0
+"""La Meilleraie (Vendée)""",473.0
+"""Stambach""",NaN
+"""Vebret""",1053.0
+"""Digne""",0.0
+"""Monceaux-le-Comte""",2.0
+"""Plestan""",NaN
+"""Laboissière-Fescamps""",NaN
+"""Portet-St-Simon""",NaN
+"""Moult-Argences""",882.0
+"""Le Mans Hôpital Université""",NaN
+"""Toirac""",NaN
+"""Genech""",NaN
+"""Ingersheim-Cité-Scolaire""",66.0
+"""Villeurbanne""",NaN
+"""Lézignan-la-Cèbe""",52.0
+"""Andelat""",49.0
+"""Mareuil-sur-Ourcq""",18.0
+"""St-Clément-des-Levées""",NaN
+"""Neuville-aux-Bois""",NaN
+"""Feurs""",NaN
+"""Diebling""",912.0
+"""La Norville-St-Germain-lès-Arpajon""",NaN
+"""Miramas""",0.0
+"""Faubourg-de-Rouvroy""",NaN
+"""Blangy-sur-Ternoise""",18.0
+"""Peyrilhac-St-Jouvent""",10.0
+"""Aix-en-Othe-Villemaur""",NaN
+"""Lagnieu""",4.0
+"""Villeneuve-lès-Maguelone""",165.0
+"""Cheval-Blanc Base-Travaux-LGV""",NaN
+"""Caffiers""",0.0
+"""Massy-TGV""",NaN
+"""Dunkerque""",NaN
+"""Martigné-Ferchaud""",NaN
+"""Montsoult-Maffliers""",NaN
+"""Magny-Blandainville""",NaN
+"""Fiac""",12.0
+"""Parcoul-Médillac""",NaN
+"""Guignicourt""",9.0
+"""Couhé-Vérac""",NaN
+"""Fiquemont""",24.0
+"""Pontgibaud""",448.0
+"""Vers-en-Montagne""",40.0
+"""Penne""",0.0
+"""Dommartin-Remiencourt""",NaN
+"""Arreau""",0.0
+"""Accous""",NaN
+"""Badan""",NaN
+"""Vénissieux-Nord""",NaN
+"""Nieuil-l'Espoir""",0.0
+"""Rémilly-St-Honoré-les-Bains""",NaN
+"""Marck""",NaN
+"""Mailly-le-Camp""",NaN
+"""Plouaret-Trégor""",NaN
+"""Ranspach""",NaN
+"""Clamecy""",NaN
+"""Tracy-Sancerre""",NaN
+"""Aigues-Mortes""",6.0
+"""La Jarne-St-Rogatien""",NaN
+"""Pompey""",NaN
+"""Magnac-Touvre""",119.0
+"""Ste-Foy-l'Argentière""",NaN
+"""Cany""",112.0
+"""Dives-Cabourg""",0.0
+"""Sommepy""",0.0
+"""Boursay-St-Agil""",NaN
+"""Le Regino""",45.0
+"""Vitry-en-Artois""",NaN
+"""Masseret""",NaN
+"""Charmont""",NaN
+"""Broons""",NaN
+"""Dainville""",NaN
+"""St-Loup-Lamairé""",NaN
+"""Beauchery""",NaN
+"""Lacq""",NaN
+"""Douvot""",NaN
+"""Escalquens""",NaN
+"""Tournemire-Roquefort""",504.0
+"""Rivarennes""",725.0
+"""Le Pouliguen""",8.0
+"""La Rue-St-Pierre""",NaN
+"""Vauchonvilliers-Maisons-des-Champs""",NaN
+"""Pessac""",1242.0
+"""Landry""",30.0
+"""Mortagne-au-Perche""",9.0
+"""Auger-St-Vincent""",2.0
+"""Senuc-Termes""",0.0
+"""Villaines-Vezot""",0.0
+"""Gazeran""",NaN
+"""Merpins""",18.0
+"""Étaples-Le Touquet""",NaN
+"""Ambrugeat""",NaN
+"""Fleure""",10.0
+"""Malemort-Lafont""",116.0
+"""Wavrin""",NaN
+"""Lentilly-Charpenay""",NaN
+"""Canaples""",NaN
+"""St-Martin-Labouval""",NaN
+"""Montbard""",NaN
+"""Pont-Petit""",NaN
+"""Manzat""",10.0
+"""Voreppe""",NaN
+"""Trucy-sur-Yonne""",NaN
+"""Fons-St-Mamert""",70.0
+"""Airvault-Gare""",NaN
+"""Bléré-la-Croix""",NaN
+"""Héming""",NaN
+"""Paris-La Villette-Hébert""",NaN
+"""Juscop""",40.0
+"""St-Éloi""",NaN
+"""Neubourg (Bas-Rhin)""",66.0
+"""Bretteville-Norrey""",990.0
+"""Monthermé""",588.0
+"""Teillé""",54.0
+"""Dugny""",225.0
+"""Le Guetin""",NaN
+"""Ambazac""",NaN
+"""La Peyratte""",12.0
+"""Cubzac-les-Ponts""",NaN
+"""Lorcy""",NaN
+"""Ancy-le-Franc""",NaN
+"""Remalard-Bellou""",0.0
+"""Banyuls-sur-Mer""",32.0
+"""Sallanches-Combloux-Megève""",NaN
+"""Pulligny-Autrey""",NaN
+"""Hochfelden""",NaN
+"""Régny""",NaN
+"""Dirol""",33.0
+"""Dancourt""",NaN
+"""Rosheim""",NaN
+"""Castelnaud-Fayrac""",4.0
+"""St-Aubin-du-Vieil-Évreux""",366.0
+"""Montmirail""",NaN
+"""Frontignan (IE)""",105.0
+"""Château-l'Évêque""",11.0
+"""St-Gaultier""",0.0
+"""Péronne-la-Chapelette""",NaN
+"""Tiercelet-Villers-la-Montagne""",0.0
+"""Quincampoix""",NaN
+"""Charroux""",2.0
+"""Diarville""",NaN
+"""Excideuil (Dordogne)""",0.0
+"""St-Fraimbault-de-Prières""",18.0
+"""Chef-du-Pont-Ste-Mère""",420.0
+"""Pexiora""",NaN
+"""Gien""",0.0
+"""Villeneuve-lès-Avignon""",NaN
+"""Thiel-sur-Acolin""",6.0
+"""Antibes""",NaN
+"""Wardrecques""",NaN
+"""Le Val-David""",310.0
+"""Val-de-Fontenay""",NaN
+"""Puget-sur-Argens""",NaN
+"""La Chapelle-sous-Chaux""",NaN
+"""Fleury-sur-Andelle""",NaN
+"""Périgueux-St-Georges""",266.0
+"""Olonne-sur-Mer""",53.0
+"""Montrelais""",NaN
+"""Montbartier""",NaN
+"""Gironcourt-Houécourt""",3.0
+"""Mont-sous-Vaudrey""",0.0
+"""Carvin""",0.0
+"""Antony""",NaN
+"""Gages""",114.0
+"""Pontfaverger""",10.0
+"""Selommes""",15.0
+"""La Garnache""",NaN
+"""Longemaison""",NaN
+"""Cintegabelle""",NaN
+"""Lavenay""",NaN
+"""Chavenon""",248.0
+"""Bucy-lès-Pierrepont""",30.0
+"""Bauvin-Provin""",NaN
+"""Groslay""",NaN
+"""Messempré""",0.0
+"""Champ-de-Mars-Tour-Eiffel""",NaN
+"""Mées""",952.0
+"""Daufage-le-Goulet""",49.0
+"""Vendranges-St-Priest""",NaN
+"""Fontenoy-sur-Moselle""",NaN
+"""Domanova-Rodes""",NaN
+"""Givors-Canal""",60.60119047619042
+"""Lunel""",62.0
+"""Strazeele""",NaN
+"""Zornhoff-Monswiller""",NaN
+"""Villiers-Vouillé""",0.0
+"""Martignat""",378.0
+"""La Boissière""",0.0
+"""Chacé-Varrains""",NaN
+"""Chèvremont""",NaN
+"""Forcelles-St-Gorgon""",NaN
+"""Rivière""",912.0
+"""La Ville-aux-Dames""",NaN
+"""Ranchot""",NaN
+"""La Rochelle-Champs-de-Mars""",NaN
+"""Coutras""",NaN
+"""Avrechy""",NaN
+"""Mende""",301.0
+"""Iwuy""",NaN
+"""Puybrun""",24.0
+"""St-Pons (Hérault)""",27.0
+"""Les Trillers""",648.0
+"""Monnerville""",NaN
+"""Villaines""",NaN
+"""Rochefort-sur-Nenon""",0.0
+"""Étival-Clairefontaine""",16.0
+"""Weyersheim""",13.0
+"""Roncq""",NaN
+"""Ruillé-Poncé""",NaN
+"""Pau""",NaN
+"""St-Étienne-Pont-de-l'Âne""",NaN
+"""Issé""",NaN
+"""Quincieux""",NaN
+"""Davia""",49.0
+"""Grainville-Ymauville""",0.0
+"""Muizon""",424.0
+"""Vesoul""",NaN
+"""Barberey-St-Sulpice""",NaN
+"""Wimille-Wimereux""",0.0
+"""Dunkerque-Maritime-Mardyck""",NaN
+"""Santenay-les-Bains""",0.0
+"""Nouilhan""",NaN
+"""Lavoûte-sur-Loire""",NaN
+"""Empalot""",NaN
+"""Les Pélerins""",NaN
+"""Fondettes-St-Cyr""",0.0
+"""Auzits-Aussibals""",20.0
+"""Allinges-Mesinges""",NaN
+"""St-Nom-la-Bretêche-Forêt-de-Marly TT""",0.0
+"""Maisons-Alfort-Alfortville""",NaN
+"""Martel""",9.0
+"""Coligny (Marne)""",27.0
+"""Isles-Armentières""",0.0
+"""Dardilly""",NaN
+"""Vireux-Molhain""",174.0
+"""Moularès""",150.0
+"""Grandchamp""",6.0
+"""Metz-Chambière""",555.0
+"""Tournus""",NaN
+"""Mellac-Le Trévoux""",220.0
+"""Sorgues-Châteauneuf-du-Pape""",0.0
+"""Dissay""",NaN
+"""St-Victurnien""",1391.0
+"""Chamousset""",476.0
+"""Bort-les-Orgues""",968.0
+"""Ossun""",NaN
+"""Eu-la-Mouillette""",NaN
+"""Orignolles-Montguyon""",6.0
+"""Coucy-le-Château""",NaN
+"""Benfeld""",NaN
+"""Roquemaure-Tavel""",NaN
+"""Cannes-la-Bocca""",NaN
+"""Ludon""",1026.0
+"""Champ-du-Chêne""",NaN
+"""Vayrac""",16.0
+"""Paris-Austerlitz-Souterrain""",NaN
+"""La Clayette-Baudemont""",NaN
+"""Pins-Justaret""",NaN
+"""Épierre-St-Léger""",380.0
+"""Pasilly""",0.0
+"""Tencin-Theys""",176.0
+"""Luçay-le-Mâle""",105.0
+"""Epernay""",NaN
+"""Magny (Aisne)""",18.0
+"""Janville""",0.0
+"""La Ferté-Imbault""",0.0
+"""Troyes""",NaN
+"""St-Just-des-Marais""",NaN
+"""Grenelle-Marchandises""",NaN
+"""Samoussy""",10.0
+"""Lus-la-Croix-Haute""",NaN
+"""St-Gilles""",72.0
+"""Grozon""",405.0
+"""Péronne-Flamicourt""",0.0
+"""Romanèche-Thorins""",NaN
+"""Neuvelle-lès-Champlitte""",8.0
+"""Bertry""",NaN
+"""Les Chères-Chasselay""",0.0
+"""Gièvres""",120.0
+"""St-Paul-de-Varax""",6.0
+"""Brion-près-Thouet""",NaN
+"""Clerval""",NaN
+"""Ervy-le-Châtel""",27.0
+"""Hermes-Berthecourt""",NaN
+"""Marmagne-sous-Creusot""",NaN
+"""Wavrans""",0.0
+"""Turckheim""",70.0
+"""Ésery-Marsinges""",NaN
+"""Roppenheim""",NaN
+"""St-Mathurin""",NaN
+"""Sernhac""",136.0
+"""Luc-Primaube""",150.0
+"""Charleville-Mézières""",748.0
+"""Gallician""",0.0
+"""St-Amand-les-Eaux""",NaN
+"""Gisors""",NaN
+"""Valmy""",256.0
+"""Le Parc-de-St-Maur""",NaN
+"""Auxerre-St-Amatre""",0.0
+"""Ainay-le-Vieil""",464.0
+"""Mortagne-sur-Sèvre""",5.0
+"""Amiens""",NaN
+"""Saint-Jean-de-Maurienne""",252.0
+"""Bouray""",NaN
+"""Auterive""",NaN
+"""Colombes""",NaN
+"""Aizenay""",NaN
+"""Montliard""",NaN
+"""Ruppes""",216.0
+"""St-Vit""",NaN
+"""Doingt""",NaN
+"""Villabé""",NaN
+"""Ardentes""",65.0
+"""Les Girarmes""",NaN
+"""Jessains""",NaN
+"""Sarreguemines-Est""",1490.0
+"""Château-Arnoux-St-Auban""",0.0
+"""Chevigny-St-Sauveur""",41.0
+"""Pouilly-sur-Serre""",16.0
+"""Vallères""",704.0
+"""Sennecey-le-Grand""",NaN
+"""La Cellette""",70.0
+"""Lamballe""",NaN
+"""Chantillac""",4.0
+"""Fère-Champenoise""",41.0
+"""Briançon""",0.0
+"""Tanlay""",NaN
+"""Brulange""",480.0
+"""Nieppe""",NaN
+"""Lurbe-St-Christau""",NaN
+"""St-Avit""",0.0
+"""Biache-St-Vaast""",NaN
+"""Sequedin""",NaN
+"""Philippsbourg""",570.0
+"""Frohmuhl""",472.0
+"""Vif""",NaN
+"""Brioude""",1260.0
+"""Fretin""",NaN
+"""Clérey-Omelmont""",NaN
+"""Marcillac""",14.0
+"""Morcourt""",NaN
+"""Walygator-Parc""",1152.0
+"""Le Chénay-Gagny""",NaN
+"""Gerzat""",330.0
+"""Wassigny""",5.0
+"""La Chapelle-de-Mareuil""",NaN
+"""Laissey""",NaN
+"""Molinges""",420.0
+"""La Plaine-Stade-de-France""",NaN
+"""Pont-d'Oye""",NaN
+"""Trie-Château""",NaN
+"""St-Paul-de-Fenouillet""",270.0
+"""Quettreville-sur-Sienne""",912.0
+"""Limeyrat""",260.0
+"""Thouron""",12.0
+"""Dontrien""",10.0
+"""Artenay""",NaN
+"""Valleroy-Moineville""",867.0
+"""Prévenchères-Gorges-du-Chassezac""",1078.0
+"""Capendu""",NaN
+"""Montebourg""",310.0
+"""Chaulnes""",NaN
+"""Quimper""",168.0
+"""Illiers-Combray""",NaN
+"""Bouvines""",NaN
+"""Domblans-Voiteur""",341.0
+"""Fontcouverte""",NaN
+"""Ternay""",NaN
+"""Donnery""",NaN
+"""Pers""",95.0
+"""Carry-le-Rouet""",30.0
+"""Bédarieux""",225.0
+"""Orgérus-Béhoust""",NaN
+"""Blies-Ebersing""",1.0
+"""Morlaix""",NaN
+"""St-Just-sur-Loire""",NaN
+"""Fraize""",0.0
+"""Montviron-Sartilly""",742.0
+"""Avoise""",NaN
+"""Moosch""",NaN
+"""Jouy""",NaN
+"""Auch""",0.0
+"""Foix""",NaN
+"""Clécy-Bourg""",12.0
+"""Montplaisir""",0.0
+"""Montendre""",NaN
+"""Servon""",NaN
+"""Passy""",NaN
+"""Enghien-les-Bains""",NaN
+"""Lunel-Viel""",79.5
+"""Moutier-Rozeille-Bourg""",42.0
+"""Fouquereuil""",NaN
+"""Monswiller""",0.0
+"""Casatorra""",15.749999999999995
+"""Antignac (Haute-Garonne)""",7.0
+"""Villers-St-Sépulcre""",NaN
+"""Cavaillon (MIN)""",NaN
+"""Bailleau-le-Pin""",NaN
+"""Noailles (Corrèze)""",NaN
+"""Attin-Garage""",10.0
+"""Le Merlerault""",NaN
+"""St-Hilaire""",NaN
+"""Viry-Châtillon""",NaN
+"""St-Mesmin-le-Vieux""",533.0
+"""Bertholène""",100.0
+"""Marsac-en-Livradois""",143.0
+"""Vourey""",NaN
+"""Achiet""",NaN
+"""Cassis""",NaN
+"""Fremifontaine""",10.0
+"""Marmagne""",NaN
+"""Niort""",NaN
+"""Le Bruel""",429.0
+"""Frenelle-la-Grande-Puzieux""",NaN
+"""Damville""",3.0
+"""Landrecies""",NaN
+"""La Bouble""",18.0
+"""Bois-Colombes""",NaN
+"""Nogent-sur-Seine""",NaN
+"""Offekerque""",NaN
+"""Beaupouyet""",116.0
+"""Mayres""",135.0
+"""Essey-et-Maizerais""",132.0
+"""St-Viaud""",3.0
+"""Deluz""",NaN
+"""Dommartin-le-St-Père""",7.0
+"""Cases-de-Pène""",270.0
+"""Bourg-St-Maurice""",0.0
+"""Pontarlier""",6.0
+"""Étigny-Véron""",NaN
+"""Jenlain""",NaN
+"""Galuzot""",30.0
+"""Roisel""",NaN
+"""Pouilly""",504.0
+"""Méry (Val-d'Oise)""",NaN
+"""Viry""",NaN
+"""Chanat""",660.0
+"""Croze""",40.0
+"""St-Patrice""",NaN
+"""Le Dramont""",NaN
+"""Spincourt""",9.0
+"""La Roche-en-Brenil""",153.0
+"""Lamure-sur-Azergues""",NaN
+"""Kédange""",40.0
+"""L'Île-Rousse""",48.0
+"""La Porcherie""",NaN
+"""Rougebarre""",NaN
+"""Clérac-Charente""",4.0
+"""Auboué""",900.0
+"""Arsonval-Jaucourt""",NaN
+"""La Rivière-de-Mansac""",162.0
+"""Montureux-lès-Baulay""",NaN
+"""St-Léger-lès-Domart""",0.0
+"""Plaisir-Grignon""",NaN
+"""Dieupentale""",NaN
+"""Frénouville-Cagny""",912.0
+"""Thiers""",NaN
+"""Landroff""",427.0
+"""St-Morel""",118.0
+"""La Jarrie""",NaN
+"""Pontivy""",0.0
+"""Albens""",NaN
+"""Besançon-Mouillère""",NaN
+"""Montmorillon""",30.0
+"""Vivonne""",NaN
+"""Lamonzie-St-Martin""",110.0
+"""Pacy-sur-Eure""",NaN
+"""Château-Gaillard""",NaN
+"""Bouère""",30.0
+"""Sembadel""",0.0
+"""Bar-le-Duc""",NaN
+"""Tugeras-Chartuzac""",NaN
+"""Chêne-Chenu""",16.0
+"""L'Hôpital (Moselle)""",192.0
+"""Glageon-Couplevoie""",NaN
+"""Estivaux""",NaN
+"""Châtillon-en-Vendelais""",6.0
+"""Guitres""",0.0
+"""Ozon-Lanespède""",NaN
+"""Nohant-Vicq""",248.0
+"""Mignaloux-Nouaillé""",0.0
+"""Montreuil-sur-Ille""",NaN
+"""Labergement-Ste-Marie""",41.0
+"""Ancy-sur-Moselle""",315.0
+"""Coudun""",0.0
+"""St-Priest-Sauret""",30.0
+"""Vertaizon""",NaN
+"""Sermaize-les-Bains""",NaN
+"""Savigny-le-Temple-Nandy""",NaN
+"""Lectoure""",16.0
+"""Bègles""",NaN
+"""Briconville""",7.0
+"""St-Hilaire-le-Petit""",12.0
+"""St-Même-les-Carrières""",28.0
+"""Connerré-Beillé""",NaN
+"""Luxé""",NaN
+"""Bréviandes""",11.0
+"""Thuès""",NaN
+"""Bogny-sur-Meuse""",624.0
+"""Mulhouse-Musées (Tram/Train)""",34.366666666666674
+"""Jarrie-Vizille""",NaN
+"""Sarcelles-St-Brice""",NaN
+"""Pyrimont-Chanay""",NaN
+"""Tourves""",25.0
+"""St-Aigulin-La Roche-Chalais""",NaN
+"""Boulange""",1.0
+"""Servoz""",NaN
+"""Blonville-sur-Mer-Benerville""",0.0
+"""St-Cyr-en-Val-La Source""",0.0
+"""Oisème""",NaN
+"""La Beaume""",NaN
+"""Limoges-Montjovis""",1664.0
+"""Meulan-Hardricourt""",NaN
+"""Foulain""",NaN
+"""Chassal""",418.0
+"""Lavans-St-Lupicin""",414.0
+"""St-Vincent-de-Tyrosse""",780.0
+"""Uzès""",105.0
+"""Quillan""",242.0
+"""Orbe""",680.0
+"""La Ménitré""",NaN
+"""Albigny-Neuville""",NaN
+"""La Vraie-Croix""",184.0
+"""Trois-Puits""",280.0
+"""Belvès""",63.0
+"""Frouard""",NaN
+"""St-Julien (Côtes-d'Armor)""",0.0
+"""Ouges""",0.0
+"""Le Nouvion-en-Thiérache""",8.0
+"""Villetrun-Coulommiers""",16.0
+"""L'Ariane""",NaN
+"""Réguisheim""",5.0
+"""Chenonceaux-Chisseaux""",NaN
+"""Conflans-Varigney""",0.0
+"""Mouthiers (Charente)""",NaN
+"""Bologne""",NaN
+"""Vivoin-Beaumont""",80.0
+"""La Chapelle-du-Chêne""",0.0
+"""Usson-St-Pal""",4.0
+"""Les Mais""",16.0
+"""Lacapelle-Viescamp""",108.0
+"""Prigonrieux-La Force""",108.0
+"""Cheilly-lès-Maranges""",NaN
+"""Fos-Graveleau""",0.0
+"""Évry-Courcouronnes""",NaN
+"""Crancey""",NaN
+"""La Flèche""",6.0
+"""Jonches""",NaN
+"""Menton""",NaN
+"""Mâlain""",NaN
+"""Bueil""",192.0
+"""Salles-Adour""",NaN
+"""Menchhoffen""",192.0
+"""Arbanats""",NaN
+"""Béthune""",NaN
+"""Thoiry""",0.0
+"""Villefrancoeur""",12.0
+"""Hombourg-Budange""",45.0
+"""Tacoignières-Richebourg""",NaN
+"""Baroncourt""",16.0
+"""Schiltigheim""",NaN
+"""Le Bois-Mouchet""",NaN
+"""Rumigny""",NaN
+"""Morvillars""",NaN
+"""Brazey-en-Morvan""",69.0
+"""La Calade-Éguilles""",NaN
+"""Sarralbe""",1.0
+"""Valmont""",85.0
+"""La Varenne-Chennevières""",NaN
+"""Villers-sur-Mer""",3.0
+"""Pavillon-lès-Grancey""",216.0
+"""Champagnac""",4.0
+"""Chaillevette""",0.0
+"""Coligny (Ain)""",80.0
+"""La Brionne""",33.0
+"""Huriel""",13.0
+"""St-Savin-de-Blaye""",0.0
+"""Vaux-sous-Aubigny""",9.0
+"""Pitegny""",NaN
+"""Brens-Virignin""",0.0
+"""Larzalier""",141.0
+"""Margut-Fromy""",561.0
+"""Le Boucau""",576.0
+"""Fitou""",90.0
+"""Braches""",56.0
+"""Mérindol""",NaN
+"""Aubreville""",480.0
+"""Lézat""",378.0
+"""Bayel""",NaN
+"""Cappelle-Huquinville""",NaN
+"""Tourcoing-les-Francs""",NaN
+"""Cormery""",533.0
+"""Pont-de-St-Cloud""",NaN
+"""Angers-Maître-École""",NaN
+"""Beauchastel""",NaN
+"""Montréal""",364.0
+"""Assat""",NaN
+"""Saussay-Écouis""",NaN
+"""Douchy""",0.0
+"""La Gélie""",15.0
+"""Florensac""",16.0
+"""Strasbourg-Neudorf""",1.6666666666666665
+"""Cloyes""",NaN
+"""St-Gérand-le-Puy-Magnet""",NaN
+"""Caudéran-Mérignac""",1176.0
+"""Pertuis""",0.0
+"""Cressat""",49.0
+"""Génolhac""",988.0
+"""Mesgrigny-Méry""",NaN
+"""Stade-de-France-St-Denis""",NaN
+"""Cagnes-sur-Mer""",0.0
+"""Cordes-Vindrac""",231.0
+"""Les Quatre-Routes""",60.0
+"""La Chapelle-St-Laurent""",0.0
+"""Villefranche-de-Lauragais""",NaN
+"""Granville""",0.0
+"""Millas""",NaN
+"""St-Riquier""",0.0
+"""Chanon""",45.0
+"""Ribeauvillé""",NaN
+"""Ludres""",NaN
+"""Craponne-sur-Arzon""",6.0
+"""Marboué""",NaN
+"""La Chapelle-Aulnay""",NaN
+"""Salles-Moussac""",NaN
+"""Hundling""",940.0
+"""Roquesérière""",87.0
+"""Chaniers""",NaN
+"""Thiaville""",24.0
+"""Grigny-Centre""",NaN
+"""La Freissinouse""",42.0
+"""Betton""",NaN
+"""Tantonville""",NaN
+"""Chattemoue""",0.0
+"""Montréjeau-Gourdan-Polignan""",NaN
+"""St-Césaire""",136.5
+"""Juziers""",NaN
+"""Couzeix-Chaptelat""",0.0
+"""Argonay""",NaN
+"""Meudon""",NaN
+"""Mesbrecourt""",9.0
+"""Paraire""",144.0
+"""Orrouy-Glaignes""",32.0
+"""St-Julien-sur-Garonne""",NaN
+"""Corbenay""",13.0
+"""Les Cauquillous""",10.0
+"""Hoenheim-Tram""",NaN
+"""Éguelshardt""",660.0
+"""Fléac-sur-Seugne""",NaN
+"""Joué-lès-Tours""",0.0
+"""Cernay""",NaN
+"""Coron-de-Méricourt""",NaN
+"""Verdun-sur-le-Doubs""",0.0
+"""Goncelin""",215.0
+"""Courcelles-le-Comte""",NaN
+"""USTARITZ-JATXOU""",18.0
+"""Montaut-Bétharram""",NaN
+"""Gargenville""",NaN
+"""Baleycourt""",580.0
+"""La Bernerie-en-Retz""",3.0
+"""Clermont-La Rotonde""",798.0
+"""Hères""",NaN
+"""La Ferrière""",NaN
+"""Colayrac""",NaN
+"""Lavilletertre""",NaN
+"""Artonges""",NaN
+"""Bourron-Marlotte-Grez""",NaN
+"""Marnay""",0.0
+"""Pruniers""",117.0
+"""Estrées-St-Denis""",72.0
+"""Civray-Ville""",0.0
+"""Kogenheim""",NaN
+"""Barbentane-Rognonas""",NaN
+"""Pourcieux""",21.0
+"""Manchecourt""",NaN
+"""Veuves-Monteaux""",NaN
+"""Montesoro""",4.321645021645021
+"""Meung-sur-Loire""",NaN
+"""Les Neyrolles""",114.0
+"""Monéteau-Gurgy""",NaN
+"""Chandieu-Toussieu""",NaN
+"""La Fère""",NaN
+"""Digoin""",6.0
+"""Lyon-St-Paul""",NaN
+"""Béning""",876.0
+"""Étrépagny""",NaN
+"""Noyant-d'Allier""",65.0
+"""Landeyrat-Marcenat""",128.0
+"""Mazamet""",20.0
+"""Mouchard""",425.0
+"""Milly-sur-Thérain""",NaN
+"""Aire-sur-la-Lys""",NaN
+"""Teillé-Mouzeil""",18.0
+"""Ste-Colombe-sur-Seine""",252.0
+"""Longages-Noé""",NaN
+"""Ste-Hélène-du-Lac""",320.0
+"""Toul""",0.0
+"""Clion-sur-Indre""",200.0
+"""Dieulouard""",NaN
+"""Romilly-sur-Seine""",NaN
+"""Penthièvre""",12.0
+"""Beaune-la-Rolande""",0.0
+"""Meysse""",NaN
+"""Marolles-en-Hurepoix""",NaN
+"""Aisey-Villars""",0.0
+"""Limoux""",162.0
+"""Le Dorat""",18.0
+"""Châteaulin""",130.0
+"""Grans""",NaN
+"""Neuilly-Porte-Maillot""",NaN
+"""Bazoches""",174.0
+"""Bordeaux-Bastide""",NaN
+"""Monestier-de-Clermont""",NaN
+"""Lorient""",238.0
+"""La Wantzenau""",NaN
+"""Belleroche-Belmont""",NaN
+"""Belvezet""",96.0
+"""Marignane""",NaN
+"""Bourganeuf""",0.0
+"""Jeugny""",35.0
+"""Saulces-Montclin""",874.0
+"""Vierzon-Ville""",NaN
+"""GR 20 Dolce-Vita""",0.0
+"""Prusly-sur-Ource""",0.0
+"""St-Marcel-lès-Valence""",0.0
+"""La Milesse-La Bazoge""",NaN
+"""Caligny""",0.0
+"""Asnières-lès-Bourges""",0.0
+"""Landas""",NaN
+"""La Haye-du-Puits""",24.0
+"""Verneuil-sur-Avre""",NaN
+"""Moulins-sur-Allier""",NaN
+"""Réhon""",6.0
+"""Léchelle (Seine-et-Marne)""",NaN
+"""Genevreuille""",NaN
+"""Samazan""",0.0
+"""Pouancé""",60.0
+"""Les Mazes-le-Crès""",184.5
+"""Fontenay-le-Vicomte""",NaN
+"""Dégagnac""",NaN
+"""Soullans""",NaN
+"""Vincennes-Fontenay""",NaN
+"""Vitry-aux-Loges""",NaN
+"""Haguenau""",0.0
+"""Marignier""",NaN
+"""Gaillefontaine""",NaN
+"""Épouville""",NaN
+"""Richwiller""",NaN
+"""Massérac""",10.0
+"""Petit-Couronne""",NaN
+"""Batilly""",67.0
+"""Lumes""",0.0
+"""La Lacque""",NaN
+"""La Bonneville-sur-Iton""",522.0
+"""Soyons""",NaN
+"""Damblain""",320.0
+"""Landivisiau""",NaN
+"""Fay-aux-Loges""",NaN
+"""Meudon-Val-Fleury""",NaN
+"""Libourne""",NaN
+"""Beaulieu-Le Coudray""",0.0
+"""Lamouilly""",525.0
+"""Moncrabeau""",16.0
+"""Vigneux-sur-Seine""",NaN
+"""Puget-Ville""",NaN
+"""Saulmory-Montigny""",456.0
+"""Orelle-Prémont""",135.0
+"""Péronville""",0.0
+"""Annemasse""",NaN
+"""Hargarten-Falck""",0.0
+"""Gretz-Armainvilliers""",NaN
+"""Gap""",52.0
+"""Argelès-Gazost""",NaN
+"""Les Saules""",NaN
+"""Parcey""",80.0
+"""Arenc-Euroméditerranée""",NaN
+"""Boulzicourt""",820.0
+"""St-Paul-lès-Romans""",NaN
+"""Préaux-Isneauville""",NaN
+"""Arfeuilles-Le Breuil""",NaN
+"""Monts""",NaN
+"""Chambéry-Poste-Bois""",551.0
+"""Mauzac""",38.0
+"""Ancerville-Guë""",NaN
+"""Essonnes-Robinson""",NaN
+"""Guerstling""",0.0
+"""Toctoucau""",1290.0
+"""St-Sulpice""",112.0
+"""Hanvec""",58.0
+"""Salles-la-Source""",0.0
+"""La Chapelle-sur-Loire""",NaN
+"""Halte de Fontanil-Lycée de Drap""",NaN
+"""St-Ouen""",NaN
+"""St-André-le-Gaz""",NaN
+"""Selles-St-Denis""",21.0
+"""Vaumoise""",0.0
+"""Laifour""",510.0
+"""Autrey-lès-Gray""",0.0
+"""La Pomme""",NaN
+"""Grand-Couronne""",NaN
+"""Peyrouton""",630.0
+"""Luttenbach-près-Munster""",10.666666666666666
+"""Chaponost""",NaN
+"""Thuret""",9.0
+"""Corrèze""",6.0
+"""Écouen-Ézanville""",NaN
+"""Valfin-lès-St-Claude""",400.0
+"""Montry-Condé""",NaN
+"""Molières-sur-Cèze""",24.0
+"""Éterpigny""",NaN
+"""Ferrières-Fontenay""",NaN
+"""Saumur""",NaN
+"""Vraincourt-Viéville""",NaN
+"""Le Cateau""",NaN
+"""Libercourt""",NaN
+"""Mittersheim""",132.0
+"""Bourg-St-Andéol""",NaN
+"""Aulnay-sous-Bois""",NaN
+"""Franconville-Plessis-Bouchard""",NaN
+"""Charmes (Haute-Marne)""",0.0
+"""Aspres-sur-Buëch""",NaN
+"""La Celle-Bruère""",360.0
+"""Ensisheim""",0.0
+"""St-Loubès""",NaN
+"""Marmande""",NaN
+"""Charleval""",NaN
+"""Montaigut""",24.0
+"""Nîmes (IE)""",172.5
+"""Quesnoy-le-Montant""",NaN
+"""Charix-Lalleyriat""",78.0
+"""Monthou-sur-Cher""",NaN
+"""Grand-Bourg""",NaN
+"""St-Rémy-les-Chevreuses""",0.0
+"""St-Ouen-l'Aumône-Liesse""",NaN
+"""Montauban-Ville-Bourbon""",NaN
+"""Roscoff""",0.0
+"""Villedieu-Chanliau""",NaN
+"""St-Pierre-en-Faucigny""",NaN
+"""Port-la-Nouvelle""",32.0
+"""St-Siméon""",NaN
+"""Les Deux Jumeaux""",72.0
+"""Lure""",NaN
+"""Rang""",NaN
+"""Baraqueville-Carcenac-Peyralès""",154.0
+"""Fourdrain""",NaN
+"""Sémalens""",0.0
+"""Lugny""",0.0
+"""Lexos""",240.0
+"""Magnette""",605.0
+"""La Haye-Descartes""",0.0
+"""Vivario""",324.0
+"""Les Cabrils""",369.0
+"""Vouvray""",NaN
+"""Avignon-Fontcouverte""",NaN
+"""Machilly""",NaN
+"""Russ-Hersbach""",NaN
+"""Appilly""",NaN
+"""Lentilly""",NaN
+"""Noisy-le-Roi""",NaN
+"""St-Ouen-Garibaldi""",NaN
+"""Cluses""",NaN
+"""St-Benoît-Rigny""",728.0
+"""Planès""",NaN
+"""Lapalisse-St-Prix""",NaN
+"""Ker-Lann""",10.0
+"""Limoux-Flassian""",140.0
+"""Gennes-Longuefuye""",52.0
+"""Corbehem""",NaN
+"""Vert-Galant (Nord)""",NaN
+"""St-Seurin-sur-l'Isle""",32.0
+"""Ploeuc-L'Hermitage""",20.0
+"""Vern""",NaN
+"""Ballersdorf""",NaN
+"""Ingwiller""",252.0
+"""Beuzeville (Eure)""",8.0
+"""L'Ardoise""",NaN
+"""Pont-St-Esprit""",NaN
+"""Hinx-sur-Adour""",576.0
+"""Épinay-Villetaneuse""",NaN
+"""L'Estaque""",NaN
+"""Palau-del-Vidre""",140.0
+"""Nice-St-Augustin""",NaN
+"""Verdun""",627.0
+"""La Haye-Pesnel-La Lucerne""",780.0
+"""Compiègne""",NaN
+"""Olliergues""",135.0
+"""Foucherans""",0.0
+"""St-Didier-sur-Arroux""",NaN
+"""Peynier-Rousset""",9.0
+"""Sallaumines""",NaN
+"""Corte""",360.0
+"""Betz""",1.0
+"""Guebwiller""",1.0
+"""Pezé-le-Robert""",NaN
+"""Conflans-Jarny""",25.0
+"""Crozon-la-Buxerette""",1.0
+"""Les Moussoux""",0.3333333333333333
+"""La Chapelle-la-Reine""",0.0
+"""Chantenay""",NaN
+"""Chassigny""",NaN
+"""St-Sylvain-Briollay""",NaN
+"""St-Symphorien-de-Marmagne""",NaN
+"""Notre-Dame-de-Riez""",0.0
+"""Giraumont-Village""",0.0
+"""Wisches""",NaN
+"""Quincieux-Trévoux""",NaN
+"""Loire""",NaN
+"""Pleyber-Christ""",NaN
+"""St-Nicolas-des-Eaux""",4.0
+"""Gevrey-Triage""",0.0
+"""Draize-La Romagne""",NaN
+"""Bessancourt""",NaN
+"""Sommesous""",NaN
+"""St-Pol-sur-Ternoise""",NaN
+"""Rivoli""",7.51666666666666
+"""Gex""",NaN
+"""Aiserey""",48.0
+"""Longuerue-Vieux-Manoir""",NaN
+"""Le Broc""",1230.0
+"""St-Jean-d'Heurs""",NaN
+"""Lisle-sur-Tarn""",156.0
+"""Ponte-Leccia""",380.0
+"""Ay""",0.0
+"""Montier-en-Der""",0.0
+"""Belleville-Villette""",NaN
+"""Nouvion-sur-Meuse""",49.0
+"""Martres-de-Rivière""",NaN
+"""St-Laurent (Haute-Savoie)""",NaN
+"""Cheny""",NaN
+"""Châbons""",NaN
+"""Gondrecourt-Aix""",21.0
+"""Saillat-Chassenon""",1100.0
+"""Aulnoye-Aymeries (IE)""",NaN
+"""Fenouillet-St-Alban""",0.0
+"""Appeville""",14.0
+"""Cransac""",20.0
+"""Mommenheim""",NaN
+"""Château-la-Vallière""",NaN
+"""Hambach""",0.0
+"""His-Mane-Touille""",4.0
+"""Loches""",405.0
+"""Bersac""",NaN
+"""Dracy-St-Loup""",0.0
+"""Ascoux""",NaN
+"""Droué""",NaN
+"""Esbly""",NaN
+"""Pont-d'Ain""",NaN
+"""Barenton-Bugny""",0.0
+"""Cergy-Préfecture""",NaN
+"""Chevillon""",NaN
+"""Breuillet-Village""",NaN
+"""Randan""",5.0
+"""La Vavrette-Tossiat""",NaN
+"""Roville-St-Maurice""",30.0
+"""Stephansfeld""",NaN
+"""Preuilly-sur-Claise""",28.0
+"""Asnières-la-Giraud""",NaN
+"""Vrizy-Vandy""",280.0
+"""Sète""",0.0
+"""Varennes-sur-Loire""",NaN
+"""Mont-de-Terre""",NaN
+"""Blodelsheim""",0.0
+"""Épluches""",NaN
+"""Cuers-Pierrefeu""",NaN
+"""Lingolsheim""",35.83333333333334
+"""Sergy-St-Genis""",NaN
+"""Celon""",NaN
+"""Fleurance""",15.0
+"""Gazinet-Cestas""",1276.0
+"""Danjoutin""",NaN
+"""Tarbes""",NaN
+"""Calonne-Ricouart""",NaN
+"""Brouvelieures""",0.0
+"""Fontaine-le-Port""",NaN
+"""St-Aignan-de-Couptrain""",8.0
+"""Senissiat-Revonnas""",40.0
+"""Vittel""",185.0
+"""St-Jean-de-Valériscle""",72.0
+"""Virieu-le-Grand-Belley""",NaN
+"""Mortain-Le Neufbourg""",0.0
+"""St-Sulpice-Auteuil""",NaN
+"""Juigné-sur-Sarthe""",NaN
+"""La Tour-du-Pin""",NaN
+"""Pont-de-Briques""",NaN
+"""Châtillon-sur-Indre""",245.0
+"""Halluin""",0.0
+"""Lambel-Camors""",4.0
+"""L'Orme-St-Pantaléon""",2.0
+"""La Baraque""",0.0
+"""Meyrargues""",NaN
+"""Port-Brillet""",NaN
+"""La Barque-Fuveau""",0.0
+"""Krimmeri-Meinau""",NaN
+"""Port-St-Louis-du-Rhône""",0.0
+"""La Chapelle-aux-Pots""",1.0
+"""Clermont-l'Hérault""",30.0
+"""Vincelles""",NaN
+"""La Forge-de-L'Isle""",0.0
+"""Pont-de-la-Deûle""",0.0
+"""Mézériat""",NaN
+"""Rethel""",900.0
+"""St-Martin-du-Touch""",6.5
+"""Égletons""",10.0
+"""St-Pierre-d'Aurillac""",NaN
+"""Montgeron-Crosne""",NaN
+"""St-Martin-de-Fraigneau""",0.0
+"""Cantin""",NaN
+"""Marseilles-lès-Aubigny""",0.0
+"""Châteauneuf-sur-Charente""",24.0
+"""Châteauneuf-sur-Cher""",248.0
+"""Le Breuil-en-Auge""",8.0
+"""Blesle""",23.0
+"""Le Mans""",NaN
+"""St-Cyr-St-Georges""",0.0
+"""St-Malo""",0.0
+"""Reims-St-Léonard""",0.0
+"""Feignies""",0.0
+"""Arveyres""",NaN
+"""Pierrefitte-Stains""",NaN
+"""Haussez""",NaN
+"""Cocheren""",540.0
+"""Barchetta""",378.0
+"""Antignac-Vebret""",464.0
+"""Champagne-Ardenne-TGV""",0.0
+"""Tattone""",290.0
+"""Ballancourt""",NaN
+"""La Jumellière""",22.0
+"""St-Césaire (MIN)""",118.5
+"""Calais-Marée""",0.0
+"""La Faloise""",NaN
+"""Sauveboeuf""",54.0
+"""Vèbre""",NaN
+"""Lecelles""",NaN
+"""Savigny-sur-Braye (Centre)""",NaN
+"""Vaas""",35.0
+"""La Guerche-sur-l'Aubois""",NaN
+"""St-Gratien""",NaN
+"""Agonac""",20.0
+"""Asnois""",13.0
+"""Pont-l'Évêque-sur-Oise""",NaN
+"""Thoré-la-Rochette""",12.0
+"""Le Valdahon""",NaN
+"""Brassac-les-Mines-Ste-Florine""",1254.0
+"""Vauvert""",10.0
+"""Paris-Tolbiac""",NaN
+"""Bischwiller""",33.0
+"""Lezennes""",NaN
+"""Langon""",NaN
+"""Mehun-sur-Yèvre""",NaN
+"""Raedersheim""",NaN
+"""Tamaris""",754.0
+"""Châteaubourg""",NaN
+"""La Tremblade""",1.0
+"""Mareil-Marly""",NaN
+"""St-Laurent-des-Combes""",20.0
+"""Mussy-sous-Dun""",NaN
+"""Cambrai-Porte-de-Selles""",0.0
+"""Cherance""",0.0
+"""Epfig""",NaN
+"""Besançon-Viotte""",NaN
+"""Moirans-la-Galifette""",NaN
+"""Les Granges-Narboz""",6.0
+"""Langeac""",1240.0
+"""St-Cyr""",NaN
+"""Nonancourt""",NaN
+"""Bigny""",305.0
+"""Paris-St-Lazare""",NaN
+"""Étréchy""",NaN
+"""Bagnoles-de-l'Orne-Tessé-la-Madeleine""",0.0
+"""Caussade""",NaN
+"""Ribécourt""",NaN
+"""St-Martin-le-Beau""",NaN
+"""Lézan""",138.0
+"""Tagolsheim""",NaN
+"""Rouilly-St-Loup""",NaN
+"""La Chapelle-St-Ursin-Morthomiers""",65.0
+"""Montigny-en-Gohelle""",3.0
+"""Nuits-sous-Ravières""",0.0
+"""Carnoules""",NaN
+"""Mervans""",88.0
+"""Port-sur-Saône""",NaN
+"""St-Étienne-de-Montluc""",NaN
+"""Celsoy-Plesnoy""",0.0
+"""Le Pouzin""",NaN
+"""Chanac""",456.0
+"""Grésy-sur-Aix""",0.0
+"""Mirebeau-sur-Bèze""",90.0
+"""Strasbourg-Cronenbourg""",NaN
+"""La Houssière""",70.0
+"""Cesson""",NaN
+"""Courthézon""",NaN
+"""Vic-sur-Aisne""",0.0
+"""Sedan""",184.0
+"""La Chapelle-devant-Bruyères""",84.0
+"""St-Quentin-Fallavier""",NaN
+"""Pont-Audemer""",20.0
+"""Boisset""",63.0
+"""Trogues""",NaN
+"""Cramoisy""",NaN
+"""Le Bugue""",48.0
+"""Recey-sur-Ource""",266.0
+"""Roquefort (Landes)""",3.0
+"""Féron-Glageon""",188.88383838383842
+"""Forges-les-Eaux""",NaN
+"""Fourchambault""",NaN
+"""Jassonneix""",NaN
+"""Villers-Écalles""",NaN
+"""St-Sulpice-Izon""",NaN
+"""Charmes-St-Georges-les-Bains""",NaN
+"""Lafox""",NaN
+"""Blanzy-Poste""",0.0
+"""Paris-Nord""",NaN
+"""Thionville""",195.0
+"""Santes""",NaN
+"""Porté-Puymorens""",NaN
+"""Saulty-L'Arbret""",0.0
+"""Reignier""",NaN
+"""Bédarrides""",NaN
+"""Fontenay-sous-bois""",NaN
+"""La Neuville-sous-Laon""",0.0
+"""La Bourboule""",1.0
+"""Forgevieille""",NaN
+"""Mauprevoir""",2.0
+"""Radepont""",NaN
+"""Dannes-Camiers""",NaN
+"""Rodalbe""",315.0
+"""Donnazac""",220.0
+"""Marly-les-Valenciennes""",NaN
+"""Noeux-les-Mines""",1639.6111111111113
+"""Jonquières""",0.0
+"""Poinson-lès-Grancey""",242.0
+"""Avrigny""",NaN
+"""St-Maurice (Doubs)""",NaN
+"""Bailly""",NaN
+"""Tessonnières""",192.0
+"""Brion-Laizy""",0.0
+"""Aubrives""",118.0
+"""St-Armel""",NaN
+"""Sain-Bel""",NaN
+"""Questembert""",168.0
+"""Meaux""",NaN
+"""Belley""",1.0
+"""Laroque""",15.0
+"""Gif-sur-Yvette-Marchandises""",NaN
+"""Aiguillon""",NaN
+"""Pont-de-Beauvoisin""",92.0
+"""Livron""",NaN
+"""Champtercier""",4.0
+"""Nogent-Le Perreux""",NaN
+"""Lunas""",301.0
+"""Goderville""",0.0
+"""Les Essarts-le-Roi""",NaN
+"""Les Portes de St-Cyr""",NaN
+"""Chécy-Mardié""",4.0
+"""Peyraud""",NaN
+"""Fleurieu-sur-Saône""",NaN
+"""Tonnerre""",NaN
+"""St-Macaire""",NaN
+"""Malesherbes""",NaN
+"""Maulévrier""",42.0
+"""Vallentigny-Maizières""",0.0
+"""Theillay""",NaN
+"""Cherveux""",NaN
+"""Villeperdue""",NaN
+"""Mers (Indre)""",128.0
+"""Brouilla""",0.0
+"""St-Louis""",NaN
+"""St-Marcel-en-Dombes""",12.0
+"""Chigy-Sièges""",NaN
+"""Buzy-en-Béarn""",NaN
+"""Tullins-Fures""",NaN
+"""Pontchaillou""",NaN
+"""Charmant""",NaN
+"""Coolus""",0.0
+"""Ocqueville""",NaN
+"""Autun""",2.0
+"""Deûlémont""",NaN
+"""Vert-Galant""",NaN
+"""St-Quentin-en-Yvelines""",0.0
+"""Brécy""",168.0
+"""St-Antoine-d'Auberoche""",266.0
+"""Dompierre-Sept-Fons""",10.0
+"""Terrenoire""",NaN
+"""Courtenay""",4.0
+"""Wizernes""",NaN
+"""Ste-Fontaine""",252.0
+"""Haréville-sous-Montfort""",152.0
+"""Brunstatt""",NaN
+"""Chamoy-St-Phal""",36.0
+"""Le Havre-Graville""",NaN
+"""Lamarche""",272.0
+"""St-Michel-sur-Orge""",NaN
+"""Fougerolles""",0.0
+"""Outreau""",NaN
+"""Kurtzenhouse""",24.0
+"""Vélines""",90.0
+"""St-Vrain""",0.0
+"""St-Pierre-lès-Calais""",NaN
+"""Valence-TGV""",NaN
+"""Bayonne-Allées-Marines""",32.5
+"""Poinçon""",0.0
+"""St-Antoine-Port-Ste-Foy""",104.0
+"""Meynes-Montfrin""",165.0
+"""Bosc-le-Hard""",2.0
+"""Flogny""",NaN
+"""Maizières-lès-Metz""",1155.0
+"""Vidauban""",NaN
+"""Charenton""",NaN
+"""Courtenot-Lenclos""",140.0
+"""Barnay""",25.0
+"""Senlis""",0.0
+"""Mâcon-Ville""",NaN
+"""Chambray-Fontaine-sous-Jouy""",NaN
+"""Chazelles""",0.0
+"""La Gauterie""",112.0
+"""Dangu""",0.0
+"""Épinouze""",0.0
+"""Villeveyrac""",52.0
+"""Oiry""",NaN
+"""Valence-d'Agen""",NaN
+"""Penchot""",8.0
+"""Schlierbach""",NaN
+"""Quetteville""",0.0
+"""Rossillon""",NaN
+"""Sevran-Livry""",NaN
+"""Bitche""",742.0
+"""Verron""",4.0
+"""Sierentz""",NaN
+"""Bordeaux-St-Jean""",NaN
+"""Espira-de-l'Agly""",266.0
+"""Malicorne""",1.0
+"""Sourdeval""",2.0
+"""Latour-de-Carol-Enveitg""",NaN
+"""Antilly""",0.0
+"""Vénerque-le-Vernet""",NaN
+"""Bourgeade""",268.0
+"""Pont-de-Claix""",NaN
+"""Mâcon-Port-Fluvial""",NaN
+"""Mesnières-en-Bray""",NaN
+"""Doulevant-le-Château""",0.0
+"""Soissons""",0.0
+"""Marvejols""",400.0
+"""Courpière""",108.0
+"""Dombasle-en-Argonne""",531.0
+"""Messei""",0.0
+"""Ressons-sur-Matz""",3.0
+"""St-Julien-Écuisses""",NaN
+"""Pincé-Précigné""",NaN
+"""Thuès-les-Bains""",NaN
+"""Varilhes""",NaN
+"""Nouzonville""",690.0
+"""Aubagne""",NaN
+"""La Mouille-Longue""",NaN
+"""Les Attaques""",NaN
+"""Hesdigneul""",NaN
+"""Mennetou-sur-Cher""",NaN
+"""Villereversure""",78.0
+"""Clefs-Centre""",0.0
+"""Marquéglise-Garage""",4.0
+"""Villars-Santenoge""",252.0
+"""Roeschwoog""",NaN
+"""Les Guides""",NaN
+"""Montescourt""",NaN
+"""Kruth""",0.0
+"""Syam""",180.0
+"""Genlis""",117.0
+"""Montrichard""",NaN
+"""Autheuil-Authouillet""",NaN
+"""St-Hilaire (Indre)""",0.0
+"""Créchy""",NaN
+"""Sarre-Union""",42.0
+"""Berchères-les-Pierres""",8.0
+"""Mesvres""",NaN
+"""Génelard""",40.0
+"""Commer""",8.0
+"""Pousseaux""",NaN
+"""Duisans""",NaN
+"""Hautmont""",NaN
+"""Montluel""",NaN
+"""Viviers-du-Lac""",252.0
+"""Vitrolles""",NaN
+"""Bollwiller""",NaN
+"""Bruyères""",90.0
+"""Ligné""",14.0
+"""Curel""",NaN
+"""Argent""",6.0
+"""Thann-St-Jacques""",2.999999999999999
+"""St-Germain-des-Prés (Loiret)""",4.0
+"""Chéry-lès-Rozoy""",10.0
+"""Nangis""",NaN
+"""Chorges""",66.0
+"""Arbent""",408.0
+"""Laneuville-St-Joire""",2.0
+"""La Rixouse-Villard""",390.0
+"""Labroquère-St-Bertrand-de-Comminges""",0.0
+"""Creysse-Mouleydier""",98.0
+"""Eix-Abaucourt""",672.0
+"""Blanzy""",12.0
+"""Villers-Cotterêts""",0.0
+"""Salses""",116.0
+"""Nonant-le-Pin""",0.0
+"""Bessèges""",0.0
+"""Lardy""",NaN
+"""St-Mammès""",NaN
+"""Villeneuve""",NaN
+"""Gondrecourt-le-Château""",0.0
+"""Cazères-sur-Garonne""",NaN
+"""Andance""",NaN
+"""Gresswiller""",NaN
+"""Keskastel""",42.0
+"""Le Luc-et-Le Cannet""",NaN
+"""St-Léger-Moussey""",20.0
+"""Mison""",NaN
+"""Entressen""",NaN
+"""Mantes-la-Jolie""",NaN
+"""Pont-de-Roide""",0.0
+"""Aurillac""",135.0
+"""Sargé-sur-Braye-Centre""",NaN
+"""Bessenay""",NaN
+"""Crouy-sur-Ourcq""",14.0
+"""Arbère""",0.0
+"""Le Creusot-Montceau-Montchanin""",NaN
+"""Port-de-Gagnac""",24.0
+"""St-Christophe-du-Bois""",0.0
+"""Avrilly""",0.0
+"""Naintré-les-Barres""",NaN
+"""Charny-sur-Meuse""",264.0
+"""Breuillet-Bruyères-le-Châtel""",NaN
+"""Échirolles""",0.0
+"""Montaut (Landes)""",276.0
+"""St-Germain-sur-Ille""",NaN
+"""Roeux""",NaN
+"""Talmay""",12.0
+"""St-Amour""",117.0
+"""Mussidan""",140.0
+"""St-Aignan-Noyers""",NaN
+"""Retournac""",NaN
+"""La Chaize-le-Vicomte""",245.0
+"""Valdieu""",NaN
+"""Sames-Guiche (Pyrénées-Atlantiques)""",NaN
+"""La Gorgue-Estaires""",NaN
+"""Bournezeau""",329.0
+"""Gadagne""",NaN
+"""Château-Thierry""",NaN
+"""Allichamps""",0.0
+"""Parent-Coudes-Champeix""",1204.0
+"""Bar-sur-Seine""",162.0
+"""Chaingy-Fourneaux-Plage""",NaN
+"""Messein""",NaN
+"""Fréthun-lès-Calais""",0.0
+"""Brézé-St-Cyr-en-Bourg""",NaN
+"""Labège-Village""",NaN
+"""Sachy""",637.0
+"""Challans""",NaN
+"""Dreux""",NaN
+"""Pithiviers""",NaN
+"""Bouligny""",0.0
+"""Aunay""",49.0
+"""Bocognano""",248.0
+"""La Châtre""",305.0
+"""Ailly-sur-Somme""",NaN
+"""Borgo""",360.0
+"""Ferrière-la-Grande""",NaN
+"""Louroux-de-Bouble""",4.0
+"""Neuilly-sur-Marne""",NaN
+"""Darsac""",0.0
+"""Marsan""",NaN
+"""Le Poujol""",20.0
+"""Vendargues""",0.0
+"""Revin""",424.0
+"""St-Ouen (Somme)""",1.0
+"""Leucate-la-Franqui""",62.0
+"""Vouzon""",NaN
+"""Le Mesle-sur-Sarthe""",5.0
+"""Culmont-Chalindrey""",NaN
+"""Mionnay""",6.0
+"""St-Didier-en-Velay""",0.0
+"""Bonneville""",NaN
+"""Ambérieu""",0.0
+"""Cuiseaux""",152.0
+"""Pringy""",NaN
+"""Donzère""",NaN
+"""Aiffres""",NaN
+"""Massy-Palaiseau""",NaN
+"""Rozières-sur-Mouzon""",297.0
+"""Hirson-Écoles""",NaN
+"""Gouy-Cahon""",NaN
+"""La Savine""",310.0
+"""Avesnes""",0.0
+"""Loubaresse""",225.0
+"""Lillers""",NaN
+"""Bassanese""",21.64848484848486
+"""La Bâtie-Neuve-Le Laus""",60.0
+"""Guillerval""",NaN
+"""Forges-d'Aunis""",NaN
+"""Giromagny""",0.0
+"""Crissey""",NaN
+"""Anzeling""",49.0
+"""Arrou""",NaN
+"""Montfort-en-Chalosse""",462.0
+"""Schweighouse-sur-Moder""",66.0
+"""Marchezais-Broué""",NaN
+"""Chagny""",NaN
+"""Déols""",NaN
+"""Dissay-sous-Courcillon""",36.0
+"""Le Plessis-Belleville""",0.0
+"""St-Brès-Mudaison""",115.5
+"""Wattignies-Templemars""",NaN
+"""Cavaillon""",NaN
+"""Madame""",0.0
+"""Catenoy""",NaN
+"""La Méaugon""",NaN
+"""Hudimesnil""",850.0
+"""Morannes""",NaN
+"""Noisy-le-Sec""",NaN
+"""Péron-Farges""",NaN
+"""Moustéru""",0.0
+"""Châteaudun""",NaN
+"""Fontaine-au-Pire""",NaN
+"""Mailly-la-Ville""",NaN
+"""Salles""",NaN
+"""Arudy""",0.0
+"""Bengy""",NaN
+"""Petit-Coeur-La Léchère-les-Bains""",72.0
+"""Tulle""",0.0
+"""Cazouls-lès-Béziers""",0.0
+"""Laveline-devant-Bruyères""",88.0
+"""Joinville""",NaN
+"""Fontoy""",141.0
+"""Neuilly-l'Évêque""",0.0
+"""St-Ay""",NaN
+"""Haulchin-Thiant""",NaN
+"""Montaulin""",NaN
+"""Juvisy""",NaN
+"""Rilly-la-Montagne""",174.0
+"""Ners""",330.0
+"""Oyonnax""",400.0
+"""Beslé""",18.0
+"""Fismes""",228.0
+"""Guérigny""",4.0
+"""Warmeriville""",0.0
+"""Mutzig""",NaN
+"""Vernou-les-Varennes""",NaN
+"""Vandières""",0.0
+"""St-Thégonnec""",NaN
+"""Largnac""",513.0
+"""St-Pal-St-Romain""",NaN
+"""St-Lô-d'Ourville""",24.0
+"""Sarreinsming""",882.0
+"""La Rivière""",0.0
+"""Alès""",708.0
+"""La Ferté-sous-Jouarre""",NaN
+"""Violot""",0.0
+"""Pont-de-Buis Lès Quimerc'h""",108.0
+"""Sevran-Beaudottes""",NaN
+"""Chavanges""",3.0
+"""Chirac""",789.0
+"""Gonfaron""",NaN
+"""Les Côteaux""",NaN
+"""Narbonne""",NaN
+"""Us""",NaN
+"""Nissan""",NaN
+"""Itxassou""",30.0
+"""Groisy-Thorens-la-Caille""",NaN
+"""Colombier""",NaN
+"""Sauchay-Bellengreville""",NaN
+"""Dorlisheim""",NaN
+"""Civrieux-d'Azergues""",NaN
+"""Pisany""",3.0
+"""St-Antoine-du-Rocher""",27.0
+"""Villechauve""",NaN
+"""Nesle-Normandeuse""",NaN
+"""Le Genest""",NaN
+"""Azerat""",230.0
+"""St-Denis-de-Pile""",NaN
+"""Ferrières-St-Mary""",80.0
+"""Pont-de-Coulogne""",NaN
+"""Bouilly-Roncenay""",27.0
+"""Touët-de-l'Escarène""",NaN
+"""Club Med Cocody""",40.0
+"""St-Georges-d'Aurac""",1248.0
+"""Longueil-Annel""",NaN
+"""Girauvoisin-St-Julien""",0.0
+"""Cheppes-la-Prairie""",NaN
+"""Laurens""",141.0
+"""Bayonne""",434.5
+"""Clérey""",62.0
+"""Guéret""",40.0
+"""Le Sablon""",NaN
+"""Le Trayas""",NaN
+"""Landaul-Mendon""",234.0
+"""Demangevelle-Vauvillers""",0.0
+"""Torpes-Boussières""",3.0
+"""Le Molay-Littry""",1066.0
+"""Quéménéven""",150.0
+"""Cysoing""",NaN
+"""Voellerdingen""",702.0
+"""Brunémont""",NaN
+"""Chantonnay""",368.0
+"""Clessé""",6.0
+"""Rozerotte""",80.0
+"""Acquigny""",0.0
+"""Nesle""",NaN
+"""Conchil-le-Temple""",NaN
+"""Bourgtheroulde-Thuit-Hébert""",NaN
+"""L'Isle-Adam-Parmain""",NaN
+"""Téterchen""",13.0
+"""Simard""",78.0
+"""Hortes""",NaN
+"""Vignols-St-Solve""",28.0
+"""Le Pas""",18.0
+"""Castelnau-Rivière-Basse""",NaN
+"""Albi-Madeleine""",114.0
+"""Sèvres-St-Cloud""",NaN
+"""Paulhaguet""",1254.0
+"""Ris-Orangis""",NaN
+"""Audignies""",NaN
+"""Fécamp-St-Ouen""",57.0
+"""Marcilloles""",9.0
+"""Wargnies-le-Grand""",NaN
+"""Le Paulu""",NaN
+"""Novion-Porcien""",0.0
+"""Grilly""",NaN
+"""Marcellaz-Hauteville""",NaN
+"""Occey""",8.0
+"""Brieulles-sur-Meuse""",400.0
+"""Lalbenque-Fontanes""",NaN
+"""Carentan""",472.0
+"""Aurac-Lafayette""",0.0
+"""Cuperly""",67.0
+"""Agay""",NaN
+"""Pont-de-Quart-Châtillon""",NaN
+"""Tagnon""",888.0
+"""St-Jean-de-la-Porte""",512.0
+"""Gestel""",234.0
+"""Salins""",305.0
+"""Modane""",0.0
+"""Chenu""",NaN
+"""St-Hilaire-la-Gravelle""",NaN
+"""Sillé-le-Guillaume""",NaN
+"""Bacouël""",NaN
+"""Les Églisottes""",NaN
+"""Beau-Marais""",NaN
+"""Viarmes""",NaN
+"""Reichstett""",NaN
+"""Elven""",198.0
+"""Roissy-Aéroport-Charles-de-Gaulle 2-TGV (RER)""",0.0
+"""Piolenc""",NaN
+"""Sentheim""",0.0
+"""Les Moutiers-en-Retz""",4.0
+"""Gray""",0.0
+"""Thenissey""",NaN
+"""Sains-Richaumont""",25.0
+"""Torcieu""",NaN
+"""Couzon-au-Mont-d'Or""",NaN
+"""Lignerolles (Allier)""",1088.0
+"""Viaduc-Ste-Marie""",0.0
+"""La Souterraine""",NaN
+"""Bouchain""",NaN
+"""Dampierre-St-Nicolas""",NaN
+"""Babinière""",NaN
+"""Fontenay-le-Fleury""",NaN
+"""La Rochelle-Pallice""",0.0
+"""Dercy-Mortiers""",3.0
+"""Fourqueux-Bel Air""",NaN
+"""Lestrem""",NaN
+"""Beynac (Haute-Vienne)""",11.0
+"""St-Sauveur-la-Sagne""",128.0
+"""Les Maures""",2.0
+"""Le Palais""",NaN
+"""Bagnols-Chadenet""",225.0
+"""Loudun""",713.0
+"""Abilly""",10.0
+"""Sessenheim""",NaN
+"""Wacquemoulin""",80.0
+"""Fontaine-Simon""",0.0
+"""Salbris""",NaN
+"""Thury-Harcourt""",10.0
+"""Mauzé""",NaN
+"""Thésée""",NaN
+"""Val-de-Villé""",NaN
+"""Montereau""",NaN
+"""Commequiers""",NaN
+"""Sarliève-Cournon""",1128.0
+"""Pouru-Brévilly""",621.0
+"""St-Germain-au-Mont-d'Or""",NaN
+"""Luzy""",NaN
+"""Plombières""",NaN
+"""St-Cyr-Grande-Ceinture""",NaN
+"""Chabenet""",NaN
+"""Villeneuve-sur-Yonne""",NaN
+"""La Ferrière-Thénezay""",12.0
+"""Meuse-TGV""",0.0
+"""Andelot""",0.0
+"""Mont-sur-Meurthe""",NaN
+"""Troissy""",NaN
+"""Lannemezan""",NaN
+"""Anglure""",0.0
+"""Gironde""",NaN
+"""St-Priest""",NaN
+"""Ossès-St-Martin-d'Arrossa""",10.0
+"""Orchamps""",NaN
+"""Douzillac""",162.0
+"""St-Aubin-la-Bruère""",NaN
+"""Trilport""",NaN
+"""Ceaux-d'Allègre""",23.0
+"""St-André-des-Eaux""",0.0
+"""Gennevilliers""",NaN
+"""La Chapelle-Geneste""",108.0
+"""Changis-St-Jean""",NaN
+"""St-Maixent-sur-Vie""",NaN
+"""Bellignat""",390.0
+"""Ste-Christie""",7.0
+"""Montgeroult-Courcelles""",NaN
+"""Beaugency""",NaN
+"""St-Mars-la-Jaille""",20.0
+"""Ascq""",NaN
+"""Faugères""",184.0
+"""Brive-la-Gaillarde""",NaN
+"""Noirétable""",NaN
+"""Villedieu-les-Poêles""",26.0
+"""Liglet""",0.0
+"""Verrey""",NaN
+"""Jeanménil""",24.0
+"""Amilly-Ouerray""",NaN
+"""Honnechy""",NaN
+"""Champfleury""",135.0
+"""Senas-TGV""",NaN
+"""La Penne-sur-Huveaune""",NaN
+"""Échiré""",NaN
+"""Beauvoisin""",6.0
+"""Parsac-Gouzon""",48.0
+"""Sin-le-Noble""",NaN
+"""Fréterive""",0.0
+"""Chemere-Arthon""",0.0
+"""St-Nizier-d'Azergues""",NaN
+"""Évron""",NaN
+"""Sant'-Ambroggio""",45.0
+"""St-Michel-sur-Charente""",0.0
+"""Ax-les-Thermes""",NaN
+"""Peyrehorade""",NaN
+"""Gundershoffen""",366.0
+"""St-Fargeau""",NaN
+"""Don-Sainghin""",NaN
+"""Montlouis""",NaN
+"""Chouzy""",NaN
+"""St-Maclou""",14.0
+"""Le Cellier""",NaN
+"""Rabieux (PK)""",16.0
+"""Miserey-Salines""",NaN
+"""Plainartige""",NaN
+"""Condé-sur-Risle""",18.0
+"""Aulnois-sous-Laon""",0.0
+"""St-Michel-Sougland""",NaN
+"""Bessay""",NaN
+"""Grand-Contour""",392.0
+"""Dardilly-le-Jubin""",NaN
+"""Verneuil-St-Germain""",329.0
+"""Collonges-Fontaines""",NaN
+"""Puy-Guillaume""",80.0
+"""Étoile""",NaN
+"""Montoire-sur-le-Loir""",7.0
+"""Draguignan""",0.0
+"""Crouay""",1050.0
+"""Abancourt""",NaN
+"""Doudeville""",NaN
+"""Haluchère-Batignolles""",NaN
+"""Le Grau-du-Roi""",0.0
+"""Morbier""",330.0
+"""Vions-Chanaz""",47.0
+"""Wassy""",12.0
+"""Thénioux""",0.0
+"""Franois""",NaN
+"""Fronville""",NaN
+"""Enchenberg""",816.0
+"""Nancy-Ville""",NaN
+"""Marssac-sur-Tarn""",0.0
+"""Le Blanc""",28.0
+"""St-André-en-Terre-Plaine""",165.0
+"""Breteuil""",4.0
+"""Rouen-Martainville""",0.0
+"""Maison-Rouge-en-Brie""",NaN
+"""Pont-de-Veyle""",NaN
+"""Landerneau""",NaN
+"""Veuxhaulles""",2.0
+"""Hoerdt""",0.0
+"""Bazeilles""",625.0
+"""Souppes-Château-Landon""",NaN
+"""Ancenis""",NaN
+"""Châtenois (Bas-Rhin)""",NaN
+"""Viroflay-Rive-Gauche""",NaN
+"""Aramon""",NaN
+"""Moûtiers-Salins-Brides-les-Bains""",66.0
+"""Limeray""",NaN
+"""Cérences""",882.0
+"""Bischtroff-sur-Sarre""",36.0
+"""St-Dalmas-de-Tende""",6.0
+"""Oermingen""",742.0
+"""Port-Sec-de-Pacy""",NaN
+"""L'Albenc""",NaN
+"""Mauves (Ardèche)""",NaN
+"""Oloron-Ste-Marie""",NaN
+"""Sarrians-Montmirail""",1.0
+"""Eyrein""",10.0
+"""Rion-des-Landes""",1320.0
+"""Pons""",NaN
+"""Villeurbanne-Garage""",NaN
+"""Rosiers-d'Égletons""",12.0
+"""Bastia""",0.0
+"""Pierrefite-Stains TT""",NaN
+"""La Meyze""",0.0
+"""Châteauponsac""",10.0
+"""St-Étienne-d'Albagnan""",36.0
+"""Bétheniville""",12.0
+"""Darcey (Côte-d'Or)""",NaN
+"""Teillet-Argenty""",1089.0
+"""Bruyères-sur-Oise""",NaN
+"""St-Pierre-le-Moûtier""",NaN
+"""Manciet""",7.0
+"""St-Mariens-St-Yzan""",NaN
+"""Bazoilles-devant-Hymont""",41.0
+"""Tournes""",0.0
+"""St-Jacques-de-la-Lande""",0.0
+"""St-Gilles-Croix-de-Vie""",0.0
+"""Neuf-Brisach-Ville""",0.0
+"""St-Amant-de-Boixe""",NaN
+"""L'Hospitalet-près-l'Andorre""",NaN
+"""Biot""",NaN
+"""Chahaignes""",NaN
+"""La Rochelle-Porte-Dauphine""",0.0
+"""Dreuil-lès-Amiens""",NaN
+"""Thomery""",NaN
+"""Entzheim""",NaN
+"""Chenevières""",9.0
+"""Mont-St-Éloi""",NaN
+"""Arjuzanx""",NaN
+"""Le Puy-Lafayette""",0.0
+"""Suippes""",132.0
+"""St-Benoît-St-Aignan""",4.0
+"""St-Vincent-Bézenac""",3.0
+"""Sincey-lès-Rouvray""",160.0
+"""Chantilly-Gouvieux""",NaN
+"""Perrignier""",NaN
+"""Pierre-Buffière""",NaN
+"""Grand'Combe-Châteleu""",NaN
+"""Lons-le-Saunier""",297.0
+"""Pré-en-Pail""",9.0
+"""Steinbourg""",NaN
+"""Billy-Marcenat""",NaN
+"""Condat-St-Amandin""",305.0
+"""Lyon-Est""",NaN
+"""Le Porage""",NaN
+"""Prez-sous-Lafauche""",216.0
+"""Vic-Bigorre""",NaN
+"""Chambéry-Challes-les-Eaux""",620.0
+"""Anvin""",10.0
+"""Angers-St-Serge""",NaN
+"""Morhange""",372.0
+"""Roanne""",NaN
+"""Auneau""",0.0
+"""Champagnole""",114.0
+"""Romilly-sur-Andelle""",0.0
+"""Vicoigne""",NaN
+"""Casino-Lacroix-Laval""",NaN
+"""Bidarray""",24.0
+"""Charlieu""",0.0
+"""Gaillac""",175.0
+"""Walheim""",NaN
+"""Avignon-TGV""",NaN
+"""Brienon""",NaN
+"""Haussmann-St-Lazare""",NaN
+"""Dole""",413.0
+"""Boussac""",0.0
+"""Allex-Grane""",NaN
+"""Ayron-Latillé""",6.0
+"""Rambucourt-Bouconville""",67.0
+"""Sillards""",30.0
+"""Entrains""",0.0
+"""Argentière""",NaN
+"""Ogeu-les-Bains""",NaN
+"""Montrond""",NaN
+"""Béthisy-St-Pierre""",45.0
+"""Richemont""",315.0
+"""Brion-Montral-la-Cluse""",210.0
+"""Aunay-Tréon""",7.0
+"""Montmédy""",481.0
+"""Flaxlanden""",NaN
+"""Autrecourt-Villers""",561.0
+"""Hennebont""",240.0
+"""Riom-ès-Montagnes""",360.0
+"""Breuil-Romain""",330.0
+"""Villers-Faucon""",NaN
+"""Dommartin-St-Péreuse""",2.0
+"""Le Mée""",NaN
+"""Songy""",NaN
+"""Lesparre""",462.0
+"""Ruynes-en-Margeride""",141.0
+"""Croix-d'Hins""",1312.0
+"""Bourth""",NaN
+"""Vernou-sur-Seine""",NaN
+"""Arras""",NaN
+"""Corcy""",0.0
+"""Port-Boulet""",NaN
+"""Chooz""",60.0
+"""Le Rove""",0.0
+"""Pont-de-Metz""",NaN
+"""Vaivre""",NaN
+"""St-Rambert-d'Albon""",NaN
+"""Hauterive (Allier)""",0.0
+"""Anizy-Pinon""",0.0
+"""Pontaubault""",660.0
+"""Lucy-sur-Yonne""",NaN
+"""Habsheim""",NaN
+"""Biguglia""",338.0
+"""Vendôme""",15.0
+"""St-André""",NaN
+"""Saignes-Ydes""",605.0
+"""Fenouillet""",NaN
+"""St-Aubert""",NaN
+"""St-Étienne-de-Baïgorry""",0.0
+"""Venaco""",338.0
+"""Colmar-Mésanges""",24.0
+"""Bry-sur-Marne""",NaN
+"""La Ferté-Hauterive""",NaN
+"""Châtellerault-Châteauneuf""",NaN
+"""Cozes""",2.0
+"""Chambley""",16.0
+"""Rosny-sous-Bois""",NaN
+"""St-Germer""",0.0
+"""Létanne-Beaumont""",525.0
+"""Moncoutant""",30.0
+"""Bréval""",66.0
+"""Ponts-et-Marais""",NaN
+"""Champdeniers-St-Christophe""",NaN
+"""Épanvilliers""",NaN
+"""Biffontaine""",78.0
+"""Champsac""",3.0
+"""Évaux-les-Bains""",1085.0
+"""Paris-Est""",NaN
+"""Triel-sur-Seine""",NaN
+"""Avenue-Henri-Martin""",NaN
+"""Soultz-sous-Forêts""",40.0
+"""Bois-le-Roi""",NaN
+"""St-Gaudens""",NaN
+"""Baillargues""",133.5
+"""Mauriac""",360.0
+"""Vulaines-sur-Seine-Samoreau""",NaN
+"""Rouxmesnil""",NaN
+"""La Bouille-Moulineaux""",NaN
+"""Alleyrat-Chaveroche""",NaN
+"""Wissous""",NaN
+"""Avranches""",702.0
+"""Le Queroy-Pranzac""",236.0
+"""Évian-les-Bains""",NaN
+"""Lauterbourg""",0.0
+"""Rivesaltes""",300.0
+"""Puiseaux""",NaN
+"""Port-Édouard-Herriot""",NaN
+"""Cajarc""",NaN
+"""Réchicourt-le-Château""",NaN
+"""Condé-en-Brie""",NaN
+"""Les Eyzies""",39.0
+"""Manois""",152.0
+"""Montrouge-Châtillon""",NaN
+"""Vinay""",NaN
+"""Villefranche-sur-Mer""",NaN
+"""Gaël""",1.0
+"""Ternand""",NaN
+"""Marlieux-Châtillon""",10.0
+"""Bazancourt""",858.0
+"""Châteauneuf-Bujaleuf""",NaN
+"""Ste-Flaive""",153.0
+"""Marseille-Maritime-Joliette""",NaN
+"""Jonquières-St-Vincent""",261.0
+"""Oisilly-Renève""",62.0
+"""Tutegny""",3.0
+"""Couiza-Montazels""",200.0
+"""Monteux-les-Escampades""",4.0
+"""Roissy-CDGX 2""",0.0
+"""Lamothe-Landerron""",NaN
+"""Arvant""",1258.0
+"""Pas-de-Jeu""",693.0
+"""Boves""",0.0
+"""Calais-Ville""",0.0
+"""Aguilcourt-Variscourt""",8.0
+"""Wingen-sur-Moder""",366.0
+"""Bertrichamps""",25.0
+"""St-Just-en-Chaussée""",NaN
+"""Beaurepaire""",8.0
+"""Liesle""",3.0
+"""Provins""",NaN
+"""Dennevy""",NaN
+"""Rieux-Angicourt""",NaN
+"""Chaourse""",28.0
+"""Lachaud-Curmilhac""",NaN
+"""Pressins""",47.0
+"""Wolfskirchen""",30.0
+"""Dunkerque-Port-Ouest""",0.0
+"""Carteret""",0.0
+"""Nice-Ville""",NaN
+"""Chanteuges""",1230.0
+"""Mérinchal""",1053.0
+"""Boissy-Maison-Maugis""",5.0
+"""Boulevard-Masséna""",NaN
+"""Villeneuve-lès-Béziers""",NaN
+"""Albi""",100.0
+"""Voulême""",NaN
+"""Aix-en-Provence-Marchandises""",0.0
+"""Boulogne-Marée""",0.0
+"""Piacé-St-Germain""",90.0
+"""Ébersviller""",48.0
+"""Mulhouse-Nord""",7.399999999999999
+"""Bonneval""",NaN
+"""Magnières""",28.0
+"""Vignats""",68.0
+"""Gruchet-St-Antoine (PK)""",NaN
+"""Avignon-Terminal TER""",NaN
+"""Deuil-Montmagny""",NaN
+"""Flamboin-Gouaix""",NaN
+"""Clermont-de-l'Oise""",NaN
+"""St-Nicolas-St-Romain""",NaN
+"""Guingamp""",NaN
+"""Villefort""",1050.0
+"""Pouzac""",NaN
+"""Baud""",6.0
+"""Miniac""",366.0
+"""Bon-Encontre""",0.0
+"""Velars""",NaN
+"""Holtzheim""",NaN
+"""Marcheprime""",1320.0
+"""Serrières""",NaN
+"""Labarthe-Inard""",NaN
+"""Savoyeux""",12.0
+"""Chevilly""",NaN
+"""Lafarge""",27.0
+"""Le Verdon""",72.0
+"""Reims-Maison-Blanche""",384.0
+"""St-Germain-en-Laye-Grande-Ceinture""",NaN
+"""Brazey-en-Plaine""",60.0
+"""La Plaine-Voyageurs""",NaN
+"""St-Bonnet-de-Rochefort""",0.0
+"""St-Éloy""",10.0
+"""Port-le-Grand""",NaN
+"""Brebières-Sud""",NaN
+"""Bosmoreau-les-Mines""",1.0
+"""Ostheim-Beblenheim""",NaN
+"""Frontenex""",30.0
+"""Les Flachères""",NaN
+"""Laigneville""",NaN
+"""Lugos""",1332.0
+"""Versigny""",NaN
+"""Fère-en-Tardenois""",14.0
+"""Caudrot""",NaN
+"""Saulieu""",120.0
+"""Laneuveville-devant-Nancy""",NaN
+"""St-Médard-d'Eyrans""",NaN
+"""Penhoët""",0.0
+"""Chancelade""",0.0
+"""La Forge""",0.0
+"""Oradour-sur-Vayres""",3.0
+"""Pont-de-Rungis-Aéroport-d'Orly""",NaN
+"""Bully-Grenay""",NaN
+"""St-Martin-Sail-les-Bains""",NaN
+"""St-André-de-Lidon""",2.0
+"""Vieilleville""",13.0
+"""Mauléon-St-Aubin""",42.0
+"""Molphey""",144.0
+"""Longfossé""",NaN
+"""Rolleville""",NaN
+"""Taulé-Henvic""",0.0
+"""St-Vincent-Ste-Cécile""",0.0
+"""Perpignan""",182.0
+"""Vonnas""",NaN
+"""Trégonneau-Squiffiec""",NaN
+"""Clères""",21.0
+"""Poligny""",392.0
+"""St-Hilaire-de-Brethmas""",660.0
+"""Juan-les-Pins""",NaN
+"""Aiguebelette-le-Lac""",287.0
+"""Sargé-sur-Braye""",NaN
+"""Méricourt-Ribemont""",NaN
+"""Armentières""",0.0
+"""Saulon""",18.0
+"""Engayresque""",589.0
+"""Mavaleix""",36.0
+"""Villeneuve-l'Archevêque""",NaN
+"""La Basse-Indre-St-Herblain""",NaN
+"""Soudeilles""",6.0
+"""St-Sauveur-Châteauneuf""",15.0
+"""Calvi""",0.0
+"""Magneux-Courlandon""",280.0
+"""St-Parres-lès-Vaudes""",90.0
+"""Tonnerre-TGV""",NaN
+"""Basta-les-Forges""",1290.0
+"""Vielmur-sur-Agout""",6.0
+"""Feuguerolles-St-André""",0.0
+"""Aubin""",18.0
+"""Grenade-sur-l'Adour""",NaN
+"""Lille CHR""",NaN
+"""Sermaise""",NaN
+"""Vanvey-Villiers""",272.0
+"""Albias""",0.0
+"""Brion-Jumelles""",2.0
+"""Anchamps""",468.0
+"""St-Louis-les-Aygalades""",NaN
+"""Dannemarie-Velesmes""",NaN
+"""Luc-en-Diois""",NaN
+"""Valence""",NaN
+"""Viescamp-sous-Jalles""",119.0
+"""Blaisy-Bas""",NaN
+"""Invalides""",NaN
+"""Montcornet""",24.0
+"""Harnes-Halte""",NaN
+"""Boissise-le-Roi""",NaN
+"""Badaroux""",264.0
+"""Paris-La Chapelle-Évangile""",NaN
+"""Eurville-Bienville""",NaN
+"""Craon""",2.0
+"""Viricelles-Chazelles-sur-Lyon""",NaN
+"""Besançon-Franche-Comté-TGV""",NaN
+"""Bac-St-Maur""",0.0
+"""Corre""",1.0
+"""Freyming-Merlebach""",310.0
+"""Prades-Molitg-les-Bains""",NaN
+"""St-Bérain""",NaN
+"""Courcelles-sur-Blaise""",12.0
+"""Baccarat""",24.0
+"""Fabrègues""",16.0
+"""St-Étienne-de-St-Geoirs""",5.0
+"""Sarras""",NaN
+"""Fontvannes""",NaN
+"""St-Vallier-sur-Rhône""",NaN
+"""Montluçon-Eau""",689.0
+"""Jatxou""",24.0
+"""Marienthal""",49.0
+"""Notre-Dame-d'Oé""",0.0
+"""Somme-Tourbe""",195.0
+"""Éloyes""",34.0
+"""Alzonne""",NaN
+"""Toucy-Moulins""",4.0
+"""Combreux""",NaN
+"""Lécourt""",152.0
+"""Bischoffsheim""",NaN
+"""Urdos""",NaN
+"""Cordemais""",NaN
+"""Vinça""",NaN
+"""Meursault""",NaN
+"""Poussay""",NaN
+"""St-Brice-Courcelles""",468.0
+"""Souvans""",41.0
+"""Le Creusot""",NaN
+"""Balaruc""",0.0
+"""St-Thibault (Aube)""",32.0
+"""Le Theil-de-Bretagne""",NaN
+"""St-Girons""",0.0
+"""Châteauneuf-sur-Loire""",6.0
+"""Chamelet""",NaN
+"""Lamotte-Beuvron""",NaN
+"""Tavera""",224.0
+"""Ebblinghem""",NaN
+"""Manot""",0.0
+"""Peille""",NaN
+"""Lauris""",NaN
+"""Capdenac""",240.0
+"""Hayange""",49.0
+"""Le Vieux-Briollay""",NaN
+"""Le Pontet""",NaN
+"""Herchies""",NaN
+"""Castelnaudary""",NaN
+"""St-Germain-de-Tallevende""",0.0
+"""St-Geours""",826.0
+"""Damiatte-St-Paul""",10.0
+"""Ajaccio""",0.0
+"""Rodez""",136.0
+"""Campagnan""",66.0
+"""St-Hilaire-Peyroux""",62.0
+"""Pietralba""",0.0
+"""Allanche""",65.0
+"""St-Sever (Landes)""",142.0
+"""Aubigny-les-Pothées""",0.0
+"""Prouvy-Thiant""",NaN
+"""Brétigny""",NaN
+"""Daoulas""",30.0
+"""Ancemont""",184.0
+"""Corvol-l'Orgueilleux""",0.0
+"""Garges-Sarcelles""",NaN
+"""Soubie""",62.0
+"""St-Géry""",NaN
+"""Matougues""",NaN
+"""Soultz (Haut-Rhin)""",0.0
+"""Saultain""",NaN
+"""Les Jeannins""",NaN
+"""St-Martory""",NaN
+"""Loivre""",5.0
+"""Sarrewerden""",40.0
+"""Joudreville""",2.0
+"""Pérenchies""",NaN
+"""Combourg""",NaN
+"""Belz-Ploemel""",0.0
+"""Porta""",NaN
+"""Marseillan-Plage""",0.0
+"""Aiton-Bourgneuf""",455.0
+"""Pont-St-Vincent""",NaN
+"""Villenauxe""",0.0
+"""Grand-Verly-Vadencourt""",16.0
+"""Lyon-Perrache-Marchandises""",NaN
+"""Montoir-de-Bretagne""",NaN
+"""La Hutte-Coulombiers""",98.0
+"""St-Denis-Catus""",NaN
+"""Foëcy""",NaN
+"""Donzenac""",NaN
+"""Monteux""",3.0
+"""St-Ouen-du-Breuil""",2.0
+"""Arles""",NaN
+"""La Ferté-Gaucher""",NaN
+"""Marais-de-Lomme""",NaN
+"""St-Léonard-de-Noblat""",NaN
+"""St-Léonard""",34.0
+"""Sailly-sur-la-Lys""",NaN
+"""Vézelise""",NaN
+"""Chemillé""",30.0
+"""Montfavet""",NaN
+"""Le Pournel""",220.0
+"""Carantilly-Marigny""",1032.0
+"""Vernoy""",0.0
+"""Pierrelatte""",NaN
+"""Amphion-les-Bains""",NaN
+"""Châtillon-sur-Loire""",NaN
+"""La Rochefoucauld""",351.0
+"""Strasbourg-Port-du-Rhin""",0.0
+"""Steenwerck""",NaN
+"""Colleret""",NaN
+"""Fos-Mériquette""",0.0
+"""Heyrieux""",NaN
+"""Schwindratzheim""",NaN
+"""St-Laurent-St-Julien""",780.0
+"""St-Laurent-d'Oingt""",NaN
+"""Couville""",130.0
+"""La Machine""",NaN
+"""Parempuyre""",1060.0
+"""Lathus""",28.0
+"""Vassy-Etaule""",0.0
+"""Maroeuil""",NaN
+"""Brélidy-Plouëc""",NaN
+"""Le Vaudreuil-St-Étienne""",0.0
+"""St-Étienne-Nozay""",NaN
+"""Le Chambon-Feugerolles""",NaN
+"""Paimpol""",0.0
+"""La Roche-des-Arnauds""",30.0
+"""Piennes""",0.0
+"""Hyèvre-Paroisse""",NaN
+"""Ladon""",NaN
+"""Launois""",858.0
+"""Villefranche-sur-Cher""",NaN
+"""Mamirolle""",NaN
+"""Noyon""",NaN
+"""Mauves-sur-Loire""",NaN
+"""Capvern""",NaN
+"""Ligueux""",27.0
+"""Calissanne""",NaN
+"""Chemilly-Appoigny""",NaN
+"""Aulnois-Bulgneville""",3.0
+"""Arleux""",NaN
+"""La Furane""",0.0
+"""Courcy-Brimont""",0.0
+"""La Ferté-Macé""",0.0
+"""Verberie""",56.0
+"""Neufchâtel-en-Bray""",NaN
+"""Leval""",NaN
+"""Pont-Cardinet""",NaN
+"""Ham-en-Artois""",NaN
+"""Le Rody""",NaN
+"""La Ricamarie""",NaN
+"""Nyers""",NaN
+"""Gémozac""",0.0
+"""Bondy""",NaN
+"""Pierrefitte-Nestalas""",0.0
+"""St-Omer""",NaN
+"""Beaucourt""",0.0
+"""Podensac""",NaN
+"""Chilleurs-Montigny""",NaN
+"""Donges-Bonne Nouvelle""",NaN
+"""Les Clouzeaux""",200.0
+"""La Ferté-St-Aubin""",NaN
+"""Le Péage-de-Roussillon""",NaN
+"""Paulhan""",95.0
+"""Avrée""",NaN
+"""Noyant-la-Gravoyère""",72.0
+"""Grisolles""",NaN
+"""Lomme""",NaN
+"""Bessines""",0.0
+"""Futuroscope""",NaN
+"""Menaucourt""",2.0
+"""Lescherolles""",NaN
+"""Montbéliard""",NaN
+"""Breteil""",NaN
+"""Bourg-le-Roi""",104.0
+"""Portes""",NaN
+"""Lens""",NaN
+"""St-Rivalain""",6.0
+"""Les Ormes-sur-Voulzie""",0.0
+"""Monnaie""",NaN
+"""Bonnemain""",NaN
+"""Raon-l'Étape""",21.0
+"""Tergnier""",NaN
+"""Beaujeu""",0.0
+"""Creutzwald""",0.0
+"""Port-Vendres""",62.0
+"""Labarthe-Avezac""",0.0
+"""Les Yvris-Noisy-le-Grand""",NaN
+"""Rosières-aux-Salines""",NaN
+"""Lahonce""",0.0
+"""Magny-Fauverney""",80.0
+"""Osséja""",NaN
+"""Bray-Dunes""",0.0
+"""Pernes-Camblain""",NaN
+"""Aouste-sur-Sye""",NaN
+"""Peltre""",756.0
+"""Pont-à-Mousson""",NaN
+"""Milhaud""",101.5
+"""St-Loup""",0.0
+"""St-Marcellin (Loire)""",0.0
+"""Châtres (Loir-et-Cher)""",NaN
+"""St-Rome-de-Cernon""",525.0
+"""Théziers""",NaN
+"""Sardy-lès-Épiry""",45.0
+"""Barbonne-Fayel""",20.0
+"""St-Georges-de-Luzençon""",544.0
+"""Bourbon-Lancy-Le Fourneau""",13.0
+"""Decize""",NaN
+"""St-Julien-Clénay""",NaN
+"""Fromental""",NaN
+"""St-Michel-sur-Meurthe""",9.0
+"""Moissac""",NaN
+"""Colmar-St-Joseph""",0.0
+"""Béna-Fanes""",NaN
+"""Méru""",NaN
+"""Xeuilley""",NaN
+"""St-Maur-Créteil""",NaN
+"""La Frette-Montigny""",NaN
+"""Pont-Érambourg""",10.0
+"""Pont-les-Brie""",NaN
+"""St-Pierre-d'Albigny""",495.0
+"""Sorcy""",NaN
+"""Ambronay-Priay""",0.0
+"""Jaleyrac-Sourniac""",413.0
+"""Ahun""",0.0
+"""Durtol-Nohanent""",708.0
+"""Boué""",9.0
+"""Le Theil-La Rouge""",NaN
+"""Moirans""",NaN
+"""Novella""",13.0
+"""Barenton-Cohartille""",4.0
+"""Nesle-St-Saire""",NaN
+"""Hausbergen""",NaN
+"""Essigny-le-Grand""",NaN
+"""Giat""",1025.0
+"""Fresne-St-Mamès""",15.0
+"""Centron""",52.0
+"""Fontaines-sur-Saône""",NaN
+"""Charbonnières-les-Bains""",NaN
+"""Layrac""",7.0
+"""Nieudan-St-Victor""",0.0
+"""Grandvillars""",NaN
+"""Cognières""",4.0
+"""Dercy-Froidmont""",0.0
+"""Orgon""",NaN
+"""Colomiers-Lycée-International""",NaN
+"""Lortet""",4.0
+"""Mullerhof""",NaN
+"""Le Buisson""",55.0
+"""La Chaux-des-Crotenay""",238.0
+"""Campo-dell-Oro""",74.0
+"""Orval-Hyenville""",940.0
+"""Herblay""",NaN
+"""Château-Chinon""",0.0
+"""Hesdin""",28.0
+"""Cons-la-Grandville""",6.0
+"""Savenay""",NaN
+"""Évreux-Embranchement""",420.0
+"""Montbizot""",38.0
+"""St-André-de-Cubzac""",NaN
+"""Yvré-l'Évêque""",NaN
+"""Verquigneul""",1686.6111111111113
+"""Lupino""",7.51666666666666
+"""Chambretaud""",9.0
+"""Isbergues""",NaN
+"""Fépin""",280.0
+"""Peyruis-Les Mées""",NaN
+"""Maranville""",NaN
+"""St-Laurent-d'Olt""",609.0
+"""Cros-de-Cagnes""",NaN
+"""Wissembourg""",0.0
+"""Chevanceaux""",6.0
+"""St-Pourçain-sur-Sioule""",0.0
+"""Remoulins-Pont-du-Gard""",NaN
+"""Mérens-les-Vals""",NaN
+"""St-Denis-sur-Sarthon""",5.0
+"""Époisses""",0.0
+"""Marguerittes""",0.0
+"""Villemurlin""",4.0
+"""Lusignan""",NaN
+"""Étampes""",NaN
+"""Flesselles""",NaN
+"""Chabris""",121.0
+"""Evry-Val de Seine""",NaN
+"""Montceaux-Vindecy""",36.0
+"""Chailly-Boissy-Le Châtel""",NaN
+"""Thédirac-Peyrilles""",NaN
+"""Joinville-le-Pont""",NaN
+"""Long-Le Catelet""",NaN
+"""Varennes-sur-Allier""",NaN
+"""St-Eulien""",NaN
+"""Talizat""",0.0
+"""St-Romain-Lachalm""",NaN
+"""Walbach""",72.0
+"""Orléans""",0.0
+"""Divonne-les-Bains""",0.0
+"""Alençon""",110.0
+"""Stains-Cerisaie TT""",NaN
+"""La Bâthie""",66.0
+"""Florange""",96.0
+"""St-Saturnin-St-Bonnet""",189.0
+"""Toury""",NaN
+"""Lamalou-les-Bains""",11.0
+"""Modane-Berchette""",92.0
+"""Gravenchon-Port-Jérome""",0.0
+"""Phalempin""",NaN
+"""Landébia""",0.0
+"""La Houssaye-Crèvecoeur""",NaN
+"""Venejan""",NaN
+"""Anché-Voulon""",NaN
+"""Woincourt""",NaN
+"""Blou-St-Philbert""",NaN
+"""La Palud""",NaN
+"""Hodeng-Senarpont""",NaN
+"""Baume-les-Dames""",NaN
+"""Prunières""",70.0
+"""Gurmençon""",NaN
+"""Envermeu""",0.0
+"""Solférino""",1326.0
+"""Aspach""",0.0
+"""Vieux-Thann ZI""",NaN
+"""Ippling""",966.0
+"""Anor""",0.0
+"""Grivillers""",NaN
+"""Melun""",NaN
+"""St-Père-en-Retz""",4.0
+"""St-Martin-de-la-Place""",NaN
+"""St-Géniès-Montfaucon""",NaN
+"""Savaggio""",308.0
+"""Burnhaupt""",2.0
+"""Dieuze""",0.0
+"""Serres""",NaN
+"""Neuilly-lès-Dijon""",0.0
+"""Hautefage-Auradou""",28.0
+"""Générac""",0.0
+"""Chevrières""",NaN
+"""Corseul-Languenan""",130.0
+"""Gevrey-Chambertin""",NaN
+"""St-Cyprien-en-Dordogne""",0.0
+"""Massiac""",44.0
+"""Neuville-de-Poitou""",8.0
+"""Anneville-sur-Scie""",85.0
+"""Auffay""",57.0
+"""Tincques""",NaN
+"""Boissy-St-Léger""",NaN
+"""Rai-Aube""",NaN
+"""Longeray-Léaz""",NaN
+"""Gerbéviller""",10.0
+"""Peillon-Ste-Thècle""",NaN
+"""Chartres""",NaN
+"""Montélimar""",NaN
+"""Nançois-Tronville""",NaN
+"""St-Germain-du-Bois-Devrouze""",84.0
+"""Pluvigner""",0.0
+"""Pompadour""",30.0
+"""Chamalières-sur-Loire""",NaN
+"""Pont-l'Évêque""",8.0
+"""Sornac-St-Rémy""",12.0
+"""Talais""",210.0
+"""Pont-Ste-Maxence""",NaN
+"""Mantes-Station""",NaN
+"""L'Hôpital (Loire)""",NaN
+"""Émerainville-Pontault-Combault""",NaN
+"""Pont-Remy""",NaN
+"""Reichshoffen-Usines""",0.0
+"""Champagne-sur-Oise""",NaN
+"""Metz-Ville""",1345.0
+"""Niederstinzel""",22.0
+"""Villeneuve-d'Aveyron""",255.0
+"""Fresnoy-lès-Roye""",NaN
+"""Sully-sur-Loire""",0.0
+"""Eyguians-Orpierre""",NaN
+"""Aumale""",NaN
+"""Incheville""",NaN
+"""Paris-La Chapelle""",NaN
+"""Pagny-sur-Moselle""",0.0
+"""Paris-Gare-de-Lyon-Souterrain""",NaN
+"""La Croix-du-Prince""",NaN
+"""Chaponval""",NaN
+"""Hendaye""",0.0
+"""Mutrécy""",6.0
+"""Dachstein""",NaN
+"""Prégilbert""",NaN
+"""Baigts-de-Béarn""",NaN
+"""Avignon-Centre""",NaN
+"""Les Noues""",NaN
+"""Astaffort""",12.0
+"""Urmatt""",NaN
+"""Garancières-la-Queue""",NaN
+"""Chaumont-en-Vexin""",NaN
+"""Le Touquet-Aéroport""",0.0
+"""La Madeleine-sur-Lot""",0.0
+"""Baisieux""",0.0
+"""Courtalain-St-Pellerin""",NaN
+"""L'Isle-d'Abeau""",NaN
+"""Val-d'Argenteuil""",NaN
+"""Auneau-Ville""",0.0
+"""Souillac""",NaN
+"""Épinay-sur-Seine TT""",NaN
+"""Plaintel""",8.0
+"""Saussay-St-Martin""",0.0
+"""Chatelay-Chissey""",416.0
+"""Les Houches""",NaN
+"""Houlgate""",4.0
+"""Neuilly-le-Bisson""",0.0
+"""St-Benoît (Vienne)""",NaN
+"""Cires-lès-Mello""",NaN
+"""Gemeaux""",0.0
+"""Hyencourt-le-Grand""",NaN
+"""St-Hilaire-St-Nazaire""",NaN
+"""Bornel-Belle-Église""",NaN
+"""Écully-la-Demi-Lune""",NaN
+"""Vitry-sur-Seine""",NaN
+"""Châtenay-sur-Seine""",0.0
+"""Génissiat""",NaN
+"""Yolet-le-Doux""",143.0
+"""Montvalent""",135.0
+"""Aigrefeuille-Le Thou""",NaN
+"""Issoudun""",NaN
+"""Comines""",0.0
+"""Bavay""",NaN
+"""Rully""",NaN
+"""Graveson-Maillane""",NaN
+"""Salon-la-Tour""",NaN
+"""Forêt-de-la-Londe (PK)""",NaN
+"""Neuville-sur-Saône""",NaN
+"""Montreuil-sur-Mer""",18.0
+"""Le Perray""",NaN
+"""Abbecourt""",NaN
+"""Briare""",NaN
+"""St-Étienne-Menet""",413.0
+"""Fossé-Marolles""",0.0
+"""Auvers (Manche)""",0.0
+"""St-Jean-Pla-de-Corts""",3.0
+"""Hettange-Grande""",132.0
+"""Gouttières""",28.0
+"""Montils-Colombiers""",NaN
+"""Villeneuve-de-Berg""",24.0
+"""La Beuvrière""",NaN
+"""Tronget""",128.0
+"""Croix-Wasquehal""",NaN
+"""Parthenay""",NaN
+"""La Croix-de-Méan""",NaN
+"""St-Pierre-d'Argençon""",0.0
+"""Azerailles""",21.0
+"""Aubigné-Racan""",32.0
+"""Auxonne""",216.0
+"""St-Aubin (Jura)""",4.0
+"""Sète (IE)""",37.0
+"""Lyon-Guillotière (Scaronne)""",NaN
+"""La Pointe-Bouchemaine""",NaN
+"""Gilly-sur-Loire""",12.0
+"""Axat (Aude)""",252.0
+"""Lérouville""",NaN
+"""Belfort-Montbéliard-TGV""",NaN
+"""Marseille-Maritime-Canet""",NaN
+"""Feuquerolles""",NaN
+"""Dannemarie""",NaN
+"""Cugand""",0.0
+"""Conlie""",NaN
+"""Montessuy""",0.0
+"""Roissy-Aéroport-Charles-de-Gaulle 1""",0.0
+"""Ruffec""",NaN
+"""Xermaménil-Lamath""",0.0
+"""Marignac-St-Béat""",16.0
+"""La Crèche""",NaN
+"""Aubiat""",204.0
+"""Lacour d'Arcenay""",NaN
+"""Argenton-sur-Creuse""",NaN
+"""Thiat-Oradour""",24.0
+"""Le Bousquet-d'Orb""",264.0
+"""Paris-Gare-de-Lyon""",NaN
+"""Champagnac-les-Mines""",560.0
+"""Chaugey""",78.0
+"""Teting""",192.0
+"""Fos-Graveleau (IE)""",0.0
+"""Cerisi-Belle-Étoile""",50.0
+"""Noidans-le-Ferroux""",12.0
+"""Sillery""",6.0
+"""Musée-d'Orsay""",NaN
+"""Savigny (Ardennes)""",174.0
+"""Monsempron-Libos""",0.0
+"""Boissy-l'Aillerie""",NaN
+"""Wihr-au-Val-Soultzbach-les-Bains""",70.0
+"""Anglars-Nozac""",NaN
+"""Revel-Sorèze""",24.0
+"""Sous-Péron""",NaN
+"""Marcilly-sur-Eure""",NaN
+"""Ste-Néomaye""",NaN
+"""Behereharta""",0.0
+"""Joncet""",NaN
+"""Bidarray-Pont-Noblia""",18.0
+"""Ansac""",0.0
+"""Froncles""",NaN
+"""Heugnes""",72.0
+"""Portes-de-Vesoul""",NaN
+"""Pontcharra-St-Forgeux""",NaN
+"""Leyment""",NaN
+"""La Boisse""",NaN
+"""Creveney-Saulx""",NaN
+"""Avesnelles""",NaN
+"""Aspiran""",52.0
+"""Campagnac-St-Geniez""",600.0
+"""La Joux""",NaN
+"""Pantin""",NaN
+"""Almenêches""",98.0
+"""Mâcon-Loché-TGV""",NaN
+"""Ligny""",0.0
+"""Myennes""",NaN
+"""Uzerche""",NaN
+"""Varennes-le-Grand""",NaN
+"""Baupte""",9.0
+"""Chambly""",NaN
+"""Menilles""",NaN
+"""St-Romain-de-Benet""",4.0
+"""Nogent-sur-Vernisson""",NaN
+"""Ozoir-la-Ferrière""",NaN
+"""Pompierre""",NaN
+"""Bliesbrück""",20.0
+"""Grande-Synthe""",0.0
+"""St-Didier (Côte-d'Or)""",133.0
+"""Hyères""",NaN
+"""Compans""",2.0
+"""Saales""",NaN
+"""Boiscommun""",NaN
+"""St-Martin-Bellevue""",NaN
+"""Clion-sur-Seugne""",NaN
+"""Chauny""",NaN
+"""Montérolier-Buchy""",NaN
+"""Bellou-en-Houlme""",36.0
+"""Pringy""",NaN
+"""Cannes""",NaN
+"""St-Germain-du-Puy""",NaN
+"""Pontailler-sur-Saône""",12.0
+"""Attichy""",NaN
+"""Rech""",9.0
+"""St-Pardoux""",NaN
+"""La Chapelle-Vendômoise""",7.0
+"""Barbery""",2.0
+"""Sampanges""",NaN
+"""Ozouer-le-Voulgis""",NaN
+"""L'Isle-sur-le-Doubs""",NaN
+"""Lozanne""",NaN
+"""Les Epesses""",8.0
+"""Maing-Famars""",NaN
+"""La Bleuse-Borne""",NaN
+"""Chissay-en-Touraine""",NaN
+"""Loudrefing""",195.0
+"""Cognin""",351.0
+"""St-Just-d'Avray""",NaN
+"""La Ville-Gozet""",430.0
+"""Beauzac""",NaN
+"""Limoges-Puy-Imbert""",NaN
+"""Engenville""",NaN
+"""St-Hilaire (Lot-et-Garonne)""",NaN
+"""Simiane""",NaN
+"""Beuxes""",725.0
+"""St-Rémy (Calvados)""",12.0
+"""Menars""",NaN
+"""Jarménil""",70.0
+"""Cessy""",NaN
+"""Vellexon""",16.0
+"""Torfou""",4.0
+"""Cieurac (Lot)""",NaN
+"""La Tour-de-Salvagny""",NaN
+"""Schopperten""",42.0
+"""Viazac""",0.0
+"""Glos-Montfort""",0.0
+"""Gommegnies""",NaN
+"""Ur-les-Escaldes""",NaN
+"""Ruminghem""",NaN
+"""Gancourt-St-Étienne""",NaN
+"""Paradis""",NaN
+"""Noyal-sur-Brutz""",NaN
+"""Eichhoffen""",NaN
+"""Mulhouse-Dornach""",NaN
+"""St-Pé-de-Bigorre""",NaN
+"""Jeumont""",0.0
+"""Agde""",NaN
+"""Coursan""",NaN
+"""Mesnil-Clinchamps""",50.0
+"""Villers-Bretonneux""",NaN
+"""Domène""",47.0
+"""Grandris-Allières""",NaN
+"""Boisseaux""",NaN
+"""Crouy""",0.0
+"""Montigny-les-Monts""",35.0
+"""Noyen""",NaN
+"""Pers-Jussy-Chevrier""",NaN
+"""Chalais""",NaN
+"""Chaudenay (Haute-Marne)""",NaN
+"""Ouest-Ceinture""",NaN
+"""Mouy-Bury""",NaN
+"""St-Chély-d'Apcher""",301.0
+"""Roye (Somme)""",NaN
+"""Pihen""",0.0
+"""Mas-Stes-Puelles""",NaN
+"""Serquigny""",0.0
+"""Vienne""",NaN
+"""La Chapelle-St-Ursin-Bourg""",0.0
+"""Magland""",NaN
+"""Vennecy""",NaN
+"""St-Nom-la-Bretêche-Forêt-de-Marly""",0.0
+"""Luneray""",121.0
+"""Maubourguet""",NaN
+"""Lancerf""",NaN
+"""Lusigny""",NaN
+"""Vers""",NaN
+"""Lyon-Croix-Rousse""",NaN
+"""Montmélian""",729.0
+"""Gigny-Brandonvillers""",4.0
+"""Ménévillers""",81.0
+"""Ors""",NaN
+"""Le Bas-Meudon""",NaN
+"""Le Châtelet""",874.0
+"""Moulin-Galant""",NaN
+"""Béziers""",NaN
+"""St-Félix""",0.0
+"""Brives-Chérac""",0.0
+"""Martres-Tolosane""",NaN
+"""St-Dizier""",NaN
+"""St-Amand-Montrond-Orval""",413.0
+"""Cadaujac""",NaN
+"""Woippy (IE)""",1156.0
+"""Ordizan""",NaN
+"""St-Médard-de-Guizières""",0.0
+"""Ponte-Nuovo""",380.0
+"""Floirac (Lot)""",112.0
+"""Labège-Innopole""",NaN
+"""La Brohinière""",NaN
+"""Vanves-Malakoff""",NaN
+"""Wambrechies""",NaN
+"""Domfront (Orne)""",14.0
+"""Taverny""",NaN
+"""St-Gervais-Châteauneuf""",30.0
+"""St-Aulaire""",18.0
+"""Nouan-le-Fuzelier""",NaN
+"""Guimiliau""",NaN
+"""Courrières""",NaN
+"""Meximieux-Pérouges""",NaN
+"""Lesquin""",NaN
+"""Bohain""",NaN
+"""La Mesnière""",8.0
+"""St-Michel-les-Portes""",NaN
+"""St-Chamond""",NaN
+"""St-Alyre""",119.0
+"""Chaudeney-sur-moselle""",0.0
+"""Crain""",NaN
+"""Laragne""",NaN
+"""St-Marcel-ls-Chalon""",0.0
+"""Azincourt-Garage""",0.0
+"""Gouhenans""",0.0
+"""Ste-Tulle""",NaN
+"""Les Chartreux""",NaN
+"""Quiéry-la-Motte""",0.0
+"""Neuilly-St-Front""",20.0
+"""Bailleul""",NaN
+"""Pontorson-Mont-St-Michel""",570.0
+"""Joeuf""",960.0
+"""Frugières-le-Pin""",1258.0
+"""Autrey-Ste-Hélène""",18.0
+"""St-Julien-les-Fumades""",10.0
+"""Brest""",0.0
+"""Séon-St-Henry""",NaN
+"""Le Breuil-sur-Couze""",1240.0
+"""St-Leu-d'Esserent""",NaN
+"""Murat""",108.0
+"""L'Escarène""",NaN
+"""St-Gobert-Rougeries""",0.0
+"""Nexon""",20.0
+"""Marseille-Prado""",0.0
+"""Nomain-Ouvignies""",1177.8815462315497
+"""Aiglun""",6.0
+"""Gourchelles""",NaN
+"""Romilly-la-Puthenaye""",616.0
+"""Doussard""",0.0
+"""St-Gervasy-Bezouce""",NaN
+"""Artix""",NaN
+"""Romescamps""",NaN
+"""Flaujac""",192.0
+"""Cahuzac""",207.0
+"""Étaules-Bourg""",160.0
+"""St-Sulpice-Laurière""",NaN
+"""Celles-sur-Durolle""",NaN
+"""Chelles-Gournay""",NaN
+"""La Voulte-sur-Rhône""",NaN
+"""Duclair""",NaN
+"""Auxillac""",621.0
+"""Fos-sur-Mer""",22.0
+"""Escaudoeuvres""",NaN
+"""Flers""",44.0
+"""Hauteville-Gondon""",16.0
+"""Bernac-Debat""",NaN
+"""Aubignan-Loriol""",0.0
+"""Rambert-Preignan""",0.0
+"""Dieppe""",0.0
+"""St-Sever""",44.0
+"""Émagny""",0.0
+"""St-Dié-des-Vosges""",0.0
+"""L'Arinella""",4.321645021645021
+"""La Celle-Corrèze""",NaN
+"""Aime-La Plagne""",42.0
+"""Rougemont""",6.0
+"""Paris-Nord-Souterraine""",NaN
+"""Lannion""",0.0
+"""Villeneuve-sur-Allier""",NaN
+"""Escou""",NaN
+"""Les Ormes-sur-Vienne""",NaN
+"""Lutterbach-Tram-Train""",0.0
+"""Migné-les-Lourdines""",0.0
+"""La Villeneuve-au-Chène""",NaN
+"""Le Breuil (Rhône)""",NaN
+"""Quimperlé""",228.0
+"""Origny-en-Thiérache""",0.0
+"""Gérard""",0.0
+"""Longpont""",0.0
+"""Elbeuf-Ville""",NaN
+"""Brignac""",NaN
+"""Romorantin""",0.0
+"""Accolay""",0.0
+"""Velosnes-Torgny""",456.0
+"""Villefranque""",10.0
+"""Couilly-St-Germain""",NaN
+"""Cravant-Bazarnes""",NaN
+"""Collioure""",90.0
+"""Port-St-Père-St-Mars""",NaN
+"""St-Affrique""",0.0
+"""Lamagistère""",NaN
+"""Plerguer""",420.0
+"""Grez-en-Bouère""",42.0
+"""Saumur-Rive-Gauche""",NaN
+"""Mauzens-Miremont""",28.0
+"""Liernais""",88.0
+"""Barcelonne-du-Gers""",NaN
+"""Porte-de-Clichy""",NaN
+"""Fontannes""",1260.0
+"""Mondragon""",NaN
+"""Donjeux""",NaN
+"""Bolbec-Ville""",NaN
+"""Audrieu""",1012.0
+"""Montreuil-sur-Thérain""",NaN
+"""Naucelle""",156.0
+"""Domérat""",0.0
+"""Rang-du-Fliers-Verton""",NaN
+"""Nouatre-Maillé""",NaN
+"""Trévoux""",0.0
+"""Fives""",NaN
+"""Ste-Mesme""",NaN
+"""La Coucourde-Condillac""",NaN
+"""Maurecourt""",187.37382366108244
+"""Pezens""",NaN
+"""Margaux""",912.0
+"""Gudmont""",NaN
+"""Fienvillers-Candas""",NaN
+"""Sottevast""",192.0
+"""Beaulieu-sur-Mer""",NaN
+"""Pamproux""",NaN
+"""Prémery""",6.0
+"""Miécaze""",0.0
+"""Anse""",NaN
+"""Nevian""",NaN
+"""Croth-Sorel""",NaN
+"""Publier""",NaN
+"""Rousies""",NaN
+"""Diemeringen""",616.0
+"""La Gravoine""",42.0
+"""Niherne""",53.0
+"""St-Quentin""",NaN
+"""Issou-Porcheville""",NaN
+"""Villaines""",0.0
+"""Rouilly-Geraudot""",2.0
+"""Douai""",NaN
+"""Bayard""",NaN
+"""Aubazine-St-Hilaire""",90.0
+"""Virieu-sur-Bourbre""",NaN
+"""Thiviers""",35.0
+"""Bétaille""",21.0
+"""St-Pierre-du-Vauvray""",NaN
+"""Magenta""",NaN
+"""Briouze""",26.0
+"""Ségrie-Vernie""",NaN
+"""Zu-Rhein""",NaN
+"""Bois-de-Céné""",NaN
+"""Allenc""",184.0
+"""Ste-Luce""",NaN
+"""Entraigues-sur-la-Sorgue""",3.0
+"""Château-Renard""",6.0
+"""Vaux-Montreuil""",16.0
+"""Écommoy""",20.0
+"""Pomas""",90.0
+"""Ambrières-Centre""",20.0
+"""Survilliers-Fosses""",NaN
+"""Savonnières""",NaN
+"""Négrondes""",32.0
+"""Sarrebourg""",0.0
+"""Ste-Pazanne""",NaN
+"""Mietesheim""",310.0
+"""Châtillon-d'Azergues""",NaN
+"""Poinson-Beneuvre""",230.0
+"""Boën""",NaN
+"""St-Michel-Valloire""",176.0
+"""Neuvic""",182.0
+"""Pougny-Chancy""",0.0
+"""Les Milles""",2.0
+"""Clermont-les-Fermes""",30.0
+"""Vivier-au-Court""",0.0
+"""Oberhergheim""",8.0
+"""St-Émilion""",0.0
+"""Clermont-en-Argonne""",427.0
+"""Jouy-sur-Morin-Le Marais""",NaN
+"""Gignac-Cressensac""",NaN
+"""Albert""",NaN
+"""Iguérande""",22.0
+"""Les Bordes""",0.0
+"""St-Denis-près-Martel""",87.0
+"""Kerhuon""",NaN
+"""Prauthoy""",8.0
+"""Trappes-Marchandises""",NaN
+"""Selongey""",5.0
+"""Faverolles""",NaN
+"""Allée Royale""",NaN
+"""Griesbach""",0.0
+"""Belle-Isle-Bégard""",NaN
+"""Distroff""",24.0
+"""Ruffey""",NaN
+"""St-Clément-Laronxe""",0.0
+"""Trèbes""",NaN
+"""Jonzac""",NaN
+"""Miribel""",NaN
+"""Fours""",NaN
+"""Pouxeux""",63.0
+"""Les Sables-d'Olonne""",0.0
+"""La Rivière-St-Sauveur""",0.0
+"""Pont-de-Bois""",NaN
+"""Jolimetz-Herbignies""",NaN
+"""Vivy""",NaN
+"""Arnage""",0.0
+"""Villey-Crécey""",182.0
+"""Nefiach""",NaN
+"""Le Meux-la-Croix-St-Ouen""",NaN
+"""Moulins-sur-Yèvre""",NaN
+"""Walbourg""",48.0
+"""Canet""",42.0
+"""Thourotte""",NaN
+"""Watten-Éperlecques""",NaN
+"""Mennecy""",NaN
+"""Montbazin-Gigean""",42.0
+"""Eurre""",NaN
+"""Faverges""",1.0
+"""St-Étienne-Le Clapier""",NaN
+"""St-Jean-le-Centenier""",18.0
+"""Exideuil-sur-Vienne""",896.0
+"""Chevrier-Vulbens""",NaN
+"""Prunay""",10.0
+"""La Brigue""",6.0
+"""Mairy-sur-Marne""",NaN
+"""Senozan""",NaN
+"""Les Ramassiers""",NaN
+"""Fourtic""",NaN
+"""Fromentel""",14.0
+"""Mirecourt""",0.0
+"""Cantaous-Tuzaguet""",NaN
+"""Turenne""",31.0
+"""Plouigneau""",NaN
+"""Bessan""",0.0
+"""Dirinon Loperhet""",0.0
+"""St-Martin-de-la-Cluze""",NaN
+"""Olargues""",35.0
+"""Lumbres""",NaN
+"""Patay""",14.0
+"""Montpellier Sud-de-France""",280.5
+"""Prelles""",16.0
+"""Coignières""",NaN
+"""Champagne-sur-Seine""",NaN
+"""St-Agnan""",10.0
+"""Maresché""",68.0
+"""Fougères""",0.0
+"""Andrest""",NaN
+"""Terrasson""",182.0
+"""Chivres-en-Laonnois""",28.0
+"""Cametours""",1012.0
+"""Versailles-Rive-Gauche""",NaN
+"""St-Montant""",NaN
+"""Étais (GS)""",NaN
+"""Vaux-en-Bugey""",3.0
+"""Ris-Châteldon""",63.0
+"""Brimeux""",24.0
+"""Oberhoffen-Camp-de-Haguenau""",24.0
+"""Woippy""",1155.0
+"""Villepatour-Presles""",NaN
+"""Surat""",8.0
+"""Paris-Bercy-Charolais""",NaN
+"""Combs-la-Ville-Quincy""",NaN
+"""Quédillac""",NaN
+"""Loudéac""",14.0
+"""St-Jean-sur-Veyle""",NaN
+"""Aulnat-Aéroport""",0.0
+"""Meyzieu""",0.0
+"""Aulnoye-Aymeries""",NaN
+"""St-Ouen-l'Aumône""",NaN
+"""Arzillières-St-Rémy""",3.0
+"""Castex-Lectourois""",15.0
+"""Dierre""",NaN
+"""Livry-sur-Seine""",NaN
+"""Les Bardys""",NaN
+"""Carquefou""",0.0
+"""Thun-le-Paradis""",NaN
+"""Marseille-en-Beauvaisis""",NaN
+"""Tain-l'Hermitage-Tournon""",NaN
+"""Grandpuits-Bagneux""",NaN
+"""Kuntzig""",13.0
+"""Raves-Ban-de-Laveline""",NaN
+"""Le Moulin-des-Ponts""",41.0
+"""Montpezat""",NaN
+"""Bons-en-Chablais""",NaN
+"""Amécourt-Talmontier""",NaN
+"""Monetois""",NaN
+"""Hunspach""",24.0
+"""Docelles-Cheniménil""",78.0
+"""Namps-Quevauvillers""",NaN
+"""Villefranche-Vernet-les-Bains""",NaN
+"""Vitry-le-François""",NaN
+"""Frontenay-Rohan""",NaN
+"""St-Florent-sur-Cher""",128.0
+"""Vaumort""",NaN
+"""Arpajon""",NaN
+"""Paris-Bercy-Rapée""",NaN
+"""Solesme""",NaN
+"""Kerhostin""",4.0
+"""Maulde-Mortagne""",0.0
+"""Thann-Centre""",NaN
+"""Ste-Croix""",34.0
+"""Hagetmau""",0.0
+"""Bergerac""",104.0
+"""Égly""",NaN
+"""Chemin-d'Antony""",NaN
+"""Argenteuil""",NaN
+"""Bernières-le-Patry""",56.0
+"""Loon-Plage""",391.52222222222224
+"""Zoufftgen""",67.0
+"""Istres""",0.0
+"""Fumel""",0.0
+"""Assier""",207.0
+"""Blangy-sur-Bresle""",NaN
+"""Lubersac""",30.0
+"""Châtres (Aube)""",NaN
+"""Champdieu""",NaN
+"""Frontignan""",72.0
+"""Laqueuille""",204.0
+"""Mirabeau""",NaN
+"""Issoire""",1218.0
+"""Les Fontinettes""",NaN
+"""Chamblet""",464.0
+"""Nérondes""",NaN
+"""Mallemoisson""",6.0
+"""Glanges""",NaN
+"""Vaveix-Issoudun""",30.0
+"""St-Julien-en-Beauchêne""",NaN
+"""Auteuil-Boulogne""",NaN
+"""Obermodern""",130.0
+"""Mont-Louis-La Cabanasse""",NaN
+"""Pougues-les-Eaux""",NaN
+"""Gault-St-Denis""",NaN
+"""Chamonix-Mont-Blanc""",NaN
+"""Trith-St-Léger""",NaN
+"""Arques (Pas-de-Calais)""",0.0
+"""Toucy-Ville""",6.0
+"""St-Ustre""",NaN
+"""Lille-Sud""",NaN
+"""Marolles-TGV""",0.0
+"""Cevins""",70.0
+"""Naussac""",247.0
+"""La Barre-Ormesson""",NaN
+"""Haubourdin-Halte""",680.3318681318686
+"""St-Mars-la-Brière""",NaN
+"""Lothiers""",NaN
+"""St-Genouph""",NaN
+"""St-Pol-de-Léon""",3.0
+"""Stiring-Wendel""",0.0
+"""Avesnes-lès-Aubert""",NaN
+"""Le Pérat""",10.0
+"""Rountzenheim""",NaN
+"""Merrey""",485.0
+"""Cheille""",720.0
+"""Lempdes (Haute-Loire)""",0.0
+"""Châtelaudren-Plouagat""",NaN
+"""Abbaretz""",NaN
+"""Ronchin""",NaN
+"""L'Hermitage-Mordelles""",NaN
+"""Cholet""",40.0
+"""Solignac-sur-Loire""",NaN
+"""Chasteaux""",NaN
+"""Claveisolles""",NaN
+"""Lille-Délivrance""",NaN
+"""Lyon-St-Exupéry-TGV""",NaN
+"""Canisy""",1050.0
+"""Zoufftgen (IE)""",0.0
+"""Figeac""",231.0
+"""Fort-l'Écluse-Collonges""",NaN
+"""Savy-Berlette""",NaN
+"""Cambo-les-Bains""",30.0
+"""Bernes""",NaN
+"""Carnolès""",NaN
+"""Pargny-sur-Saulx""",NaN
+"""Lugans""",66.0
+"""Coat-Guégan""",7.0
+"""Loisy-sur-Marne""",NaN
+"""Bours""",NaN
+"""Belval""",990.0
+"""Seurre""",88.0
+"""Lautrec""",66.0
+"""St-Vivien""",276.0
+"""La Chaussée-St-Victor""",NaN
+"""Beaucroissant""",NaN
+"""Frynaudour""",NaN
+"""Ennevelin""",NaN
+"""Étalans""",NaN
+"""Meilleray""",NaN
+"""Bergues""",NaN
+"""Wesserling""",NaN
+"""Saclas-St-Cyr""",NaN
+"""Taponnat""",464.0
+"""Diou (Indre)""",NaN
+"""Imphy""",NaN
+"""Marault""",NaN
+"""St-Barthélémy""",NaN
+"""Passenans""",360.0
+"""Mussey""",NaN
+"""Haut-de-Gan""",NaN
+"""Neuvy-sur-Loire""",NaN
+"""St-Georges-Étival""",0.0
+"""Salles-Courbatiès""",252.0
+"""Châteauvillain""",0.0
+"""Pont-de-Dore""",NaN
+"""Montiéramey""",NaN
+"""Héricourt""",0.0
+"""Carcassonne""",NaN
+"""Bazet-Oursbelille""",NaN
+"""Cenon Halte""",NaN
+"""Nîmes-Pont du Gard""",334.5
+"""La Couronne-Carro""",40.0
+"""Capestang""",0.0
+"""Tarascon""",0.0
+"""Mont-Notre-Dame""",0.0
+"""Firminy""",NaN
+"""Stenay""",481.0
+"""Auzances""",1073.0
+"""St-Étienne-Bellevue""",NaN
+"""Mars-la-Tour""",21.0
+"""Saône""",NaN
+"""La Ferté-sur-Chiers""",544.0
+"""Saincaize""",NaN
+"""Châtellerault""",NaN
+"""Valergues-Lansargues""",97.5
+"""Izeaux""",0.0
+"""Baignes-Touvérac""",0.0
+"""Vendôme-Villiers-sur-Loir""",0.0
+"""Col-de-la-Croix-Haute-Lalley""",NaN
+"""Morgny""",NaN
+"""Payns""",NaN
+"""Boran-sur-Oise""",NaN
+"""Poissy-Grande-Ceinture""",NaN
+"""Manduel-Redessan-Marchandises""",50.0
+"""Zuydcoote""",0.0
+"""La Motte-Ste-Rosseline""",0.0
+"""Argelès-sur-Mer""",116.0
+"""St-Hilaire-au-Temple""",0.0
+"""Polyclinique""",95.04632034632037
+"""Mériel""",NaN
+"""Villersexel""",4.0
+"""Lyon-Perrache""",NaN
+"""Bruges""",1122.0
+"""Montluçon-Ville""",1155.0
+"""Leforest""",NaN
+"""St-Aunès""",178.5
+"""Liffol-le-Grand""",245.0
+"""St-Didier-La Séauve""",NaN
+"""St-Jores""",16.0
+"""Froberville-Yport""",0.0
+"""Thieux-Nantouillet""",2.0
+"""Le Valdahon Camp Militaire""",NaN
+"""Barsanges""",NaN
+"""Réalville""",NaN
+"""St-Cassin-la-Cascade""",320.0
+"""Dourges""",0.0
+"""St-Pierre-le-Viger-Fontaine-le-Dun""",120.0
+"""Savigny-sur-Orge""",NaN
+"""Marseille-Maritime-Arenc""",NaN
+"""Herme""",NaN
+"""La Foulonnerie""",NaN
+"""La Bachellerie""",216.0
+"""St-Égrève-St-Robert""",NaN
+"""Sancourt""",NaN
+"""Puyoô""",NaN
+"""Les Ardoines""",NaN
+"""Metzeral""",0.0
+"""Corbeil-Essonnes""",NaN
+"""Base Aérienne""",112.0
+"""Couze""",80.0
+"""Maintenon""",NaN
+"""Trinquetaille""",NaN
+"""St-Maurice-en-Trièves""",NaN
+"""Ste-Solange""",0.0
+"""Bayeux""",1032.0
+"""St-Martin-d'Oney""",NaN
+"""St-Pierre-de-Boeuf""",NaN
+"""Villiers-en-Lieu""",NaN
+"""Herbeauvilliers""",0.0
+"""Concremiers""",0.0
+"""Beaumetz-Rivière""",0.0
+"""La Poterie""",0.0
+"""Villedieu-sur-Indre""",104.0
+"""La Genétouze""",0.0
+"""St-Béron-La Bridoire""",176.0
+"""Longpré-les-Corps-Saints""",NaN
+"""Bossay""",30.0
+"""Villeneuve-Pujaut""",NaN
+"""Villepinte""",NaN
+"""Lison""",1380.0
+"""Nuces""",8.0
+"""Mayet""",27.0
+"""Villiers-St-Georges""",0.0
+"""Damery-Boursault""",NaN
+"""Châtenois-Dolaincourt""",4.0
+"""Pothières""",242.0
+"""Crèvecoeur-le-Grand""",0.0
+"""Les Censies""",24.0
+"""St-Jean-de-Moirans""",NaN
+"""Berthelming""",0.0
+"""Le Légué""",0.0
+"""Labarde""",952.0
+"""Les Aubrais-Orléans""",0.0
+"""Fraisses-Unieux""",NaN
+"""St-Maurice-de-Beynost""",NaN
+"""Ussat-les-Bains""",NaN
+"""Nemours-St-Pierre""",NaN
+"""La Garde""",NaN
+"""Les Laumes-Alésia""",NaN
+"""Deville""",550.0
+"""Laboissière-le-Déluge""",NaN
+"""Cerbère""",0.0
+"""St-Jean-de-Bonneval""",32.0
+"""Grunhutte""",NaN
+"""Le Poirier-Université""",NaN
+"""Persan-Beaumont""",NaN
+"""Vougy""",0.0
+"""Gandrange-Amnéville""",1056.0
+"""Osmoy""",NaN
+"""Maurois""",NaN
+"""St-Laurent (Jura)""",288.0
+"""Breitenbach""",18.666666666666668
+"""Drancy""",NaN
+"""Dommartin-lès-Cuiseaux""",0.0
+"""La Roche-sur-Foron""",NaN
+"""Pignans""",NaN
+"""Thorée-les-Pins""",6.0
+"""Ste-Foy-la-Grande""",108.0
+"""Le Castelet""",NaN
+"""Valognes""",252.0
+"""St-André-de-Corcy""",10.0
+"""Villechaud""",NaN
+"""Semur-en-Auxois""",2.0
+"""Mérenvielle""",NaN
+"""Varades-St-Florent-le-Vieil""",NaN
+"""Vic-sur-Cère""",143.0
+"""Coutances""",966.0
+"""Avize""",0.0
+"""Eu""",NaN
+"""Fréteval-Morée""",NaN
+"""Cinq-Mars-la-Pile""",NaN
+"""Beutin""",0.0
+"""Hoffen""",33.0
+"""Longueville""",NaN
+"""Gommiers""",18.0
+"""Gimont-Cahuzac""",NaN
+"""Nice-Pont-Michel""",NaN
+"""Escorneboeuf""",NaN
+"""Sévérac""",84.0
+"""Sallèles-d'Aude""",0.0
+"""La Ferté-Bernard""",NaN
+"""Les Verrières""",4.0
+"""Aire-sur-l'Adour""",NaN
+"""Loures-Barbazan""",7.0
+"""Sail-sous-Couzan""",NaN
+"""Douzens""",NaN
+"""Plouvara-Plerneuf""",NaN
+"""Mazères-sur-Salat""",0.0
+"""Laval (Vosges)""",90.0
+"""Hérépian""",0.0
+"""Labarre""",NaN
+"""St-Jean-de-Thouars""",NaN
+"""Tournon""",NaN
+"""St-Gildas-des-Bois""",58.0
+"""Provenchères-sur-Fave""",NaN
+"""Villenouvelle""",NaN
+"""Berre""",NaN
+"""Boo-Silhen""",NaN
+"""Champsiaux""",10.0
+"""Niederbronn-les-Bains""",522.0
+"""Corgnac-sur-l'Isle""",0.0
+"""La Burbanche""",NaN
+"""Allègre""",44.0
+"""Fontpédrouse-St-Thomas-les-Bains""",NaN
+"""Longueville-sur-Scie""",72.0
+"""Rothau""",NaN
+"""Cavignac""",NaN
+"""Bulligny-Crezilles""",117.0
+"""Lille-Champ-de-Mars""",NaN
+"""Carly""",NaN
+"""Grancey-le-Château""",266.0
+"""Chepoix""",NaN
+"""Dourdan""",NaN
+"""Nantilly-Saumur""",NaN
+"""Lyon-St-Clair""",NaN
+"""Boulouris-sur-Mer""",NaN
+"""Conduché""",NaN
+"""Guillaucourt""",NaN
+"""Petit-Appeville""",0.0
+"""Bordeaux-Passerelle""",NaN
+"""Dambach-la-Ville""",NaN
+"""Neuilly-St-Ouen""",5.0
+"""Heissenstein""",0.0
+"""Breil-sur-Roya""",0.0
+"""St-Mandé""",NaN
+"""Vauzelles""",NaN
+"""St-Maixent-l'Ecole""",NaN
+"""Monlet""",63.0
+"""Arzviller""",NaN
+"""Port-de-Piles""",NaN
+"""Millay""",NaN
+"""Chamborigaud""",954.0
+"""Tancua""",364.0
+"""Is-sur-Tille""",0.0
+"""St-Christophe""",18.0
+"""Niversac""",272.0
+"""Tilchâtel""",162.0
+"""Sarrancolin""",4.0
+"""Gyé-sur-Seine""",200.0
+"""Liancourt-St-Pierre""",NaN
+"""Moulin-Neuf (Oise)""",NaN
+"""Romans-Bourg-de-Péage""",NaN
+"""Hénin-Beaumont""",NaN
+"""Trappes""",NaN
+"""Charmoy-Fayl-Billot""",NaN
+"""Le Canet""",NaN
+"""Latrecey""",2.0
+"""Pont-d'Héry""",216.0
+"""Chapeauroux""",1170.0
+"""Monceau-St-Waast""",NaN
+"""Terre-Neuve""",96.0
+"""Saulxures""",NaN
+"""Feyzin""",NaN
+"""Corbie""",NaN
+"""Cadenet""",NaN
+"""Loreux""",40.0
+"""Seclin""",NaN
+"""Cruas""",NaN
+"""Voujeaucourt""",NaN
+"""Clermont-Ferrand""",1183.0
+"""Sennevoy""",2.0
+"""Épinay-sur-Orge""",NaN
+"""Neufchâtel-Hardelot""",NaN
+"""Bar-sur-Aube""",NaN
+"""Neuves-Maisons""",NaN
+"""Kerauzern""",0.0
+"""Luché-Pringé""",4.0
+"""Blesme-Haussignemont""",NaN
+"""Marcorignan""",NaN
+"""Fors""",NaN
+"""Barsac""",NaN
+"""Lugarde-Marchastel""",248.0
+"""St-Yvy""",184.0
+"""Denain""",0.0
+"""Annecy""",NaN
+"""St-Jean-de-Losne""",70.0
+"""Île-Napoléon-Garage""",NaN
+"""Tennis-Club""",13.0
+"""Bolquère-Eyne""",NaN
+"""Saulnes""",0.0
+"""Carbuccia""",170.0
+"""Senonches""",3.0
+"""Pagny""",84.0
+"""Ychoux""",1332.0
+"""Breuil-le-Sec""",NaN
+"""Mertzwiller""",256.0
+"""Onzain-Chaumont-sur-Loire""",NaN
+"""Urcuit""",NaN
+"""Lizy-sur-Ourcq""",8.0
+"""Marle-sur-Serre""",0.0
+"""Buzançais""",0.0
+"""Laferté-sur-Amance""",NaN
+"""Monferran""",NaN
+"""Valençay""",117.0
+"""Castres""",46.0
+"""La Courtine""",22.0
+"""Eymoutiers-Vassivière""",NaN
+"""Épernon""",NaN
+"""La Pyramide""",0.0
+"""Prades-St-Julien""",1218.0
+"""Reims""",888.0
+"""Mondoubleau""",NaN
+"""Folpersviller""",45.0
+"""Seugy""",NaN
+"""St-Gervais-sous-Meymont""",128.0
+"""Roubaix""",NaN
+"""Origny-Ste-Benoite""",0.0
+"""Neufmarché""",NaN
+"""Puberg""",420.0
+"""Canly-Grand-Fresnoy""",65.0
+"""Montfort-St-Philbert""",8.0
+"""Cercy-la-Tour""",24.0
+"""Bruz""",18.0
+"""Les Martres-de-Veyre""",1170.0
+"""St-Martin-de-Crau""",NaN
+"""Villiers-sur-Marne-Le Plessis-Trévise""",NaN
+"""Savines""",72.0
+"""Orly-Ville""",NaN
+"""Chantraines""",41.0
+"""Ste-Segrée""",NaN
+"""Chalus""",0.0
+"""St-Raphaël-Valescure""",NaN
+"""Tourcoing""",119.01786791639712
+"""Coudekerque-Branche""",NaN
+"""Éragny-Bazincourt""",NaN
+"""Montluçon-Rimard""",513.0
+"""Cousance""",185.0
+"""Ligré-Rivière""",0.0
+"""Cahon""",NaN
+"""Ménerville""",0.0
+"""Jaunay-Clan""",NaN
+"""Les Loges-Vaucottes-sur-Mer""",0.0
+"""Villers-le-Lac""",0.0
+"""St-Hilaire-de-Riez""",1.0
+"""Montbazon""",608.0
+"""Ste-Croix-aux-Mines""",NaN
+"""Châlons-en-Champagne""",NaN
+"""Galliéni-Cancéropole""",NaN
+"""Limersheim""",NaN
+"""St-Paterne""",35.0
+"""Aisy""",NaN
+"""Breuilpont""",NaN
+"""Henvic""",3.0
+"""Herrlisheim""",NaN
+"""Villeneuve-la-Guyard""",NaN
+"""Reyrieux""",NaN
+"""Caen""",940.0
+"""Maillé""",NaN
+"""Vieux-Thann""",NaN
+"""Lamothe-Montravel""",68.0
+"""St-Germain-des-Fossés""",NaN
+"""Surgères""",NaN
+"""Montières""",NaN
+"""Castelsarrasin""",NaN
+"""Mantoche""",6.0
+"""Esvres""",560.0
+"""Nort-sur-Erdre""",NaN
+"""Serqueux""",NaN
+"""Curchy-Dreslincourt""",NaN
+"""Ingrandes-sur-Vienne""",NaN
+"""Nanterre La Folie""",NaN
+"""Critot""",0.0
+"""Rosult""",NaN
+"""Harréville-les-Chanteurs""",441.0
+"""Marquette""",NaN
+"""Condrieu""",NaN
+"""Bugeat""",NaN
+"""Clermont-La Pardieu""",1104.0
+"""Pellevoisin""",57.0
+"""Laval-de-Cère""",21.0
+"""St-Martial""",156.0
+"""St-Julien-le-Vendômois""",28.0
+"""Les Boullereaux-Champigny""",NaN
+"""Ruelle""",0.0
+"""Reterre""",1080.0
+"""Lyon-Jean-Macé""",NaN
+"""Gannat""",70.0
+"""Bas-Évette""",NaN
+"""Acheux-Franleu""",NaN
+"""Essertenne-Cecey""",10.0
+"""Rive-de-Gier""",NaN
+"""Tanus""",154.0
+"""Mont-le-Vernois""",0.0
+"""Banassac-La Canourgue""",616.0
+"""Lux""",140.0
+"""Heuilley-Cotton""",0.0
+"""La Réole""",NaN
+"""La Redonne-Ensuès""",22.0
+"""Bouffémont-Moisselles""",NaN
+"""Cézy""",NaN
+"""Lissac""",NaN
+"""Dingé""",NaN
+"""Rouvroy-l'Échelle""",0.0
+"""Voglans""",287.0
+"""Champtocé-sur-Loire""",NaN
+"""Surdon""",104.0
+"""Garnay""",0.0
+"""Vaux-Andigny-Molain""",0.0
+"""Le Vert-de-Maisons""",NaN
+"""St-Denis-Jargeau""",6.0
+"""Chézy-sur-Marne""",NaN
+"""Corgoloin""",NaN
+"""Malbosc""",798.0
+"""Carnoët-Locarn""",7.0
+"""Lancey""",92.0
+"""St-Germain-l'Espinasse""",NaN
+"""Martigné""",0.0
+"""Vandenesse""",33.0
+"""La Pacaudière""",NaN
+"""Manduel-Redessan""",190.5
+"""Gaillac-d'Aveyron""",46.0
+"""Vendeuvre (Aube)""",NaN
+"""Neuillé-Pont-Pierre""",32.0
+"""Ussac""",NaN
+"""Soues""",NaN
+"""St-Pal-de-Mons""",0.0
+"""Les Lacs""",NaN
+"""Argentine""",407.0
+"""Grand-Pont-Preuilly""",NaN
+"""Voncq""",330.0
+"""St-Lothain""",377.0
+"""La Feuillardais-Vue""",3.0
+"""Fouday""",NaN
+"""Le Tanchet-Lublé""",NaN
+"""Yainville-Jumièges""",NaN
+"""Drulingen""",0.0
+"""Varangéville-St-Nicolas""",NaN
+"""Cartigny""",NaN
+"""Lamanon""",NaN
+"""Nice-Riquier""",NaN
+"""Lille-Flandres""",NaN
+"""Brison-St-Innocent""",176.0
+"""Sannois""",NaN
+"""Montpellier-St-Roch""",200.5
+"""Mennessis""",NaN
+"""Bloye""",NaN
+"""La Valbonne""",NaN
+"""Oex""",NaN
+"""Dives-sur-Mer-Port-Guillaume""",0.0
+"""Farébersviller""",850.0
+"""Cergy-le-Haut""",0.0
+"""Famechon""",NaN
+"""Nanteuil-le-Haudouin""",0.0
+"""Mormant""",NaN
+"""Anould""",18.0
+"""Semène""",NaN
+"""Plaines""",216.0
+"""Jalons-les-Vignes""",NaN
+"""Metz-Nord""",0.0
+"""Lourquen""",402.0
+"""Vougeot-Gilly-lès-Cîteaux""",NaN
+"""Logelbach""",24.0
+"""L'Église-de-Peyrehorade""",NaN
+"""Belloy-St-Martin""",NaN
+"""Palinges""",42.0
+"""Prat-et-Bonrepaux""",3.0
+"""Crissé""",NaN
+"""Maizières-la-Grande-Paroisse""",NaN
+"""Courville-sur-Eure""",NaN
+"""Ourscamps""",NaN
+"""La Faurie-Montbrand""",NaN
+"""Rumilly-en-Cambrésis""",NaN
+"""Coussey""",336.0
+"""Jarnac""",30.0
+"""Lisieux""",0.0
+"""Saverdun""",NaN
+"""Gontaud-Fauguerolles""",NaN
+"""Messac-Guipry""",28.0
+"""Balbigny""",NaN
+"""Beaurières""",NaN
+"""Crépy-en-Valois""",0.0
+"""Guichen-Bourg-des-Comptes""",28.0
+"""Barberier-Brout-Vernet""",2.0
+"""Viviez-Decazeville""",14.0
+"""Iteuil""",NaN
+"""Bricy-Boulay""",8.0
+"""St-Martial-le-Mont""",22.0
+"""Niolon""",12.0
+"""Coulon""",12.0
+"""Campbon""",16.0
+"""Arengosse""",NaN
+"""Lutterbach (Haut-Rhin)""",NaN
+"""Savières""",NaN
+"""Courzieu-Brussieu""",NaN
+"""Benet""",22.0
+"""L'Hôpital-sous-Rochefort""",NaN
+"""St-Pierre-d'Amilly""",NaN
+"""Bobigny""",NaN
+"""Francardo""",378.0
+"""Bantzenheim""",NaN
+"""Mohon""",774.0
+"""Castillon""",54.0
+"""Orangis-Bois-de-l'Épine""",NaN
+"""St-Vaast-d'Équiqueville""",NaN
+"""Tournan""",NaN
+"""Montcaret""",80.0
+"""Ampuis""",NaN
+"""Lonlay-le-Tesson""",0.0
+"""Poliénas""",NaN
+"""Lorette""",NaN
+"""Anduze""",70.0
+"""Halte d'Ostricourt""",NaN
+"""Auxon""",32.0
+"""Le Saut-du-Loup""",1248.0
+"""Clelles-Mens""",NaN
+"""Hymont-Mattaincourt""",0.0
+"""La Chaumusse-Fort-du-Plasne""",264.0
+"""St-Ours-les-Roches""",504.0
+"""Commentry""",413.0
+"""St-Étienne-La Terrasse""",NaN
+"""Liverdun""",NaN
+"""Villeneuve-sur-Lot""",1.0
+"""Lavaur""",12.0
+"""Mercus-Garrabet""",NaN
+"""Bures-en-Bray""",NaN
+"""Marquixanes""",NaN
+"""Bourbourg""",328.1222222222222
+"""Ouville-la-Rivière""",117.0
+"""Lyon-Gorge-de-Loup""",NaN
+"""Buchères-Verrières""",0.0
+"""Moulins-Engilbert""",40.0
+"""Casteljaloux""",4.0
+"""Vercheny""",NaN
+"""St-Just-St-Rambert""",0.0
+"""Montaignac-St-Hippolyte""",12.0
+"""Cesson-Sévigné""",NaN
+"""Thiennes""",NaN
+"""Linières-Bouton""",NaN
+"""Montbrun""",NaN
+"""Massy-Verrières""",NaN
+"""Gourland""",NaN
+"""Dijon-Porte-Neuve""",NaN
+"""Doulon""",NaN
+"""Brienne-le-Château""",0.0
+"""Lutzelhouse""",NaN
+"""Manosque-Gréoux-les-Bains""",NaN
+"""Soufflenheim""",0.0
+"""Lalande-Église""",NaN
+"""Dol-de-Bretagne""",NaN
+"""St-Georges-du-Bois""",NaN
+"""Montigny-sur-Loing""",NaN
+"""Bannalec""",210.0
+"""La Possonnière""",0.0
+"""Paris-Gobelins""",NaN
+"""Vertus""",20.0
+"""Avoudrey""",NaN
+"""Turretot""",NaN
+"""La Bouteille""",0.0
+"""Dormans""",NaN
+"""Mourmelon-le-Petit""",10.0
+"""St-Priest-Taurion""",NaN
+"""Vilosnes""",369.0
+"""Moulin-Rouge""",NaN
+"""St-Vincent-le-Château""",NaN
+"""Brias""",NaN
+"""La Chapelle-St-Mesmin""",NaN
+"""Nerpuy""",NaN
+"""Vingt-Hanaps""",110.0
+"""Morières-lès-Avignon""",NaN
+"""Caulnes""",NaN
+"""Le Bras-de-fer""",NaN
+"""Landres""",0.0
+"""Hazebrouck""",NaN
+"""Lacourtensourt""",NaN
+"""La Guierche""",20.0
+"""Barentin-Ville""",96.0
+"""Beaumont-le-Roger""",660.0
+"""Maison-Dieu (Yonne)""",169.0
+"""Baudricourt""",0.0
+"""Chevaigné""",NaN
+"""Andelot (Haute-Marne)""",80.0
+"""Tavaux-Solvay""",1.0
+"""Flixecourt""",0.0
+"""Les Ancizes-St-Georges""",24.0
+"""Le Grand-Lemps""",NaN
+"""Chalonnes""",12.0
+"""Coltainville""",NaN
+"""Cornil""",32.0
+"""Franxault""",0.0
+"""Quérénaing""",NaN
+"""Issy-Val-de-Seine""",NaN
+"""Ségala""",NaN
+"""Lesquielles-St-Germain""",21.0
+"""Luzarches""",0.0
+"""Herrlisheim-près-Colmar""",NaN
+"""Les Agets""",0.0
+"""Joppecourt-fillières""",336.0
+"""Couffoulens-Leuc""",32.0
+"""Fouchères-Vaux""",116.0
+"""Boussy-St-Antoine""",NaN
+"""Ste-Agnès""",245.0
+"""Pujo""",NaN
+"""St-Chéron""",NaN
+"""La Couronne""",NaN
+"""Augy-Vaux""",NaN
+"""Bourgoin-Jallieu""",NaN
+"""Seyssel-Corbonod""",NaN
+"""Larnaud-Ruffey""",4.0
+"""Bouzanville-Boulaincourt""",NaN
+"""Fauga""",NaN
+"""Boisset-le-Cerizet""",0.0
+"""Montauban-de-Bretagne""",NaN
+"""Le Soler""",0.0
+"""Allassac""",NaN
+"""Samer""",NaN
+"""Rougé""",0.0
+"""Pontanevaux""",NaN
+"""Laroquebrou""",9.0
+"""Herny""",0.0
+"""Ville-en-Vermois""",0.0
+"""Longueau""",0.0
+"""Bricon""",NaN
+"""La Chapelle-d'Ambès""",NaN
+"""Casamozza""",374.0
+"""Pleudihen""",310.0
+"""Ourville""",96.0
+"""Rocamadour-Padirac""",156.0
+"""Lapeyrouse""",3.0
+"""St-Thibéry""",30.0
+"""Besse""",0.0
+"""Charny (Yonne)""",4.0
+"""Loriol""",NaN
+"""Annoeullin""",NaN
+"""Woelfling-lès-Sarreguemines""",957.0
+"""St-Ambroix""",18.0
+"""Lezoux""",NaN
+"""Port-Fluvial-de-Chalon-sur-Saône""",NaN
+"""Caluire""",NaN
+"""Chasseneuil (Vienne)""",NaN
+"""Nortkerque""",NaN
+"""Domfront""",NaN
+"""Beaumont-Boësses""",NaN
+"""Pont-de-Claix - L'Etoile""",NaN
+"""Jardres""",6.0
+"""Etsaut""",NaN
+"""Rosendael""",0.0
+"""Fresnoy-le-Grand""",NaN
+"""St-Méen""",0.0
+"""Blois-Chambord""",NaN
+"""Besny""",0.0
+"""Gezaincourt""",0.0
+"""Noisy-le-Roi TT""",0.0
+"""Mezzana""",140.0
+"""Montdauphin-Guillestre""",60.0
+"""Laguépie""",247.0
+"""Brettnach""",24.0
+"""Loury-Rebréchien""",NaN
+"""Villefranche-de-Rouergue""",256.0
+"""Lucé""",NaN
+"""Mareil-Marly TT""",NaN
+"""Broye""",NaN
+"""Châteauroux (Hautes-Alpes)""",70.0
+"""Remilly-Aillicourt""",576.0
+"""Baugé""",2.0
+"""Strasbourg-Ville""",NaN
+"""La Joux""",185.0
+"""Mulhouse-Dornach (Tram/Train)""",NaN
+"""Lamothe-Fénelon""",NaN
+"""Ohis-Neuve-Maison""",0.0
+"""Dijon-Porte-d'Ouche-Perrigny""",NaN
+"""Villiers-Neauphle-Pontchartrain""",NaN
+"""Noizay""",NaN
+"""Erstein""",NaN
+"""Cherbourg-en-Cotentin""",0.0
+"""La Mothe-St-Héray""",NaN
+"""Fréjus-St-Raphaël""",NaN
+"""Aumetz""",0.0
+"""Rixheim""",NaN
+"""Novillars""",NaN
+"""Pessac-Alouette""",1260.0
+"""Faucouzy-Monceau""",24.0
+"""Bitschwiller (Haut-Rhin)""",NaN
+"""St-Claude""",408.0
+"""Lille-Europe""",NaN
+"""St-Roch (Somme)""",NaN
+"""Belgodere""",40.0
+"""Francheville""",NaN
+"""Auxi-le-Château""",NaN
+"""La Selle-Craonnaise""",2.0
+"""Feyt""",989.0
+"""Frasne""",117.0
+"""Conflans-Ste-Honorine""",NaN
+"""Tarare""",NaN
+"""Gevingey""",272.0
+"""Mitry-Claye""",0.0
+"""Villeparisis""",0.0
+"""Croix-Sainte""",16.0
+"""Prusly-Vilotte""",272.0
+"""Moreuil""",45.0
+"""Golfech""",NaN
+"""Vernantes""",NaN
+"""Levécourt""",437.0
+"""Mosnac (Charente)""",18.0
+"""La Motte""",18.0
+"""Montboyer""",NaN
+"""Lillebonne""",NaN
+"""Mauron""",0.0
+"""Bellegarde-Quiers""",NaN
+"""Dinan""",192.0
+"""Boulevard-Victor-Hugo""",NaN
+"""St-Pargoire""",60.0
+"""St-Jean-de-Gonville""",NaN
+"""Drugeac-Salers""",248.0
+"""St-Yrieix""",18.0
+"""L'Arbresle""",NaN
+"""Rabastens-Couffouleux""",135.0
+"""Dordives""",NaN
+"""Alaï""",NaN
+"""Châtillon-sur-Seine""",260.0
+"""L'Hôpital-Puits-Neuf""",0.0
+"""Oderen""",NaN
+"""Joigny""",NaN
+"""Échenevex""",NaN
+"""St-Jean-Froidmentel""",NaN
+"""Privas""",0.0
+"""Volx""",NaN
+"""Limanton""",45.0
+"""Chaze-Henry""",0.0
+"""Flavy-le-Martel""",NaN
+"""Miraumont""",NaN
+"""Sanatorium-de-Zuydcoote""",4.0
+"""La Meauffe""",1092.0
+"""St-Julien-la-Vêtre""",NaN
+"""Ennetières-en-Weppes""",0.0
+"""Espondeilhan""",49.0
+"""Gruissan-Tournebelle""",0.0
+"""La Lacelle""",8.0
+"""Aigueperse""",138.0
+"""Varzay""",0.0
+"""Fellering""",NaN
+"""Sérignac""",1.0
+"""Lapradelle""",260.0
+"""Les Grésillons""",NaN
+"""Athies-sous-Laon""",0.0
+"""Hersin-Coupigny""",NaN
+"""Illfurth""",NaN
+"""St-Erme""",5.0
+"""Bray-Ecos""",0.0
+"""Gérardmer""",0.0
+"""Aix-en-Provence-TGV""",0.0
+"""Faubourg-d'Orléans""",72.0
+"""La Hisse""",252.0
+"""La Rabaterie""",629.0
+"""Rohrbach-lès-Bitche""",882.0
+"""Baule""",NaN
+"""Gragnague""",31.0
+"""Paris-Vaugirard""",NaN
+"""Mesnil-Mauger""",816.0
+"""Auray""",228.0
+"""Montfort-l'Amaury-Mère""",NaN
+"""Pléchâtel""",30.0
+"""Épannes""",NaN
+"""Blotzheim""",0.0
+"""Civray-de-Touraine""",NaN
+"""Arlanc""",140.0
+"""Aubigny-sur-Nère""",4.0
+"""Nantua""",148.0
+"""Faremoutiers-Pommeuse""",NaN
+"""Berjou""",0.0
+"""Châtel-Censoir""",NaN
+"""Notre-Dame-de-Briançon""",72.0
+"""Leffrinckoucke""",3.0
+"""Chavanay""",NaN
+"""Lézinnes""",NaN
+"""Bidos""",NaN
+"""Portets""",NaN
+"""Venizel""",0.0
+"""Cosne-sur-Loire""",NaN
+"""Manlay""",48.0
+"""Hagondange""",1297.0
+"""Bellac""",0.0
+"""St-Saturnin-d'Avignon""",NaN
+"""Les Prés-Roseaux""",0.0
+"""Costaros-Cayres""",NaN
+"""Beynost""",NaN
+"""Estagel""",272.0
+"""Villepreux-les-Clayes""",NaN
+"""Lépin-le-Lac-La Bauche""",252.0
+"""Rédange (Moselle)""",0.0
+"""Croix-Fonsommes""",NaN
+"""Le Muy""",NaN
+"""Bourg-sur-Charente""",30.0
+"""Staffelfelden""",NaN
+"""St-Florentin-Ville""",11.0
+"""Manthes-Lapeyrouse""",5.0
+"""Metz-n° 3""",118.0
+"""Eguisheim""",NaN
+"""St-Geniès-de-Malgoirès""",138.0
+"""Achères-Ville""",NaN
+"""Villiers-le-Sec""",NaN
+"""Virollet-Croutelle""",NaN
+"""Lamotte-Breuil""",NaN
+"""Polliat""",NaN
+"""Pleine-Fougères""",522.0
+"""Vignacourt""",NaN
+"""Trouhans""",0.0
+"""Soveria""",368.0
+"""Langres""",NaN
+"""Saleux""",NaN
+"""Mulhouse-Musées""",20.5
+"""Moyeuvre-Grande""",987.0
+"""Doyet-la-Presle""",360.0
+"""Bagnols""",NaN
+"""Villieu-Loyes""",NaN
+"""Grand-Quevilly""",0.0
+"""Domaine de l'Amirauté""",0.0
+"""Gannes""",NaN
+"""Champlitte""",8.0
+"""Arcomie""",264.0
+"""Essigny-le-Petit""",NaN
+"""Pommevic""",NaN
+"""Théoule-sur-Mer""",NaN
+"""Choisy-le-Roi""",NaN
+"""Bedous""",NaN
+"""Venelles""",NaN
+"""St-Amand-de-Vendôme""",NaN
+"""Martigny-Leuze""",NaN
+"""Paris-Austerlitz""",NaN
+"""Salon""",NaN
+"""Alet-les-Bains""",182.0
+"""Lourches""",NaN
+"""Louvroil""",NaN
+"""Étriché-Châteauneuf""",NaN
+"""Rambervillers""",28.0
+"""Calais-Fréthun""",0.0
+"""Le Buet""",NaN
+"""Bazouges""",0.0
+"""Filaines""",189.0
+"""Ponteau-St-Pierre""",42.0
+"""St-Hilaire-Beaufai""",NaN
+"""Meyenheim""",8.0
+"""La Suze""",NaN
+"""Honfleur""",0.0
+"""Saumont-la-Poterie""",NaN
+"""Courcelles-sur-Nied""",715.0
+"""Ciry-Sermoise""",60.0
+"""L'Isle-Jourdain""",NaN
+"""Chars""",NaN
+"""Lurs""",NaN
+"""Blécourt""",NaN
+"""St-Jean-du-Gard""",0.0
+"""Villenave-d'Ornon""",NaN
+"""Versailles-Matelots""",NaN
+"""Nouvel-Avricourt""",NaN
+"""Condé-sur-Vire""",0.0
+"""La Grave-d'Ambarès-Gare-Supérieure""",NaN
+"""Cousolre""",0.0
+"""Sisteron""",NaN
+"""Soudan""",52.0
+"""Lisière Pereire""",0.0
+"""Somain""",0.0
+"""Theuvy-Achères""",15.0
+"""Boutigny""",NaN
+"""Saillagouse""",0.0
+"""St-Denis""",NaN
+"""Hyds""",0.0
+"""St-Junien""",1199.0
+"""Beaufort""",216.0
+"""Lhommaizé""",18.0
+"""Les Fades""",28.0
+"""Bresles""",NaN
+"""Furiani""",15.462121212121211
+"""Haubourdin""",NaN
+"""St-Cirq-Lapopie""",NaN
+"""Dammartin-Tigeaux""",NaN
+"""Hirson""",NaN
+"""Espéraza""",216.0
+"""St-Lô""",1066.0
+"""St-Yan""",40.0
+"""Cerdon-du-Loiret""",6.0
+"""Germaine""",118.0
+"""Les Abrets-Fitilieu""",0.0
+"""Orsay-Ville""",NaN
+"""St-André-de-l'Eure""",1.0
+"""Willer-sur-Thur""",NaN
+"""Epiry-Montreuillon""",48.0
+"""Chazay-Marcilly""",NaN
+"""Pont-Salomon""",0.0
+"""La Mailleraye-sur-Seine""",NaN
+"""Eclaron""",0.0
+"""Luzenac-Garanou""",NaN
+"""Nanteuil-Saâcy""",NaN
+"""Montreux-Vieux""",NaN
+"""Ste-Gauburge""",NaN
+"""Chalon-sur-Saône""",NaN
+"""Issy""",NaN
+"""La Roche-de-Glun""",NaN
+"""Sausset-les-Pins""",36.0
+"""Combrée""",70.0
+"""Basses-Sammarcolles""",720.0
+"""Gertwiller""",NaN
+"""Trèves-Burel""",NaN
+"""Bessières""",6.0
+"""St-Julien-les-Villas""",0.0
+"""Bois-d'Oingt-Légny""",NaN
+"""Marcigny""",30.0
+"""Bèze""",116.0
+"""La Roubinarie""",11.0
+"""La Brillanne-Oraison""",NaN
+"""Le Douhet-Écoyeux""",NaN
+"""Frépillon""",NaN
+"""Tournon-St-Martin""",30.0
+"""Pont-du-Casse""",0.0
+"""Huningue (IE)""",0.0
+"""Felletin""",42.0
+"""St-Illide""",65.0
+"""Longuyon""",429.0
+"""Coubon-Volhac""",NaN
+"""Bonny""",NaN
+"""Laroche-Migennes""",NaN
+"""Voillecomte""",1.0
+"""Herbisse""",NaN
+"""Estavar""",NaN
+"""Vergèze-Codognan""",69.5
+"""Le Bouscat-Ste-Germaine""",1150.0
+"""Carpentras""",0.0
+"""St-Martin-Usson""",0.0
+"""Crécy-La Chapelle""",0.0
+"""Breteuil-Ville""",0.0
+"""Gurgy (Bourg)""",NaN
+"""Monistrol-d'Allier""",1204.0
+"""Roissy-en-Brie""",NaN
+"""Roumazières-Loubert""",791.0
+"""St-Rambert-en-Bugey""",NaN
+"""Archamps-Collonges-sous-Salève""",NaN
+"""St-Jodard""",NaN
+"""Pouilly-sur-Loire""",NaN
+"""Moncontour-de-Poitou""",5.0
+"""Villers-St-Paul""",NaN
+"""St-Aubin-sur-Scie""",111.0
+"""Pagny-sur-Meuse""",0.0
+"""Corbigny""",40.0
+"""Rouffach""",NaN
+"""Fumay""",378.0
+"""Sous-le-Bois""",NaN
+"""Athis-Tours-sur-Marne""",NaN
+"""Grenoble""",NaN
+"""Lavaveix-les-Mines""",12.0
+"""Sundhoffen""",0.0
+"""Dunières""",NaN
+"""Loos-en-Gohelle""",NaN
+"""Sougy""",NaN
+"""Durette-Quincie""",1.0
+"""Ste-Colombe-Septveilles""",NaN
+"""Annay-la-Côte""",144.0
+"""La Fontaine""",0.0
+"""Oberstinzel""",67.0
+"""Aimargues""",12.0
+"""Ruesnes""",NaN
+"""Montbozon""",0.0
+"""Champagné""",NaN
+"""Marthon""",0.0
+"""Arcy-sur-Cure""",69.0
+"""St-Martin-de-la-Mer""",105.0
+"""Caldaniccia""",108.0
+"""Heilles-Mouchy""",NaN
+"""Balsièges-Bourg""",369.0
+"""Preignac""",NaN
+"""Fressies""",NaN
+"""Paris-Bercy-Conflans""",NaN
+"""Tours (Savoie)""",60.0
+"""Morcenx""",0.0
+"""Saulnières-Morvillette""",12.0
+"""Tours""",NaN
+"""Les Salines""",38.0
+"""St-Hilaire-Brizambourg""",NaN
+"""Loulay""",NaN
+"""Recoules""",24.0
+"""Prémesques""",NaN
+"""La Ferté-Alais""",NaN
+"""Sarraltroff""",0.0
+"""Graffenstaden""",0.0
+"""La Bassée""",NaN
+"""Ollioules-Sanary-sur-Mer""",NaN
+"""Montreuil-Belfroi""",0.0
+"""Petit-Croix""",NaN
+"""Arthenay""",NaN
+"""Bailleau-l'Évêque""",0.0
+"""St-Laurent-St-Paul""",NaN
+"""Valdonne-Peypin""",0.0
+"""Ponthoile-Romaine""",NaN
+"""Ria""",NaN
+"""Pouillenay""",0.0
+"""Aiguebelle""",432.0
+"""Pierre-Bénite""",NaN
+"""Le Bouchet""",0.0
+"""Montchaux-Soreng""",NaN
+"""Morains-le-Petit""",32.0
+"""Ham""",NaN
+"""Ste-Colombe""",4.0
+"""Bazoilles-sur-Meuse""",440.0
+"""Formerie""",NaN
+"""Bidart""",276.0
+"""Bourg-Bruche""",NaN
+"""Béard""",NaN
+"""La Chapelle-Anthenaise""",NaN
+"""Brax-Léguevin""",NaN
+"""Vieuvicq-Montigny""",NaN
+"""Vimpelles""",1.0
+"""Piolenc-TGV""",NaN
+"""La Selle-en-Luitré""",4.0
+"""Montaudran""",NaN
+"""Lespouey-Laslades""",NaN
+"""Bize (Aude)""",0.0
+"""Champigny""",NaN
+"""Guewenheim""",2.0
+"""Aiglemont""",720.0
+"""Percy""",NaN
+"""Chemin-Peseux""",6.0
+"""Sucy-Bonneuil""",NaN
+"""Vallon""",560.0
+"""Louhossoa""",28.0
+"""Rilly-Semuy-St-Irénée""",378.0
+"""Nieul-Oulmes""",0.0
+"""Buire""",NaN
+"""Torchamp""",18.0
+"""Lédenon""",NaN
+"""La Mothe-Achard""",104.0
+"""Harfleur-Halte""",10.5
+"""Nomain""",NaN
+"""Les Agets-St-Brice""",16.0
+"""Guebling""",1.0
+"""Sévérac-le-Château""",0.0
+"""Vorey""",NaN
+"""Corcieux-Vanémont""",60.0
+"""St-Victor""",40.0
+"""Louvres""",NaN
+"""Nérac""",12.0
+"""Clonas""",NaN
+"""La Farlède""",NaN
+"""Drusenheim""",NaN
+"""Maisoncelle""",NaN
+"""Piegros-La Clastre""",NaN
+"""Taconnaz""",NaN
+"""Genay""",NaN
+"""Martigny-les-Bains""",245.0
+"""Aurec""",NaN
+"""Troo""",0.0
+"""Grigny""",NaN
+"""Fresville""",366.0
+"""Coussac-Bonneval""",24.0
+"""Budelière-Chambon""",1088.0
+"""Kilstett""",NaN
+"""Nice-St-Roch""",NaN
+"""Cap-Martin-Roquebrune""",0.0
+"""Pont-de-Sallaumines""",NaN
+"""Mézin""",0.0
+"""St-Jean-d'Angély""",NaN
+"""Pamiers""",NaN
+"""Réding""",NaN
+"""St-Julien-du-Sault""",NaN
+"""La Taye""",NaN
+"""Thiaucourt""",195.0
+"""Clermont-Les-Gravanches-Triage""",390.0
+"""St-Michel-Notre-Dame""",NaN
+"""Givet""",0.0
+"""Ste-Anastasie-Garage""",9.0
+"""Pontoise""",NaN
+"""Toulon""",NaN
+"""Chindrieux""",92.0
+"""Uchizy""",NaN
+"""St-Paul-St-Antoine""",NaN
+"""Fornacina""",186.25086580086588
+"""La Fresnais""",NaN
+"""Mer""",NaN
+"""Neuville-Université""",NaN
+"""Golfe-Juan-Vallauris""",NaN
+"""Aixe-sur-Vienne""",1575.0
+"""Crest""",NaN
+"""Chevry""",NaN
+"""La Traverserie""",0.0
+"""Templeuve""",NaN
+"""Pont-sur-Seine""",NaN
+"""Luchon""",0.0
+"""Braine""",118.0
+"""Ille-sur-Têt""",NaN
+"""Ernécourt-Loxéville""",NaN
+"""Ste-Lizaigne""",NaN
+"""Amazy""",0.0
+"""Lyon-Guillotière""",NaN
+"""Luant""",NaN
+"""Hippodrome-de-la-Côte-d'Azur""",NaN
+"""Beinheim""",NaN
+"""Gilles-Guainville""",130.0
+"""Valdoie""",NaN
+"""Rives""",NaN
+"""Airvault-Ville""",NaN
+"""Duvy""",17.0
+"""Voyenne""",0.0
+"""Bretenoux-Biars""",25.0
+"""Mézeray""",0.0
+"""Les Quatre-Roues""",105.0
+"""Lithaire""",21.0
+"""Escaudain""",0.0
+"""Marsac""",0.0
+"""Larrazet""",0.0
+"""Le Raincy-Villemomble-Montfermeil""",NaN
+"""Athis-Mons""",NaN
+"""Raze""",7.0
+"""Conches""",570.0
+"""Avion""",NaN
+"""Voves""",18.0
+"""Les Longevilles-Rochejean""",0.0
+"""Monthois""",60.0
+"""Oberentzen""",9.0
+"""Commercy""",NaN
+"""Simandre-sur-Suran""",114.0
+"""Vouillers""",NaN
+"""Champfleur""",108.0
+"""Vergonnes""",66.0
+"""Les Ifs""",21.0
+"""Sées""",108.0
+"""Tassin""",NaN
+"""Fresné-la-Mère""",54.0
+"""Nueil-Les Aubiers""",40.0
+"""Tourville""",NaN
+"""Bannes""",1.0
+"""Saillans""",NaN
+"""Troissereux-Fouquenies""",NaN
+"""Conflans-Fin-d'Oise""",NaN
+"""Lodève-Le Bosc""",0.0
+"""Mayet-d'École-Jenzat""",0.0
+"""Le Bas-de-Collonges""",NaN
+"""Montarlot""",9.0
+"""Colmar-Nord""",0.0
+"""Quesnoy-sur-Deûle""",NaN
+"""Les Versannes""",0.0
+"""Mazières-Verruyes""",NaN
+"""Caudebec-en-Caux-Marchandises""",0.0
+"""Souvigny""",0.0
+"""Clermont-sur-Loire""",NaN
+"""Sucé-sur-Erdre""",NaN
+"""St-Souplet-sur-Py""",6.0
+"""Chauffailles""",NaN
+"""Thouaré""",NaN
+"""Ste-Bazeille""",NaN
+"""Fréjus""",NaN
+"""Savennières-Béhuard""",NaN
+"""Bouaye""",NaN
+"""St-Germain-de-Joux""",40.0
+"""Amplepuis""",NaN
+"""St-Julien-Montricher""",215.0
+"""Caudry""",NaN
+"""Balazé""",4.0
+"""Chedde""",NaN
+"""Le Boulou-Perthus""",4.0
+"""Allonnes-Boisville""",NaN
+"""Montceau-les-Mines""",22.0
+"""Ballan""",680.0
+"""Zillisheim""",NaN
+"""Rieux (Nord)""",0.0
+"""Uchaud""",85.5
+"""Veynes-Dévoluy""",0.0
+"""Cenon""",NaN
+"""Lille-Bifurcation-de-la-Justice""",NaN
+"""Ste-Marthe-en-Provence""",NaN
+"""Barr""",NaN
+"""Pont-sur-Yonne""",NaN
+"""Montchanin""",NaN
+"""St-Alban-La Grive""",NaN
+"""Sibelin""",NaN
+"""Argy""",21.0
+"""Montierchaume""",NaN
+"""Versailles-Chantiers""",NaN
+"""Bretoncelles""",NaN
+"""Poix-Terron""",840.0
+"""Lille-Jonction-du-Lion-d'Or""",NaN
+"""Lonray""",0.0
+"""St-Piat""",NaN
+"""Les Islettes""",372.0
+"""Colomiers""",NaN
+"""Nozières-Brignon""",204.0
+"""Rognac""",0.0
+"""St-Maurice-sur-Fessard""",NaN
+"""Santeuil""",NaN
+"""Les Rosiers-sur-Sioule""",390.0
+"""Cassel""",NaN
+"""Bézu-St-Éloi""",NaN
+"""St-Remy-en-l'Eau""",NaN
+"""Chatelet-les-Halles""",NaN
+"""Mirepeisset-Argeliers""",1.0
+"""St-Antoine-de-Breuilh""",98.0
+"""Bourgneuf-en-Retz""",3.0
+"""Pontgouin""",NaN
+"""Rebouc""",6.0
+"""St-Bonnet-en-Bresse""",90.0
+"""Chaville-Vélizy""",NaN
+"""Bailleul-Sir-Berthoult""",0.0
+"""Nevers-Le Banlay""",NaN
+"""Lovagny-Gorges-du-Fier""",NaN
+"""Villers-Benoîte-Vaux""",141.0
+"""Bussy-Lettrée-Vatry""",NaN
+"""Treignat""",33.0
+"""Le Vauriat""",558.0
+"""Boulainvilliers""",NaN
+"""Lafrancheville""",798.0
+"""St-Romain-de-Popey""",NaN
+"""St-Georges-de-Commiers""",NaN
+"""Grandvilliers""",NaN
+"""Beillant""",NaN
+"""Jonchery-sur-Vesle""",378.0
+"""Les Mées""",2.0
+"""Sarreguemines""",11.5
+"""Fresnay-sur-Sarthe""",0.0
+"""Pont-St-Pierre""",NaN
+"""St-Merd-la-Breuille""",1008.0
+"""Marey-sur-Tille""",200.0
+"""Porchefontaine""",NaN
+"""Ceaucé""",20.0
+"""La Fouillouse""",NaN
+"""Dettwiller""",NaN
+"""Ste-Geneviève-des-Bois""",NaN
+"""Gravigny""",0.0
+"""Facture-Biganos""",1326.0
+"""Wasigny-La Neuville""",NaN
+"""Plougonver""",15.0
+"""Avenay""",60.0
+"""St-Pardoux-le-Vieux""",0.0
+"""Sampigny""",0.0
+"""Lieusaint-Moissy""",NaN
+"""Trentels-Ladignac""",39.0
+"""Néville""",0.0
+"""Tourcoing-Frontière (IE)""",119.01786791639712
+"""Sens-St-Clément""",NaN
+"""Besné-Pontchâteau""",0.0
+"""Marest-Quierzy""",NaN
+"""Réaumont-St-Cassien""",NaN
+"""Poule""",NaN
+"""Loupeigne""",8.0
+"""Jeandelize""",795.0
+"""St-Aubin-sur-Loire""",0.0
+"""Humes""",NaN
+"""Dax""",1474.0
+"""Marcoing""",NaN
+"""Traou-Nez""",NaN
+"""St-Gingolph""",0.0
+"""Montigny-Beauchamp""",NaN
+"""Chabanais""",999.0
+"""Moret-Veneux-les-Sablons""",NaN
+"""Busigny""",NaN
+"""Brandérion""",240.0
+"""Villeneuve-Triage""",NaN
+"""Longecourt""",34.0
+"""Druye""",693.0
+"""Alixan-Châteauneuf-d'Isère""",NaN
+"""La Rocade""",48.5225108225108
+"""Céret""",0.0
+"""Toulouse-Matabiau""",NaN
+"""Audun-le-Roman""",313.0
+"""St-Pierre-la-Cour""",NaN
+"""Autet""",7.0
+"""Peipin""",NaN
+"""Vézac-Beynac""",3.0
+"""San-Gavino""",33.0
+"""Brevonnes""",0.0
+"""La Longueville (Nord)""",NaN
+"""Azay-le-Rideau""",713.0
+"""Gagny""",NaN
+"""Arcis-sur-Aube""",NaN
+"""Marnay-sur-Seine""",NaN
+"""Urçay""",513.0
+"""Siorac-en-Périgord""",60.0
+"""Barisey-la-Côte""",152.0
+"""Bayet""",2.0
+"""St-Victor-Thizy""",NaN
+"""Lucy-sur-Cure-Bessy""",48.0
+"""La Verpillière""",NaN
+"""Les Herbiers""",5.0
+"""Andrésy""",NaN
+"""Bourré""",NaN
+"""Oyrières""",5.0
+"""Chasseradès""",0.0
+"""Le Stade""",NaN
+"""Brives-Charensac""",NaN
+"""Tonneins""",NaN
+"""Pouzauges""",504.0
+"""Fains-la-Folie""",20.0
+"""Lomme (MIN)""",NaN
+"""Liesse-Gizy""",24.0
+"""St-Crépin""",52.0
+"""Nogaro""",0.0
+"""Carignan""",600.0
+"""Quiberon""",0.0
+"""Martin-Église""",NaN
+"""Mothern""",NaN
+"""Blanquefort""",1092.0
+"""Barentin-Embranchement""",NaN
+"""Fontan-Saorge""",4.0
+"""Fontenoy""",0.0
+"""Pérols""",NaN
+"""Marseille-Blancarde""",NaN
+"""Milhac-d'Auberoche""",270.0
+"""Montpellier-les-Prés-d'Arènes""",342.5
+"""St-Ouen-les-Docks""",NaN
+"""Rozoy-sur-Serre""",0.0
+"""Selles-sur-Cher""",NaN
+"""Roquevaire""",2.0
+"""Couzon (Loire)""",NaN
+"""Mars""",NaN
+"""La Gouesnière-Cancale""",NaN
+"""Colleville-Ste-Hélène""",72.0
+"""Rue""",NaN
+"""Gilley""",NaN
+"""Gambsheim""",NaN
+"""Fontaines-d'Ozillac""",NaN
+"""Pinsaguel""",NaN
+"""Bainville-sur-Madon""",NaN
+"""Emberménil""",NaN
+"""Brignais""",NaN
+"""Aubignas-Alba""",10.0
+"""Sireuil""",10.0
+"""Nancy-St-Georges""",0.0
+"""Saulce""",NaN
+"""Sarrance""",NaN
+"""Lille-St-Sauveur""",NaN
+"""Dunkerque-Ferry (IE)""",0.0
+"""Blagny""",589.0
+"""La Chapelle-Centre""",0.0
+"""Vaux-et-Chantegrue""",80.0
+"""Avord""",NaN
+"""St-Jean-de-Védas""",0.0
+"""Baziège""",NaN
+"""Aubusson""",40.0
+"""Crézancy""",NaN
+"""Morteau""",NaN
+"""St-Martin-de-Bouillac""",0.0
+"""St-Jean-de-Verges""",NaN
+"""Carling""",66.0
+"""Fourmies""",NaN
+"""Cernay""",NaN
+"""Pfaffenhoffen""",0.0
+"""Audun-le-Tiche""",0.0
+"""Beinheim-Embranchement""",0.0
+"""Marsainvilliers""",NaN
+"""Vervins""",0.0
+"""Coudray-Montceaux""",NaN
+"""Mortcerf""",NaN
+"""Breuvannes""",432.0
+"""St-Joseph""",NaN
+"""Mimbaste""",0.0
+"""Guérard-La Celle-sur-Morin""",NaN
+"""Châteaubriant""",NaN
+"""Muhlbach-sur-Munster""",0.8333333333333333
+"""Wiencourt-l'Équipée""",NaN
+"""Colombey-lès-Choiseul""",341.0
+"""Neussargues""",95.0
+"""Coëx""",NaN
+"""Allerey""",0.0
+"""Villers-Rotin""",245.0
+"""Louisfert""",42.0
+"""Le Mas-d'Artiges""",30.0
+"""Lavilledieu""",NaN
+"""Masnières""",0.0
+"""Écouflant""",NaN
+"""St-Hilaire-de-Chaléons""",0.0
+"""St-Berthevin""",0.0
+"""St-Saviol""",NaN
+"""Offranville""",112.0
+"""Sénas""",NaN
+"""Ste-Marie-aux-Mines""",0.0
+"""Dammartin-Juilly-St-Mard""",0.0
+"""Cabessut""",NaN
+"""Champagne-sur-Vingeanne""",32.0
+"""Jacques-Monod-La Demi-Lieue""",NaN
+"""Les Chavannes-St-Rémy""",351.0
+"""Jonchery""",NaN
+"""Auxerre-St-Gervais""",NaN
+"""Valenciennes-Faubourg""",NaN
+"""Vaux-lès-St-Claude""",420.0
+"""Thenon""",242.0
+"""St-Rémy-en-Rollat""",0.0
+"""Chauvigny""",6.0
+"""Ebersheim""",NaN
+"""Romorantin (Voie étroite)""",96.0
+"""Perrusson""",368.0
+"""Allières""",NaN
+"""Fouilloy""",NaN
+"""St-Sauves""",0.0
+"""Evrunes""",0.0
+"""Thouars""",665.0
+"""Auneuil""",0.0
+"""St-Pierre-sur-Dives""",0.0
+"""Purretone""",350.0
+"""St-Firmin-Housseville""",NaN
+"""La Barasse""",NaN
+"""Halsou-Larressore""",28.0
+"""Laon""",0.0
+"""Mauco-Benquet""",72.0
+"""Freigné""",18.0
+"""Le Grand-Pressigny""",18.0
+"""Bussière-Galant""",32.0
+"""St-Paul-de-l'Oise""",0.0
+"""Ciron""",18.0
+"""Villetaneuse-Université TT""",NaN
+"""Maury""",272.0
+"""St-Germain-sur-Meuse""",41.0
+"""Rosporden""",198.0
+"""La Chapelle-d'Armentières""",NaN
+"""Greny""",NaN
+"""Blangy-Glisy""",NaN
+"""Les Échets""",0.0
+"""Lauglanet-St-Beaulize""",456.0
+"""Dun-Doulcon""",429.0
+"""Heilly""",NaN
+"""Montbeugny""",0.0
+"""Le Martinet""",0.0
+"""Gauriaguet""",NaN
+"""Bassens-Appontements""",NaN
+"""Lestelle""",NaN
+"""Noirterre""",608.0
+"""Chanteloup-les-Vignes""",NaN
+"""St-Georges-de-Reneins""",NaN
+"""Vic-Mireval""",136.0
+"""Evergnicourt""",0.0
+"""La Bridoire""",215.0
+"""St-Vaast-Bosville""",NaN
+"""Voivres""",NaN
+"""Pas-des-Lanciers""",NaN
+"""Saléchan-Siradan""",12.0
+"""Chabreloche""",NaN
+"""Amifontaine""",8.0
+"""Orthez""",NaN
+"""St-Antoine (MR)""",NaN
+"""Sancy""",97.0
+"""Martinvast""",66.0
+"""Labatut""",NaN
+"""Morre""",NaN
+"""Pouzay""",NaN
+"""Villeneuve-Loubet-Plage""",NaN
+"""Diou (Allier)""",12.0
+"""Laventie""",NaN
+"""St-Maximin""",24.0
+"""Anthéor-Cap-Roux""",NaN
+"""Poitiers""",NaN
+"""St-Denis-des-Murs""",NaN
+"""Salomé""",NaN
+"""Salaise""",NaN
+"""Berlaimont""",NaN
+"""Boigneville""",NaN
+"""Rémelfing""",9.5
+"""Bressuire""",585.0
+"""Janzé""",NaN
+"""Wittelsheim""",NaN
+"""Marigny""",NaN
+"""Pointe-de-Grave""",0.0
+"""Geispolsheim""",NaN
+"""Château-du-Loir""",NaN
+"""Mercy-le-Bas-Mainbottel""",369.0
+"""Elne""",162.0
+"""Quintin""",14.0
+"""Viry-Noureuil""",NaN
+"""Montferrand-Thoraise""",0.0
+"""St-Nazaire""",0.0
+"""Limay""",42.5
+"""Dangé""",NaN
+"""Saltatojo""",28.11688311688312
+"""La Ferté-Chevresis""",21.0
+"""Brignoles""",21.0
+"""Allemogne""",NaN
+"""Desvres""",NaN
+"""Mont-Dore""",0.0
+"""Welferding""",990.0
+"""Casson""",NaN
+"""Quend-Fort-Mahon""",NaN
+"""Vianne""",0.0
+"""Condé-sur-Huisne""",NaN
+"""Villefranche-d'Allier""",305.0
+"""Froyères-Garage""",NaN
+"""Ste-Cécile-d'Andorge""",918.0
+"""Oullins""",NaN
+"""Yffiniac""",NaN
+"""Barges-Cemboing""",NaN
+"""Le Teil""",0.0
+"""St-Louis-la-Chaussée""",NaN
+"""Chaumont""",NaN
+"""Cormeilles-en-Parisis""",NaN
+"""Planches""",NaN
+"""Buire-sur-l'Ancre""",NaN
+"""Forbach-Frontière (IE)""",0.0
+"""Viviers-sur-Chiers""",0.0
+"""Remoncourt""",117.0
+"""Grenoble Universités-Gières""",0.0
+"""Labenne""",682.0
+"""Briaucourt""",0.0
+"""Surgy""",NaN
+"""Vertheuil""",576.0
+"""St-Jean-de-Braye""",0.0
+"""Alles-sur-Dordogne""",0.0
+"""Sérézin""",NaN
+"""St-Mesmin""",NaN
+"""Viessoix""",56.0
+"""Rennes""",NaN
+"""Ste-Menehould""",315.0
+"""Brunoy""",NaN
+"""Plouénan""",4.0
+"""Connantre""",35.0
+"""Varetz""",0.0
+"""Dommartin-Lissieu""",NaN
+"""Châteauneuf-du-Rhône""",NaN
+"""Royat-Chamalières""",754.0
+"""Verzeille""",62.0
+"""St-Clément-de-Régnat""",8.0
+"""St-Chamas""",NaN
+"""Gergy""",NaN
+"""Munster""",38.833333333333336
+"""La Grève""",0.0
+"""Courcay-Tauxigny""",504.0
+"""Fontenay-le-Comte""",0.0
+"""Sospel""",0.0
+"""St-Florentin-Vergigny""",0.0
+"""Coulmier-le-Sec""",260.0
+"""Port-d'Atelier-Amance""",NaN
+"""Lugagnan""",NaN
+"""Pomblière-St-Marcel""",60.0
+"""Roquebrune-sur-Argens""",NaN
+"""Lunéville""",NaN
+"""Vis-à-Marles""",NaN
+"""Carmaux""",144.0
+"""Saulcy""",48.0
+"""Créteil-Pompadour""",NaN
+"""Rosa Parks""",NaN
+"""Lesches-Beaumont""",NaN
+"""Brinay""",48.0
+"""Courlans""",0.0
+"""Tamnay-Châtillon""",0.0
+"""Byans""",4.0
+"""Polminhac""",144.0
+"""Fléré-la-Rivière""",288.0
+"""Velaux-Coudoux""",2.0
+"""Vesaignes-sur-Marne""",NaN
+"""Houdan""",NaN
+"""St-Leu-la-Forêt""",NaN
+"""Nuits-St-Georges""",NaN
+"""Le Grand-Jardin""",5.0
+"""St-Marcellin""",NaN
+"""La Coquille""",35.0
+"""Les Arcs-Draguignan""",NaN
+"""Vic-le-Comte""",1188.0
+"""Beaucourt-Hamel""",NaN
+"""Jeurre-Vaux""",418.0
+"""Argentan""",90.0
+"""Boissy-la-Rivière""",NaN
+"""Montpon-Ménestérol""",90.0
+"""Vayres""",NaN
+"""Paray-Douaville""",NaN
+"""Devecey""",0.0
+"""La Sône""",NaN
+"""Dugny-La Courneuve TT""",NaN
+"""Choisy-au-Bac""",NaN
+"""Honfleur (IE)""",0.0
+"""St-Aubin-des-Bois""",36.0
+"""Hèches""",6.0
+"""Vertolaye""",143.0
+"""Coarraze-Nay""",NaN
+"""Héricy""",NaN
+"""Cattenières""",NaN
+"""La Courneuve-Aubervilliers""",NaN
+"""Margival""",0.0
+"""Boissy-Lévignen""",0.0
+"""Navilly""",90.0
+"""Dourdan-la-Forêt""",NaN
+"""Aumont-Aubrac""",336.0
+"""Blaise-sous-Arzillières""",0.0
+"""St-Laurent-sur-Sèvre""",8.0
+"""Jaux""",NaN
+"""Valenciennes""",NaN
+"""Avenue-du-Président-Kennedy-Radio-France""",NaN
+"""Laval""",NaN
+"""Coucy-lès-Eppes""",0.0
+"""Montmaur""",16.0
+"""Chattancourt-Cumières""",301.0
+"""Gardonne""",110.0
+"""Soulosse""",509.0
+"""Domfront-la-Compassion""",77.0
+"""Longwy""",4.0
+"""Boisset (Eure)""",252.0
+"""Marquillies""",NaN
+"""Dombasle-sur-Meurthe""",NaN
+"""Étang""",NaN
+"""Homécourt""",931.0
+"""Avanton-Pache""",5.0
+"""Château-St-Clair-sur-Epte""",1.0
+"""Champs-St-Bris""",NaN
+"""Fénery""",10.0
+"""Limonest""",NaN
+"""Cusset""",0.0
+"""St-Varent""",NaN
+"""Pont-d'Ardres""",NaN
+"""Nantiat""",12.0
+"""Crépieux-la-Pape""",NaN
+"""Meurchin""",NaN
+"""Olette-Canaveilles-les-Bains""",NaN
+"""Petit-Réderching""",850.0
+"""Wittring""",816.0
+"""Château-Gontier""",60.0
+"""Alland'huy""",468.0
+"""St-Astier""",216.0
+"""Estressin""",NaN
+"""Étrembières-Salève""",NaN
+"""Lescar""",NaN
+"""Mazingarbe""",NaN
+"""Mérignac-Arlac""",1200.0
+"""Les Richards""",18.0
+"""La Levade""",880.0
+"""Éragny-Neuville""",NaN
+"""Bellegarde""",NaN
+"""Clévilliers""",12.0
+"""L'Isthme""",4.0
+"""Véretz-Montlouis""",NaN
+"""Valmondois""",NaN
+"""Vendes""",464.0
+"""Paris-Montparnasse-Pasteur""",NaN
+"""Prissé-la-Charrière""",NaN
+"""Dardilly-les-Mouilles""",NaN
+"""Rouillé""",NaN
+"""Bartenheim""",NaN
+"""Montville""",0.0
+"""St-Avre-la-Chambre""",320.0
+"""Segré""",72.0
+"""St-Julien-Changy""",NaN
+"""Orchies""",NaN
+"""Fos-Viguerat""",0.0
+"""Le Coteau""",NaN
+"""Polisot""",182.0
+"""Champdôtre-Pont""",6.0
+"""Verneuil (Nièvre)""",NaN
+"""Vitré""",NaN
+"""Lapugnoy""",NaN
+"""Gourdon""",NaN
+"""Wilwisheim""",NaN
+"""Décines""",NaN
+"""Beaumont-de-Lomagne""",0.0
+"""Mussy-sur-Seine""",230.0
+"""Mézidon""",850.0
+"""Picon-Busserine""",NaN
+"""Aix-la-Marsalouse""",0.0
+"""Malijai""",4.0
+"""Laucourt""",NaN
+"""Les Praz-de-Chamonix""",NaN
+"""Buglose""",1302.0
+"""Grigny-Val-de-Seine""",46.39880952380952
+"""Lussac-les-Châteaux""",28.0
+"""Colroy-Lubine""",NaN
+"""Nuisement""",NaN
+"""La Roche-de-Rame""",42.0
+"""Orry-la-Ville-Coye""",NaN
+"""Les Tines""",NaN
+"""Drignac-Ally""",189.0
+"""Vereux""",0.0
+"""Vitrey-Vernois""",NaN
+"""Linthes-Linthelles-Pleurs""",32.0
+"""Mont-de-Marsan""",0.0
+"""Yutz""",0.0
+"""Wambaix""",NaN
+"""Thiézac""",140.0
+"""Airel""",1102.0
+"""La Bohalle""",NaN
+"""Lescun-Cette-Eygun""",NaN
+"""Sanry-sur-Nied""",672.0
+"""Nicole""",NaN
+"""Azay-sur-Cher""",NaN
+"""Bellenaves""",3.0
+"""Hellemmes""",NaN
+"""Avrecourt""",80.0
+"""Frévin-Capelle""",NaN
+"""St-Estèphe""",630.0
+"""Frontenaud""",18.0
+"""Le Rouget""",80.0
+"""Banyuls-dels-Aspres""",3.0
+"""Sommery""",NaN
+"""Aubigny-en-Artois""",NaN
+"""Marigny-le-Cahouet""",2.0
+"""Larche""",140.0
+"""Sault-Brénaz""",3.0
+"""Belleville""",NaN
+"""St-Martin-du-Mont""",NaN
+"""Vignory""",NaN
+"""La Rachy-Gilly""",42.0
+"""Belfort""",NaN
+"""Conilhac-Corbières""",NaN
+"""Les Moulineaux-Billancourt""",NaN
+"""St-Moré""",88.0
+"""Serrigny""",NaN
+"""Curgies""",NaN
+"""Puy-Griou""",128.0
+"""Mesnay-Arbois""",551.0
+"""St-Pierre-lès-Elbeuf""",NaN
+"""Louhans""",60.0
+"""Cambron-Laviers""",21.0
+"""Ligny-St-Flochel""",0.0
+"""Voutenay""",105.0
+"""Ligugé""",NaN
+"""Champbenoist-Poigny""",NaN
+"""Vosves""",NaN
+"""Meyzieu-Garage""",NaN
+"""Corps-Nuds""",NaN
+"""Aguessac""",576.0
+"""La Souys""",NaN
+"""Faulquemont""",130.0
+"""St-Romain-en-Gier""",NaN
+"""Latour-de-Carol-Enveitg (IE)""",NaN
+"""Vion""",NaN
+"""Villiers-le-Bel-Gonesse-Arnouville""",NaN
+"""Chennevières-sur-Marne""",NaN
+"""Montastruc-la-Conseillère""",60.0
+"""Langogne""",1150.0
+"""Le Petit-Thérain""",NaN
+"""Saffré""",NaN
+"""Borredon""",NaN
+"""Vault-de-Lugny""",133.0
+"""Hangest""",NaN
+"""Les Champs-Forts""",0.0
+"""Droitaumont""",24.0
+"""Charonne-Ceinture""",NaN
+"""St-Léger-Boissey""",NaN
+"""Palluau-St-Genou""",153.0
+"""Chauvency-le-Château""",504.0
+"""Louverné""",NaN
+"""La Villette-St-Prest""",NaN
+"""Moyen""",18.0
+"""Landévant""",238.0
+"""La Plage-d'Hyères""",0.0
+"""Rémilly""",627.0
+"""Leuglay-Voulaines""",270.0
+"""Artres""",NaN
+"""Bassens""",NaN
+"""Sains-du-Nord""",NaN
+"""Attigny (Ardennes)""",424.0
+"""Solignac-Le Vigen""",NaN
+"""Nogent-l'Artaud""",NaN
+"""Varennes-sur-Fouzon""",120.0
+"""Beaurainville""",28.0
+"""St-Germain-les-Belles""",NaN
+"""Clichy-Levallois""",NaN
+"""Houilles-Carrières-sur-Seine""",NaN
+"""Rougeac-Chavaniac""",NaN
+"""Brion-sur-Ource""",0.0
+"""Chazey-Bons""",0.0
+"""Theuville""",14.0
+"""Neuvy-Pailloux""",NaN
+"""Le Croisic""",0.0
+"""Niederhergheim""",5.0
+"""Forbach""",130.0
+"""Ussel""",NaN
+"""Estouches""",NaN
+"""Solliès-Pont""",NaN
+"""La Borne-Blanche""",NaN
+"""Tiercé""",NaN
+"""Vierzon-Forges""",0.0
+"""Molsheim""",NaN
+"""Talence-Médoquine""",0.0
+"""Villeneuve-la-Comtesse""",NaN
+"""Rezé-Pont-Rousseau""",NaN
+"""Montataire""",NaN
+"""Villeherviers""",57.0
+"""Brignoud""",135.0
+"""Lyon-Perrache (MIN)""",NaN
+"""Montbré""",228.0
+"""Crêches-sur-Saône""",NaN
+"""Vieux-Rouen-sur-Bresle""",NaN
+"""Sélestat""",NaN
+"""Vogüé""",28.0
+"""Valenton""",NaN
+"""Verneuil-l'Étang""",NaN
+"""Saubusse-les-Bains""",870.0
+"""Irigny-Yvours""",NaN
+"""Ettendorf""",66.0
+"""Lantenay""",NaN
+"""Bandol""",NaN
+"""Lavardac""",7.0
+"""Pont-Authou""",NaN
+"""Rochemaure""",NaN
+"""Seychalles-Moissat""",NaN
+"""Font-Romeu-Odeillo-Via""",NaN
+"""Mas-Thibert""",0.0
+"""Fain-lès-Montbard""",NaN
+"""Trémentines""",36.0
+"""La Gorp""",NaN
+"""St-Gervais-les-Bains-Le Fayet""",NaN
+"""St-Désirat-Champagne""",NaN
+"""Lucciana""",368.0
+"""Mailly-le-Château""",NaN
+"""Gardanne""",NaN
+"""Coulommiers""",NaN
+"""Aigurande""",0.0
+"""Schirmeck-La Broque""",NaN
+"""Grand-Croix""",NaN
+"""Montivilliers""",NaN
+"""St-Léger-sur-Dheune""",NaN
+"""Metz-Marchandises""",0.0
+"""Borne""",NaN
+"""La Forest""",NaN
+"""Laigné-St-Gervais""",11.0
+"""Martaizé""",0.0
+"""Sermaises-du-Loiret""",NaN
+"""Avessac""",0.0
+"""Achicourt""",NaN
+"""Pompadour-Maisons-Alfort""",NaN
+"""Trets""",16.0
+"""St-Blin""",185.0
+"""Maubeuge""",NaN
+"""Seltz""",NaN
+"""Fleurieux-sur-l'Arbresle""",NaN
+"""Campagne""",230.0
+"""La Brosse""",NaN
+"""Gramat""",175.0
+"""Loison-sous-Lens""",NaN
+"""Domessin-le-Bonnard""",135.0
+"""Tronsanges""",NaN
+"""Marçon-Vouvray""",NaN
+"""Bagneaux-sur-Loing""",NaN
+"""Elbeuf-St-Aubin""",NaN
+"""Sigournais""",405.0
+"""Grandpuits""",NaN
+"""Bibliothèque-François-Mitterrand""",NaN
+"""Anglefort""",NaN
+"""Meroux""",NaN
+"""Bouconvillers""",0.0
+"""Aubie-St-Antoine""",NaN
+"""Coulombiers""",NaN
+"""Bouillancourt""",72.0
+"""Labruguière""",0.0
+"""Ytrac""",128.0
+"""Ingrandes-sur-Loire""",NaN
+"""Gizy""",18.0
+"""Algajola""",48.0
+"""Najac""",252.0
+"""Moulins-lès-Metz""",132.0
+"""Ste-Marguerite""",NaN
+"""L'Argentière-les-Écrins""",30.0
+"""Eygurande-Merlines""",0.0
+"""Port-Bail""",21.0
+"""Arçay""",704.0
+"""Seveux""",15.0
+"""St-Germé""",NaN
+"""Jarville-la-Malgrange""",NaN
+"""Écouché""",0.0
+"""Bordes-l'Hez""",NaN
+"""Sézanne""",27.0
+"""Charbonnières-les-Varennes""",0.0
+"""Montsûrs""",NaN
+"""Feuquières-Broquiers""",NaN
+"""Uzel""",20.0
+"""Ste-Eulalie-Carbon-Blanc""",NaN
+"""Pontigny""",0.0
+"""Thennes-Castel""",32.0
+"""Goussainville""",NaN
+"""Baix""",NaN
+"""Saintes""",NaN
+"""Port-de-Bouc""",30.0
+"""Villars-les-Dombes""",12.0
+"""Montgaillard (Hautes-Pyrénées)""",NaN
+"""Fleurville-Pont-de-Vaux""",NaN
+"""Amilly""",0.0
+"""Les Mureaux""",NaN
+"""Riols""",32.0
+"""Étreux""",8.0
+"""Bailleul-sur-Thérain""",NaN
+"""Eauze""",12.0
+"""Bréauté-Beuzeville""",NaN
+"""Veauche-St-Galmier""",NaN
+"""Ennezat-Clerlande""",5.0
+"""Néronde-sur-Dore""",95.0
+"""Cobrieux""",2113.9066822066884
+"""Champ-St-Père""",NaN
+"""La Roche-Maurice""",NaN
+"""Laillé""",24.0
+"""Châteauroux""",NaN
+"""Maresquel""",30.0
+"""La Haie-Fouassière""",NaN
+"""Amagne-Lucquy""",1174.0
+"""Sablé-sur-Sarthe""",NaN
+"""Mandelieu-la-Napoule""",0.0
+"""Concoules-Ponteils""",1020.0
+"""Vaucresson""",NaN
+"""Lépanges""",88.0
+"""Omessa""",374.0
+"""Donchery""",141.0
+"""Vigeois""",NaN
+"""Luçon""",NaN
+"""Vernaison""",NaN
+"""Boussay-La Bruffière""",3.0
+"""St-Jean-de-Sauves""",9.0
+"""Le Val-d'Or""",NaN
+"""Fougeré""",288.0
+"""Neuville-sur-Sarthe""",0.0
+"""Lyon-Vaise""",NaN
+"""Riom-Châtel-Guyon""",0.0
+"""L'Étang-la-Ville""",NaN
+"""Champ-de-Courses-d'Enghien""",NaN
+"""Cruet""",527.0
+"""Bennwihr""",NaN
+"""St-Maur-sur-Indre""",0.0
+"""St-Sébastien-Pas-Enchantés""",NaN
+"""Auvers-sur-Oise""",NaN
+"""Montmoreau""",NaN
+"""Freistroff""",48.0
+"""Le Pecq""",0.0
+"""Hattencourt""",NaN
+"""Besançon-St-Fergeux""",NaN
+"""Filstroff""",13.0
+"""La Jonchère""",NaN
+"""Harfleur""",NaN
+"""Servas-Lent""",0.0
+"""Les Bossons""",NaN
+"""Chemazé""",66.0
+"""Séméac-Mercadieu""",NaN
+"""La Charité-sur-Loire""",NaN
+"""Èze""",NaN
+"""Le Monastier""",504.0
+"""Igney""",45.0
+"""Cessieu""",NaN
+"""La Rivière-Thibouville""",NaN
+"""Triguères""",6.0
+"""Dijon-Ville""",NaN
+"""Thaon""",48.0
+"""La Claie""",NaN
+"""Bischheim""",5.666666666666669
+"""Le Chatellier""",8.0
+"""Savigny-en-Septaine""",NaN
+"""Le Pallet""",NaN
+"""Poix-de-Picardie""",NaN
+"""Ajat""",252.0
+"""Misson-Habas""",0.0
+"""Les Verrières-Frontière""",0.0
+"""Garches-Marnes-la-Coquette""",NaN
+"""Rémy""",NaN
+"""Redon""",108.0
+"""La Tricherie""",NaN
+"""Rouen-Rive-Droite""",NaN
+"""Champagney""",NaN
+"""Audruicq""",NaN
+"""Angrie-Loire""",8.0
+"""Sartrouville""",NaN
+"""Ciry-le-Noble""",36.0
+"""St-Masmes""",6.0
+"""Objat""",24.0
+"""St-Georges-sur-Loire""",NaN
+"""Gorges""",NaN
+"""Neuvy-Sautour""",20.0
+"""Longueil-Ste-Marie""",NaN
+"""Pont-Hébert""",1080.0
+"""Bougival""",NaN
+"""Boisleux""",NaN
+"""Louvemont""",7.0
+"""Liart""",NaN
+"""Bordeaux-Bénauge""",NaN
+"""Rueil-Malmaison""",NaN
+"""St-Valéry-Canal""",0.0
+"""Villeneuve-le-Roi""",NaN
+"""Les Perrières""",0.0
+"""Le Marouillet""",NaN
+"""Palasca""",24.0
+"""Orange""",NaN
+"""Villeneuve-St-Georges""",NaN
+"""Suresnes-Mont-Valérien""",NaN
+"""St-Liguaire""",0.0
+"""Charvonnex""",NaN
+"""La Vancelle""",NaN
+"""Grand'Combe-La Pise""",840.0
+"""Étain""",715.0
+"""Montpaon""",429.0
+"""Suèvres""",NaN
+"""Beaucaire""",240.0
+"""Bains-les-Bains""",40.0
+"""Héberville""",117.0
+"""Bouc-Cabriès""",NaN
+"""Delle""",0.0
+"""Maisons-Laffitte""",NaN
+"""Lourdes""",NaN
+"""Frontenay-sur-Dive""",8.0
+"""Pontchâteau""",0.0
+"""Cize-Bolozon""",148.0
+"""Gaillon-Aubevoye""",NaN
+"""Voultegon""",36.0
+"""Belleville-sur-Saône""",NaN
+"""Ménesqueville""",NaN
+"""Sauveterre-la-Lémance""",60.0
+"""Allouville-Bellefosse""",NaN
+"""Malansac""",150.0
+"""Couterne""",0.0
+"""Orival""",NaN
+"""Asnières-sur-Seine""",NaN
+"""Consenvoye""",336.0
+"""Meillerie""",NaN
+"""Le Lioran""",119.0
+"""Pornichet""",5.0
+"""Champlan""",NaN
+"""Sury-le-Comtal""",NaN
+"""St-Pierre-de-Chignac""",272.0
+"""Youx""",24.0
+"""Champvans-les-Dole""",272.0
+"""Épône-Mézières""",NaN
+"""Piney""",2.0
+"""La Roche-Clermault""",728.0
+"""Blainville-Damelevières""",NaN
+"""Chaumussay""",24.0
+"""St-Denis-lès-Lucs""",NaN
+"""Arnières-sur-Iton""",472.0
+"""Balagny-St-Épin""",NaN
+"""Villefranche-du-Périgord""",63.0
+"""Riscle""",NaN
+"""Létrade""",1040.0
+"""Torfou-Tiffauges""",3.0
+"""La Seyne-Six-Fours""",NaN
+"""Santeuil-Le Perchay""",NaN
+"""Montreuil-Bellay""",NaN
+"""Viévola""",0.0
+"""Montrabé""",0.0
+"""Villiers-Montbarbin""",NaN
+"""Sauvigny""",168.0
+"""Violaines""",NaN
+"""Archignat""",24.0
+"""Marquise-Rinxent""",0.0
+"""Rosny-Bois-Perrier""",NaN
+"""Fegersheim-Lipsheim""",NaN
+"""Tarascon-sur-Ariège""",NaN
+"""Pont-du-Château""",NaN
+"""Dienville""",0.0
+"""La Ferrière-de-Flée""",70.0
+"""Dunkerque-Port-Est""",0.0
+"""La Verrière""",NaN
+"""Pont-de-l'Étoile""",0.0
+"""Duttlenheim""",NaN
+"""St-Mards-de-Fresne""",742.0
+"""Montargis""",NaN
+"""Liancourt-Rantigny""",NaN
+"""Jussy""",NaN
+"""Prin-Deyrançon""",NaN
+"""Lac-de-Malaguet""",80.0
+"""Remiremont""",0.0
+"""Altkirch""",NaN
+"""Évires""",NaN
+"""La Chaise-Dieu""",95.0
+"""Ste-Croix-en-Plaine""",0.0
+"""St-Avold""",252.0
+"""Avallon""",165.0
+"""Bellegarde-en-Forez""",NaN
+"""Thann""",NaN
+"""Chambourg""",440.0
+"""Chalandray""",10.0
+"""Lièpvre""",NaN
+"""Béthune-Rivage""",0.0
+"""Nevers""",NaN
+"""Scherwiller""",NaN
+"""Barjac""",400.0
+"""St-Aubin-St-Luperce""",NaN
+"""Labouheyre""",1330.0
+"""Colombières-sur-Orb""",27.0
+"""Soum-Pic-du-Jer""",NaN
+"""Mézy""",NaN
+"""Vauxaillon""",0.0
+"""Flez-Cuzy-Tannay""",24.0
+"""Gondrexange""",NaN
+"""Châteaubriant Tram-Train""",NaN
+"""Marchélepot""",NaN
+"""Corbières""",NaN
+"""Albertville""",52.0
+"""Bellevue-Funiculaire""",NaN
+"""Arbois""",416.0
+"""Le Havre-Maritime""",0.0
+"""Rungis-la-Fraternelle""",NaN
+"""Berzy-le-Sec""",0.0
+"""Ermont-Halte""",NaN
+"""La Marche""",NaN
+"""Marracq""",0.0
+"""Le Toec""",NaN
+"""Ygos""",NaN
+"""Chéry-Lury""",NaN
+"""Gaillan""",402.0
+"""St-Pierre-des-Corps""",NaN
+"""Pannes""",0.0
+"""Paul-Émile-Victor""",148.0
+"""Reignac""",473.0
+"""Ste-Léocadie""",NaN
+"""Sauveterre""",NaN
+"""St-Quentin-le-Verger""",11.0
+"""Sarlat""",0.0
+"""Pont-Melvez""",12.0
+"""Chinon""",729.0
+"""Chailvet-Urcel""",0.0
+"""Ribaute-les-Lieuran""",0.0
+"""Joiselle""",NaN
+"""St-Jean-Pied-de-Port""",0.0
+"""Retiers""",NaN
+"""Gunsbach-Griesbach""",66.0
+"""Domont""",NaN
+"""Thonon-les-Bains""",NaN
+"""St-Marcel""",NaN
+"""Ceppe""",71.52619047619046
+"""Ougney-Douvot""",NaN
+"""Tendron""",NaN
+"""Brouviller-Lixheim""",0.0
+"""Orgères""",20.0
+"""Liévin""",NaN
+"""Le Cendre-Orcet""",1150.0
+"""La Miouze-Rochefort""",330.0
+"""Fécamp""",40.0
+"""Jussey""",NaN
+"""Farbus""",NaN
+"""Soussans""",870.0
+"""Esprels""",6.0
+"""Goxwiller""",NaN
+"""Pont-de-David""",140.0
+"""Garchizy""",NaN
+"""Loupiac-St-Christophe""",128.0
+"""Tournay""",NaN
+"""Vallant-St-Georges""",NaN
+"""Onville""",9.0
+"""Witry-lès-Reims""",820.0
+"""Lambersart""",NaN
+"""Alteckendorf""",0.0
+"""Boulogne-Tintelleries""",0.0
+"""Ste-Maure-Noyant""",NaN
+"""St-Médard-sur-Ille""",NaN
+"""Le Pénity""",12.0
+"""Vitrolles-Aéroport-Marseille-Provence""",0.0
+"""Rosselange""",1012.0
+"""Feuquières-Fressenneville""",NaN
+"""Vézénobres""",390.0
+"""La Monnerie-St-Rémy""",NaN
+"""Givors""",NaN
+"""Avenue-Foch""",NaN
+"""Cérons""",NaN
+"""Couëron""",NaN
+"""Bouzonville""",51.0
+"""Boulogne-Ville""",NaN
+"""Mundolsheim""",NaN
+"""Éguzon""",NaN
+"""Tende""",4.0
+"""La Cluse""",180.0
+"""Montroc-le-Planet""",NaN
+"""Andilly""",41.0
+"""Dompierre-du-Chemin""",6.0
+"""Maâtz""",5.0
+"""Roche-lez-Beaupré""",NaN
+"""Sens""",NaN
+"""Laignes""",2.0
+"""Lutzelbourg""",NaN
+"""La Baule-les-Pins""",8.0
+"""La Trinité-Victor""",NaN
+"""St-Julien-L'Ars""",4.0
+"""Marainviller""",NaN
+"""St-Usuge""",70.0
+"""Plounérin""",NaN
+"""Colombier-Fontaine""",NaN
+"""Ormoy-Villers""",0.0
+"""Royan""",0.0
+"""Pont-de-Sèvres""",NaN
+"""Vermenton""",25.0
+"""Igney-Avricourt""",NaN
+"""Mas-de-Ponge""",0.0
+"""Auxy-Juranville""",NaN
+"""Champigny-sur-Yonne""",NaN
+"""Tillières""",NaN
+"""Clairavaux""",36.0
+"""Le Pigeon""",0.0
+"""Langon (Loir-et-Cher)""",NaN
+"""Huningue""",0.0
+"""Les Bons-Pères""",NaN
+"""Grasse""",NaN
+"""Précy-sur-Oise""",NaN
+"""Aigueblanche""",70.0
+"""Hoelschloch""",45.0
+"""Recoubeau""",NaN
+"""Vizzavona""",270.0
+"""Allan""",NaN
+"""La Défense CNIT""",NaN
+"""Urt""",NaN
+"""Alleyras""",1188.0
+"""Aubenton""",NaN
+"""Lapouyade""",0.0
+"""St-Mars-du-Désert""",8.0
+"""Arcueil-Cachan""",NaN
+"""Millonfosse""",0.0
+"""Chavagnes-les-Redoux""",440.0
+"""Forcalqueiret-Gareoult""",16.0
+"""Longeville-lès-Metz""",195.0
+"""Artemare-St-Martin""",NaN
+"""Nézel-Aulnay""",0.0
+"""Bollène-la-Croisière""",NaN
+"""Valleiry""",NaN
+"""Brousseval""",0.0
+"""Aubergenville-Élisabethville""",NaN
+"""Chomérac""",0.0
+"""Heiligenberg-Mollkirch""",NaN
+"""Courbevoie""",NaN
+"""Ste-Anne""",220.0
+"""Arches""",0.0
+"""Aix-les-Bains-Le Revard""",215.0
+"""Les Vallées""",NaN
+"""Arc-et-Senans""",0.0
+"""Bouthéon""",NaN
+"""Pontempeyrat""",6.0
+"""St-Laurent-Gainneville""",NaN
+"""Vichy""",23.0
+"""Plaisir-Les Clayes""",NaN
+"""Criquetot-l'Esneval""",NaN
+"""Le Pontreau""",0.0
+"""Aniche""",1.0
+"""Soulac-sur-Mer""",142.0
+"""Meigne-le-Vicomte""",NaN
+"""Stains""",NaN
+"""Uckange""",256.0
+"""Wimmenau""",310.0
+"""Arpajon-sur-Cère""",140.0
+"""Bayon""",13.0
+"""Mons-la-Trivalle""",32.0
+"""Chambon""",NaN
+"""Lottinghem""",NaN
+"""Sotteville""",NaN
+"""Bourg-en-Bresse""",NaN
+"""Beaune""",NaN
+"""Menton-Garavan""",0.0
+"""Viroflay-Rive-Droite""",NaN
+"""Direction Régionale Rhône-Alpes""",NaN
+"""Estissac""",NaN
+"""Lille-Porte-de-Douai""",NaN
+"""Ste-Livrade-sur-Lot""",0.0
+"""Granges""",0.0
+"""Carhaix""",0.0
+"""Pont-de-l'Arche""",NaN
+"""La Bastide-St-Laurent-les-Bains""",1104.0
+"""Dole-la-Bedugue""",117.0
+"""Châtelaillon""",NaN
+"""Villers-sur-Coudun""",3.0
+"""Bagnères-de-Bigorre""",0.0
+"""Velluire""",NaN
+"""Coulonges-Thouarsais""",648.0
+"""St-Étienne-Châteaucreux""",NaN
+"""L'Étang-les Sablons""",NaN
+"""Oissel""",NaN
+"""Pauillac""",732.0
+"""Quimerch""",84.0
+"""Cercié""",0.0
+"""Dounoux""",48.0
+"""St-Denis-de-Jouhet""",0.0
+"""La Bretonnière (Vendée)""",NaN
+"""Serdinya""",NaN
+"""Juillan""",NaN
+"""Le Blanc-Mesnil""",0.0
+"""La Capelle-en-Thiérache""",5.0
+"""Machecoul""",NaN
+"""Petit-Jouy-Les Loges""",NaN
+"""Canapville-St-Martin""",5.0
+"""Beauvoir-sur-Niort""",NaN
+"""Montaigu-Vendée""",NaN
+"""Andrézieux""",NaN
+"""Bussac""",NaN
+"""Lesseux-Frapelle""",NaN
+"""Angoulins-sur-Mer""",NaN
+"""Audignon""",0.0
+"""Chignin-les-Marches""",560.0
+"""Anstaing""",0.0
+"""Rompsay""",NaN
+"""Trélazé""",NaN
+"""Lumio""",33.0
+"""Osny""",NaN
+"""Bonnières""",NaN
+"""St-Féliu-d'Avall""",NaN
+"""Boeil-Bezing""",NaN
+"""Cambrai-Annexe""",NaN
+"""Maromme""",NaN
+"""Pontamafrey""",287.0
+"""Rochechouart""",0.0
+"""Dompierre""",NaN
+"""Montfort-le-Gesnois""",NaN
+"""Virville-Manneville""",NaN
+"""Civry-St-Cloud""",0.0
+"""Tressin""",NaN
+"""Bossey-Veyrier""",NaN
+"""Châtel-Nomexy""",40.0
+"""Lemberg (Moselle)""",780.0
+"""Duppigheim""",NaN
+"""Malaunay-Le Houlme""",NaN
+"""Augreilh""",210.0
+"""Pont-à-Vendin""",NaN
+"""Aillevillers""",35.0
+"""Bonson""",NaN
+"""La Drèche""",126.0
+"""L'Herbergement-Les Brouzils""",NaN
+"""Les Koeurs""",49.0
+"""Ste-Marguerite-Remomeix""",0.0
+"""Ponthierry-Pringy""",NaN
+"""Bords""",NaN
+"""Amboise""",NaN
+"""Nieul""",6.0
+"""Écueillé""",85.0
+"""St-Thurin""",NaN
+"""Obernai""",NaN
+"""Luché""",629.0
+"""Île-Napoléon""",NaN
+"""Les Salelles""",481.0
+"""Crépy-Couvron""",NaN
+"""Villelaure""",NaN
+"""Montsuzain""",NaN
+"""Lugrin-Tour-Ronde""",NaN
+"""Hatrize""",832.0
+"""Moux (Aude)""",NaN
+"""Nurieux""",180.0
+"""Espère-Caillac""",NaN
+"""Beaucaire-Marchandises""",192.0
+"""Marles-en-Brie""",NaN
+"""Concarneau""",0.0
+"""Grésy-sur-Isère""",16.0
+"""Maussac""",0.0
+"""Barlin-Hte""",NaN
+"""Laboutarie""",84.0
+"""Metzervisse""",33.0
+"""Prey""",0.0
+"""St-Clair""",NaN
+"""Salies-du-Salat""",3.0
+"""Villedaigne""",NaN
+"""Périgueux""",260.0
+"""Grémonville""",NaN
+"""Landricourt""",0.0
+"""Chartrettes""",NaN
+"""Esches""",NaN
+"""La Madeleine""",NaN
+"""Chaligny-Neuves-Maisons""",NaN
+"""Allibaudières""",NaN
+"""Douzy""",624.0
+"""Scoury""",10.0
+"""Vimy""",NaN
+"""Renescure""",NaN
+"""Châtillon-en-Michaille""",0.0
+"""Linay""",576.0
+"""Lesse""",531.0
+"""Audincourt""",0.0
+"""Blénod-lès-Toul""",80.0
+"""Mosnac-sur-Seugne""",NaN
+"""Mas-des-Gardies""",610.0
+"""Montlaur""",NaN
+"""Pont-aux-Brebis""",NaN
+"""Magalas""",96.0
+"""Ste-Anastasie""",0.0
+"""Zetting""",850.0
+"""Montigny-sur-Meuse""",228.0
+"""Moliens""",NaN
+"""Brou""",NaN
+"""St-Omer-en-Chaussée""",NaN
+"""Caudos""",1330.0
+"""Ceyzériat""",0.0
+"""Vénissieux-Sud""",NaN
+"""Vaudagne""",NaN
+"""Lorraine-Louvigny-TGV""",0.0
+"""Revigny""",NaN
+"""Nointel-Mours""",NaN
+"""St-Cyr-de-Favières""",NaN
+"""Fermaincourt""",0.0
+"""Lavaufranche""",40.0
+"""Romeries""",NaN
+"""Tenay-Hauteville""",NaN
+"""Fronsac""",15.0
+"""Oisy-le-Verger""",NaN
+"""Bourg-Lastic-Messeix""",138.0
+"""Courghain""",NaN
+"""Baboeuf""",NaN
+"""La Douzillère""",665.0
+"""Malay-le-Grand""",NaN
+"""Strasbourg-Roethig""",NaN
+"""Collonges""",152.0
+"""Longroy-Gamaches""",NaN
+"""Tricot""",80.0
+"""Ste-Feyre""",45.0
+"""Louviers""",NaN
+"""Montain-Lavigny""",320.0
+"""Mathay""",0.0
+"""Pézenas""",42.0
+"""Denneville""",25.0
+"""Villebois""",0.0
+"""St-Clément""",66.0
+"""St-Martin-d'Étampes""",NaN
+"""Marbache""",NaN
+"""Thézy-Glimont""",17.0
+"""Vernet-d'Ariège""",NaN
+"""Knutange-Nilvange""",0.0
+"""Canabols""",126.0
+"""Foug""",NaN
+"""St-Jacques""",135.0
+"""Bletterans""",6.0
+"""Pont-de-Braye""",NaN
+"""Busseau-sur-Creuse""",48.0
+"""Château-Renault""",NaN
+"""Bannstein""",616.0
+"""St-Remy-du-Plan""",2.0
+"""Colombiers""",NaN
+"""Ondres""",630.0
+"""Le Plessis-Chenet""",NaN
+"""Dyo""",NaN
+"""Schirrhein""",13.0
+"""Mugron""",340.0
+"""Pont-du-Garigliano-Hôpital-Georges-Pompidou""",NaN
+"""Drap-Cantaron""",NaN
+"""Joncels""",336.0
+"""Langeais""",NaN
+"""St-Jean-de-Luz-Ciboure""",142.0
+"""Pierrepont""",400.0
+"""St-Cyprien-Arènes""",NaN
+"""Chargey-lès-Gray""",0.0
+"""Boucoiran""",268.0
+"""Lardenne""",NaN
+"""Coulanges-sur-Yonne""",NaN
+"""Ruffec-le-Château""",24.0
+"""Bellevue""",NaN
+"""Condé-sur-Noireau""",6.0
+"""Mignères-Gondréville""",0.0
+"""Daours""",NaN
+"""Bièvres""",NaN
+"""Villegusien""",5.0
+"""St-Romain-le-Puy""",NaN
+"""Louveciennes""",NaN
+"""St-Germain-en-Laye-Bel-Air-Fourqueux""",NaN
+"""Trompeloup""",682.0
+"""Morez""",348.0
+"""Einvaux""",0.0
+"""Condat-le-Lardin""",200.0
+"""Montreuil""",NaN
+"""St-Fons""",NaN
+"""Varzy""",4.0
+"""Vix (Vendée)""",NaN
+"""Suresnes-Longchamp""",NaN
+"""Marly-le-Roi""",NaN
+"""Macau""",990.0
+"""Yerres""",NaN
+"""Beynes""",0.0
+"""Bruailles""",48.0
+"""Aubiet""",NaN
+"""Igny""",NaN
+"""Rungis (MIN)""",NaN
+"""Drefféac""",30.0
+"""Rosny-sur-Seine""",NaN
+"""St-Gilles-du-Gard""",NaN
+"""Monteils""",255.0
+"""Les Clairières-de-Verneuil""",NaN
+"""Vouziers""",228.0
+"""Callac""",15.0
+"""Pavilly""",0.0
+"""St-Sébastien-Frêne-Rond""",NaN
+"""Baudrecourt""",580.0
+"""Beuvry (Pas-de-Calais)""",NaN
+"""Val-de-Vesle""",12.0
+"""Pierreville""",NaN
+"""Vertou""",NaN
+"""Paris-Nord-Surface""",NaN
+"""Charmes""",24.0
+"""Chasse-sur-Rhône""",NaN
+"""Ceintrey""",NaN
+"""St-Étienne-du-Rouvray""",NaN
+"""Deinvillers""",30.0
+"""Maron""",NaN
+"""Vauboyen""",NaN
+"""Volvic""",610.0
+"""Caronte-la-Gafette""",16.0
+"""Achères-Grand-Cormier""",NaN
+"""Noyelles-sur-Mer""",NaN
+"""Vénissieux""",NaN
+"""Nalliers""",NaN
+"""Bel-Air""",NaN
+"""Rethondes""",NaN
+"""Nantes""",NaN
+"""Molompize""",63.0
+"""St-Savinien-sur-Charente""",NaN
+"""Arnèke""",NaN
+"""St-Lyé""",NaN
+"""Andilly-St-Ouen""",NaN
+"""Condom""",15.0
+"""Laluque""",1312.0
+"""St-Just-St-Marcel""",NaN
+"""Gournay-Ferrières""",NaN
+"""Gros-Noyer-St-Prix""",NaN
+"""Fourneaux""",36.0
+"""Pierrelaye""",NaN
+"""Toutainville""",18.0
+"""Sceaux-Boësse""",NaN
+"""Marquaix-Hamelet""",NaN
+"""Merxheim""",NaN
+"""St-Gilles (Saône-et-Loire)""",NaN
+"""Gourge""",NaN
+"""Lunery""",189.0
+"""Bussy-Varache""",NaN
+"""Bram""",NaN
+"""Bagnac""",23.0
+"""St-Pierre-Quiberon""",6.0
+"""Centre Henri Lang""",NaN
+"""St-Hippolyte (Haut-Rhin)""",NaN
+"""St-Sauveur-de-Peyre""",369.0
+"""Le Cailar""",12.0
+"""Ambert""",144.0
+"""Le Haut-Banc""",0.0
+"""Vulaines-Rigny-le-Ferron""",NaN
+"""Vaucelles""",NaN
+"""Ronchamp""",NaN
+"""Annappes""",9.083333333333334
+"""Haybes""",330.0
+"""Recquignies""",NaN
+"""Verniolle""",NaN
+"""Montsecret-Vassy""",54.0
+"""St-Germain-d'Esteuil""",520.0
+"""Riedseltz""",13.0
+"""Franchet-d'Esperey""",0.0
+"""Clacy-Mons""",0.0
+"""Cergy-St-Christophe""",NaN
+"""Voiron""",NaN
+"""Vitry-la-Ville""",NaN
+"""Bruay-en-Artois""",0.0
+"""Le Clion""",0.0
+"""Le Bec-d'Ambès""",0.0
+"""Batz-sur-Mer""",5.0
+"""Sept-Saulx""",12.0
+"""Plouharnel-Carnac""",6.0
+"""Gallardon-Pont""",NaN
+"""Beautiran""",NaN
+"""St-Georges-Motel""",0.0
+"""Presles-Courcelles""",NaN
+"""Chalampé""",0.0
+"""Hommarting""",NaN
+"""Malause""",NaN
+"""Le Bourget""",NaN
+"""Ménil-Flin""",16.0
+"""Croix-l'Allumette""",0.0
+"""La Glacière-Gentilly""",NaN
+"""Montbarrey""",405.0
+"""Maisse""",NaN
+"""Magnac-Vicq""",NaN
+"""Razac""",230.0
+"""Bouvron""",30.0
+"""Montigny-sur-Chiers""",4.0
+"""Herbitzheim""",2.0
+"""Cognac""",24.0
+"""Villeneuve-d'Ingré""",0.0
+"""Vierzy""",0.0
+"""Montestruc-sur-Gers""",12.0
+"""Rouessé-Vassé""",NaN
+"""Vire""",54.0
+"""Trémolat""",20.0
+"""Ivry-sur-Seine""",NaN
+"""Fénétrange""",12.0
+"""L'Isle-Fontaine-de-Vaucluse""",NaN
+"""Rombas-Clouange""",1035.0
+"""Joigny-sur-Meuse""",658.0
+"""Pibrac""",NaN
+"""Rumilly""",NaN
+"""Brombos-Sarcus""",NaN
+"""Aix-en-Provence""",NaN
+"""Marsac (Dordogne)""",252.0
+"""Longué""",0.0
+"""La Veuve""",0.0
+"""Chamonix-Aiguille du Midi""",NaN
+"""Vielle-Adour""",NaN
+"""Arcambal""",NaN
+"""Lannet""",0.0
+"""La Praz""",47.0
+"""St-Gérand""",0.0
+"""Veigné""",585.0
+"""St-Denis-du-Pin""",NaN
+"""Roubaix-Wattrelos""",NaN
+"""Gallargues""",55.5
+"""Guise""",24.0
+"""La Grande-Paroisse""",0.0
+"""St-Cyr-les-Lècques-La Cadière""",NaN
+"""Fos-Coussoul""",0.0
+"""Pont-de-Lignon""",NaN
+"""St-Blaise-la-Roche-Poutay""",NaN
+"""La Plaine-Tramways""",NaN
+"""St-Amarin""",NaN
+"""Bourges""",NaN
+"""Blendecques""",NaN
+"""Pontmort""",268.0
+"""Imling""",1.0
+"""Lagny-Thorigny""",NaN
+"""Le Pertuiset""",0.0
+"""L'Hôpital-du-Grosbois""",NaN
+"""Bertangles-Poulainville""",NaN
+"""Cande""",14.0
+"""Pierroton""",1302.0
+"""Cercottes""",NaN
+"""Luzy-sur-Marne""",NaN
+"""St-Germain-St-Rémy""",NaN
+"""Rambouillet""",NaN
+"""Le Quesnoy""",NaN
+"""Houdemont""",NaN
+"""Longeville-Meuse""",NaN
+"""Neuvy""",NaN
+"""Reichshoffen-Ville""",472.0
+"""Graffenwald""",NaN
+"""Port-L'ardoise""",0.0
+"""Andancette""",NaN
+"""Lyon-Part-Dieu""",NaN
+"""Balme-Araches""",NaN
+"""St-Brieuc""",NaN
+"""Le Puy-en-Velay""",NaN
+"""Deycimont""",84.0
+"""Vaulx-Milieu""",NaN
+"""Clairvaux""",NaN
+"""St-Dizier-Leyrenne""",0.0
+"""Perreuil""",NaN
+"""Mayenne""",14.0
+"""Lavannes-Caurel""",840.0
+"""St-Josse""",NaN
+"""Semoy""",NaN
+"""Lompret""",NaN
+"""Pouilly-sous-Charlieu""",12.0
+"""Hallu-Chilly""",NaN
+"""Javel""",NaN
+"""Hémonstoir-St-Gonnery""",8.0
+"""Limoges-Bénédictins""",NaN
+"""Plénée-Jugon""",NaN
+"""Tupigny""",9.0
+"""Steenbecque""",NaN
+"""St-Agne""",NaN
+"""Kalhausen""",780.0
+"""Villers-les-Pots""",185.0
+"""Châtillon-sur-Cher""",NaN
+"""Ardon-Montrond""",78.0
+"""Erdre-Active""",NaN
+"""Sérifontaine""",NaN
+"""Château-Arnoux-Mairie""",NaN
+"""Montabard""",80.0
+"""Arques-la-Bataille""",NaN
+"""Metz-n° 2""",537.0
+"""Boussens""",NaN
+"""Bedenac""",0.0
+"""St-Étienne-Carnot""",NaN
+"""Guéthary""",210.0
+"""Sains-Bouvigny""",NaN
+"""La Chartre-sur-le-Loir""",NaN
+"""Raphèle""",NaN
+"""Esquelbecq""",NaN
+"""Dortan-Lavancia""",414.0
+"""La Loupe""",NaN
+"""Trois-Chênes""",NaN
+"""Pezou""",NaN
+"""L'Aigle""",NaN
+"""La Croix-St-Leufroy""",NaN
+"""Port-à-Binson-Châtillon""",NaN
+"""Lormont""",NaN
+"""Boulazac""",270.0
+"""St-Nabord""",18.0
+"""St-Sornin""",189.0
+"""Palaiseau-Marchandises""",NaN
+"""Blond-Berneuil""",6.0
+"""Boujailles""",152.0
+"""Le Got""",64.0
+"""La Garenne-Colombes""",NaN
+"""Mont-St-Martin""",0.0
+"""La Roche-sur-Yon""",NaN
+"""Pont-de-l'Alma""",NaN
+"""Le Havre""",0.0
+"""Darnétal""",0.0
+"""Foucart-Alvimare""",NaN
+"""Munchhausen""",NaN
+"""Poissy""",NaN
+"""Rassuen""",12.0
+"""Le Thor""",NaN
+"""Le Goulet""",NaN
+"""Vernouillet-Verneuil""",NaN
+"""Carbonne""",NaN
+"""Sèvres-Ville-d'Avray""",NaN
+"""Brumath""",NaN
+"""St-Lattier""",NaN
+"""Bécon-les-Bruyères""",NaN
+"""Les Cabannes""",NaN
+"""Jouy-en-Josas""",NaN
+"""Rolampont""",NaN
+"""La Courneuve-Dugny""",NaN
+"""Courtonne-la-Meurdrac""",780.0
+"""Marseille-Maritime-Mourepiane""",NaN
+"""Puteaux""",NaN
+"""St-Péray""",NaN
+"""Yvetot""",NaN
+"""Val-de-Reuil""",NaN
+"""Billy-Montigny""",NaN
+"""Certilleux""",0.0
+"""Tonnay-Charente""",NaN
+"""Maule""",2.0
+"""Aigues-Vives""",59.5
+"""Ste-Gemme-Pètre""",NaN
+"""Millau""",561.0
+"""Chaze-sur-Argos""",0.0
+"""Neyron""",NaN
+"""Gravigny-Balizy""",NaN
+"""Mouroux""",NaN
+"""Bellevigny""",NaN
+"""L'Aiguille""",0.0
+"""Chilly-Mazarin""",NaN
+"""Die""",NaN
+"""Le Langon""",NaN
+"""Strasbourg-Koenigshoffen""",NaN
+"""Argenteuil GC""",NaN
+"""Medan""",NaN
+"""Pavilly-Ville""",NaN
+"""Moulis-Listrac""",826.0
+"""Luxeuil-les-Bains""",0.0
+"""Arrancy-sur-Crusne""",0.0
+"""Vincey""",33.0
+"""Les-Magnils-Reigniers""",NaN
+"""Chaville-Rive-Droite""",NaN
+"""Motteville""",NaN
+"""Marans""",NaN
+"""Dompierre-sur-Mer""",NaN
+"""La Celle-St-Cloud""",NaN
+"""Aytré-les-Minimes""",NaN
+"""Port-Villez""",NaN
+"""Épinay-Grande-Ceinture""",NaN
+"""Longjumeau""",NaN
+"""Xertigny""",45.0
+"""La Rochelle-Ville""",NaN
+"""Villennes-sur-Seine""",NaN
+"""Paris-Batignolles""",750.7862561893319
+"""St-Cloud""",NaN
+"""St-Laurent-de-la-Prée""",NaN
+"""Les Courtesolles""",NaN
+"""Massy Europe""",NaN
+"""Bolbec-Nointot""",NaN
+"""La Défense""",NaN
+"""Étainhus-St-Romain""",NaN
+"""Mareil-sur-Mauldre""",2.0
+"""Taillebourg""",NaN
+"""Aytré-Plage""",NaN
+"""Nesmy""",NaN
+"""Rochefort""",NaN
+"""Clisson""",NaN
+"""Vernon-Giverny""",NaN
+"""L'Île-d'Elle""",NaN
+"""Petit-Vaux""",NaN
+"""Épinal""",49.0
+"""Nanterre-Université""",NaN

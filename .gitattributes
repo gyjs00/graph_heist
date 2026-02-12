@@ -1,0 +1,5 @@
+data/raw/*.csv filter=lfs diff=lfs merge=lfs -text
+data/processed/*.csv filter=lfs diff=lfs merge=lfs -text
+data/intermediate/*.csv filter=lfs diff=lfs merge=lfs -text
+code/metro_national_1st_attempt/data/** filter=lfs diff=lfs merge=lfs -text
+code/metro_national_2nd_attempt/data/** filter=lfs diff=lfs merge=lfs -text

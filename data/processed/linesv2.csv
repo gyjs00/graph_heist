@@ -1,0 +1,5035 @@
+line,sequence,station,stop_id,source
+001A,1,lille europe,87223263,sncf
+001A,2,aéroport charles de gaulle 2 tgv,87271494,sncf
+001A,3,marne-la-vallée chessy,87111849,sncf
+001A,4,lyon part dieu,87723197,sncf
+001B,1,lille europe,87223263,sncf
+001B,2,tgv haute picardie,87313882,sncf
+001B,3,aéroport charles de gaulle 2 tgv,87271494,sncf
+001B,4,marne-la-vallée chessy,87111849,sncf
+001B,5,lyon part dieu,87723197,sncf
+001B,6,valence tgv rhône-alpes sud,87763029,sncf
+001B,7,avignon tgv,87318964,sncf
+001B,8,marseille saint-charles,87751008,sncf
+001G,1,lille flandres,87286005,sncf
+001G,2,douai,87345009,sncf
+001G,3,arras,87342014,sncf
+001G,4,tgv haute picardie,87313882,sncf
+001G,5,aéroport charles de gaulle 2 tgv,87271494,sncf
+001G,6,marne-la-vallée chessy,87111849,sncf
+001G,7,chambéry - challes-les-eaux,87741009,sncf
+001G,8,albertville,87741645,sncf
+001G,9,moûtiers-salins-brides-les-b.,87741728,sncf
+001G,10,aime - la plagne,87741769,sncf
+001G,11,landry,87741777,sncf
+001G,12,bourg-saint-maurice,87741793,sncf
+003A,1,bordeaux saint-jean,87581009,sncf
+003A,2,angoulême,87583005,sncf
+003A,3,poitiers,87575001,sncf
+003A,4,saint-pierre-des-corps,87571240,sncf
+003A,5,massy tgv,87393702,sncf
+003A,6,marne-la-vallée chessy,87111849,sncf
+003A,7,aéroport charles de gaulle 2 tgv,87271494,sncf
+003B,1,lille flandres,87286005,sncf
+003B,2,douai,87345009,sncf
+003B,3,arras,87342014,sncf
+003B,4,tgv haute picardie,87313882,sncf
+003B,5,aéroport charles de gaulle 2 tgv,87271494,sncf
+003B,6,marne-la-vallée chessy,87111849,sncf
+003B,7,massy tgv,87393702,sncf
+003B,8,angers saint-laud,87484006,sncf
+003B,9,nantes,87481002,sncf
+003C,1,aéroport charles de gaulle 2 tgv,87271494,sncf
+003C,2,marne-la-vallée chessy,87111849,sncf
+003C,3,massy tgv,87393702,sncf
+003C,4,le mans,87396002,sncf
+003C,5,rennes,87471003,sncf
+005B,1,lille europe,87223263,sncf
+005B,2,aéroport charles de gaulle 2 tgv,87271494,sncf
+005B,3,champagne-ardenne tgv,87171926,sncf
+005B,4,meuse tgv,87147322,sncf
+005B,5,lorraine tgv,87142109,sncf
+005B,6,strasbourg,87212027,sncf
+005D,1,bruxelles midi,88140010,sncf
+005D,2,lille europe,87223263,sncf
+005D,3,aéroport charles de gaulle 2 tgv,87271494,sncf
+005D,4,champagne-ardenne tgv,87171926,sncf
+005D,5,meuse tgv,87147322,sncf
+005D,6,lorraine tgv,87142109,sncf
+005D,7,strasbourg,87212027,sncf
+041F,1,lyon part dieu,87723197,sncf
+041F,2,valence tgv rhône-alpes sud,87763029,sncf
+041F,3,avignon tgv,87318964,sncf
+041F,4,aix-en-provence tgv,87319012,sncf
+041F,5,marseille saint-charles,87751008,sncf
+041G,1,montpellier saint-roch,87773002,sncf
+041G,2,nîmes centre,87775007,sncf
+041G,3,valence tgv rhône-alpes sud,87763029,sncf
+041G,4,lyon part dieu,87723197,sncf
+061A,1,strasbourg,87212027,sncf
+061A,2,lorraine tgv,87142109,sncf
+061A,3,champagne-ardenne tgv,87171926,sncf
+061A,4,aéroport charles de gaulle 2 tgv,87271494,sncf
+061A,5,marne-la-vallée chessy,87111849,sncf
+061A,6,massy tgv,87393702,sncf
+061A,7,saint-pierre-des-corps,87571240,sncf
+061A,8,angers saint-laud,87484006,sncf
+061A,9,nantes,87481002,sncf
+061B,1,strasbourg,87212027,sncf
+061B,2,lorraine tgv,87142109,sncf
+061B,3,meuse tgv,87147322,sncf
+061B,4,champagne-ardenne tgv,87171926,sncf
+061B,5,aéroport charles de gaulle 2 tgv,87271494,sncf
+061B,6,marne-la-vallée chessy,87111849,sncf
+061B,7,massy tgv,87393702,sncf
+061B,8,le mans,87396002,sncf
+061B,9,rennes,87471003,sncf
+061C,1,bordeaux saint-jean,87581009,sncf
+061C,2,angoulême,87583005,sncf
+061C,3,poitiers,87575001,sncf
+061C,4,saint-pierre-des-corps,87571240,sncf
+061C,5,massy tgv,87393702,sncf
+061C,6,marne-la-vallée chessy,87111849,sncf
+061C,7,champagne-ardenne tgv,87171926,sncf
+061C,8,meuse tgv,87147322,sncf
+061C,9,lorraine tgv,87142109,sncf
+061C,10,strasbourg,87212027,sncf
+071A,1,nice-ville,87756056,sncf
+071A,2,antibes,87757674,sncf
+071A,3,cannes,87757625,sncf
+071A,4,saint-raphaël valescure,87757526,sncf
+071A,5,les arcs - draguignan,87755447,sncf
+071A,6,toulon,87755009,sncf
+071A,7,marseille saint-charles,87751008,sncf
+071A,8,aix-en-provence tgv,87319012,sncf
+071A,9,avignon tgv,87318964,sncf
+071A,10,lyon part dieu,87723197,sncf
+071A,11,mâcon,87725689,sncf
+071A,12,beaune,87713545,sncf
+071A,13,dijon,87713040,sncf
+071A,14,besançon franche-comté tgv,87300863,sncf
+071A,15,belfort - montbéliard tgv,87300822,sncf
+071A,16,mulhouse,87182063,sncf
+071A,17,colmar,87182014,sncf
+071A,18,strasbourg,87212027,sncf
+071A,19,nancy,87141002,sncf
+071B,1,strasbourg,87212027,sncf
+071B,2,colmar,87182014,sncf
+071B,3,mulhouse,87182063,sncf
+071B,4,belfort - montbéliard tgv,87300822,sncf
+071B,5,besançon franche-comté tgv,87300863,sncf
+071B,6,dijon,87713040,sncf
+071B,7,lyon part dieu,87723197,sncf
+071B,8,nîmes centre,87775007,sncf
+071B,9,montpellier saint-roch,87773002,sncf
+081A,1,rennes,87471003,sncf
+081A,2,le mans,87396002,sncf
+081A,3,massy tgv,87393702,sncf
+081A,4,lyon part dieu,87723197,sncf
+081A,5,avignon tgv,87318964,sncf
+081A,6,aix-en-provence tgv,87319012,sncf
+081A,7,marseille saint-charles,87751008,sncf
+081B,1,nantes,87481002,sncf
+081B,2,angers saint-laud,87484006,sncf
+081B,3,massy tgv,87393702,sncf
+081B,4,lyon part dieu,87723197,sncf
+081B,5,valence tgv rhône-alpes sud,87763029,sncf
+081B,6,nîmes pont du gard,87703975,sncf
+081B,7,montpellier sud de france,87688887,sncf
+081C,1,marseille saint-charles,87751008,sncf
+081C,2,avignon tgv,87318964,sncf
+081C,3,valence tgv rhône-alpes sud,87763029,sncf
+081C,4,lyon part dieu,87723197,sncf
+081G,1,nantes,87481002,sncf
+081G,2,angers saint-laud,87484006,sncf
+081G,3,le mans,87396002,sncf
+081G,4,massy tgv,87393702,sncf
+081G,5,chambéry - challes-les-eaux,87741009,sncf
+081G,6,albertville,87741645,sncf
+081G,7,moûtiers-salins-brides-les-b.,87741728,sncf
+081G,8,aime - la plagne,87741769,sncf
+081G,9,landry,87741777,sncf
+081G,10,bourg-saint-maurice,87741793,sncf
+1,0,la défense,87382218,idfm
+1,1,esplanade de la défense,22102,idfm
+1,2,pont de neuilly,22099,idfm
+1,3,les sablons,22100,idfm
+1,4,porte maillot,87731448,idfm
+1,5,argentine,87741272,idfm
+1,6,charles de gaulle - etoile,58759,idfm
+1,7,george v,463185,idfm
+1,8,franklin d. roosevelt,22082,idfm
+1,9,champs-élysées - clemenceau,22090,idfm
+1,10,concorde,463151,idfm
+1,11,tuileries,22075,idfm
+1,12,palais royal - musée du louvre,463227,idfm
+1,13,louvre - rivoli,463218,idfm
+1,14,châtelet,22364,idfm
+1,15,hôtel de ville,22091,idfm
+1,16,saint-paul (le marais),463307,idfm
+1,17,bastille,22097,idfm
+1,18,gare de lyon,470195,idfm
+1,19,reuilly - diderot,463293,idfm
+1,20,nation,473875,idfm
+1,21,porte de vincennes,22077,idfm
+1,22,saint-mandé,22103,idfm
+1,23,bérault,22105,idfm
+1,24,château de vincennes,22104,idfm
+10,0,boulogne pont de saint-cloud,463136,idfm
+10,1,boulogne jean jaurès,463137,idfm
+10,2,michel-ange - molitor,463239,idfm
+10,3,chardon lagache,21985,idfm
+10,4,mirabeau,87751354,idfm
+10,5,javel - andré citroën,462958,idfm
+10,6,charles michels,463076,idfm
+10,7,avenue émile zola,463124,idfm
+10,8,la motte-picquet - grenelle,22162,idfm
+10,9,ségur,463315,idfm
+10,10,duroc,463083,idfm
+10,11,vaneau,462959,idfm
+10,12,sèvres - babylone,462966,idfm
+10,13,mabillon,462994,idfm
+10,14,odéon,22145,idfm
+10,15,cluny - la sorbonne,462944,idfm
+10,16,maubert - mutualité,463237,idfm
+10,17,cardinal lemoine,463141,idfm
+10,18,jussieu,463078,idfm
+10,19,gare d'austerlitz,43072,idfm
+11,0,rosny-bois-perrier,87113696,idfm
+11,1,coteaux beauclair,490792,idfm
+11,2,la dhuys,490768,idfm
+11,3,montreuil - hôpital,490766,idfm
+11,4,romainville-carnot,490764,idfm
+11,5,serge gainsbourg,490787,idfm
+11,6,mairie des lilas,463223,idfm
+11,7,porte des lilas,463263,idfm
+11,8,télégraphe,463319,idfm
+11,9,place des fêtes,463254,idfm
+11,10,jourdain,463192,idfm
+11,11,pyrénées,463287,idfm
+11,12,belleville,87141804,idfm
+11,13,goncourt,463187,idfm
+11,14,république,22199,idfm
+11,15,arts et métiers,463108,idfm
+11,16,rambuteau,462945,idfm
+11,17,hôtel de ville,22091,idfm
+11,18,châtelet,22364,idfm
+12,0,mairie d'aubervilliers,483898,idfm
+12,1,aimé césaire,483900,idfm
+12,2,front populaire,463082,idfm
+12,3,porte de la chapelle,463281,idfm
+12,4,marx dormoy,463236,idfm
+12,5,marcadet - poissonniers,22132,idfm
+12,6,jules joffrin,22054,idfm
+12,7,lamarck - caulaincourt,463205,idfm
+12,8,abbesses,463116,idfm
+12,9,pigalle,22114,idfm
+12,10,saint-georges,463304,idfm
+12,11,notre-dame-de-lorette,22050,idfm
+12,12,trinité - d'estienne d'orves,463317,idfm
+12,13,saint-lazare,462969,idfm
+12,14,madeleine,22194,idfm
+12,15,concorde,463151,idfm
+12,16,assemblée nationale,463123,idfm
+12,17,solférino,87582577,idfm
+12,18,rue du bac,22043,idfm
+12,19,sèvres - babylone,462966,idfm
+12,20,rennes,87471003,idfm
+12,21,notre-dame des champs,22051,idfm
+12,22,montparnasse bienvenue,22143,idfm
+12,23,falguière,463173,idfm
+12,24,pasteur,22166,idfm
+12,25,volontaires,22048,idfm
+12,26,vaugirard,463321,idfm
+12,27,convention,22058,idfm
+12,28,porte de versailles,463261,idfm
+12,29,corentin celton,463153,idfm
+12,30,mairie d'issy,463219,idfm
+121A,1,nantes,87481002,sncf
+121A,2,angers saint-laud,87484006,sncf
+121A,3,saumur,87487603,sncf
+121A,4,saint-pierre-des-corps,87571240,sncf
+121A,5,vierzon,87576009,sncf
+121A,6,bourges,87576207,sncf
+121A,7,nevers,87696005,sncf
+121A,8,moulins sur allier,87696328,sncf
+121A,9,saint-germain-des-fossés,87732206,sncf
+121A,10,roanne,87726802,sncf
+121A,11,lyon part dieu,87723197,sncf
+121A,12,lyon perrache,87722025,sncf
+13,0,saint-denis - université,463302,idfm
+13,1,basilique de saint-denis,463126,idfm
+13,2,saint-denis - porte de paris,463301,idfm
+13,3,carrefour pleyel,22239,idfm
+13,4,mairie de saint-ouen,480290,idfm
+13,5,garibaldi,462977,idfm
+13,6,porte de saint-ouen,462951,idfm
+13,7,guy môquet,462952,idfm
+13,8,la fourche,462975,idfm
+13,9,place de clichy,22115,idfm
+13,10,liège,463066,idfm
+13,11,saint-lazare,462969,idfm
+13,12,miromesnil,474397,idfm
+13,13,champs-élysées - clemenceau,22090,idfm
+13,14,invalides,87393033,idfm
+13,15,varenne,463320,idfm
+13,16,saint-françois-xavier,463303,idfm
+13,17,duroc,463083,idfm
+13,18,montparnasse bienvenue,22143,idfm
+13,19,gaîté,22230,idfm
+13,20,pernety,463229,idfm
+13,21,plaisance,463085,idfm
+13,22,porte de vanves,463260,idfm
+13,23,malakoff - plateau de vanves,22235,idfm
+13,24,malakoff - rue etienne dolet,22236,idfm
+13,25,châtillon-montrouge,22237,idfm
+14,0,aéroport d'orly,490917,idfm
+14,1,thiais - orly​ (pont de rungis​),490852,idfm
+14,2,chevilly-larue​ (marché international​),490835,idfm
+14,3,l'haÿ-les-roses,490837,idfm
+14,4,villejuif - gustave roussy,490906,idfm
+14,5,hôpital bicêtre,490839,idfm
+14,6,maison blanche,490841,idfm
+14,7,olympiades,463045,idfm
+14,8,bibliothèque françois mitterrand,45301,idfm
+14,9,cour saint-emilion,463165,idfm
+14,10,bercy,22178,idfm
+14,11,gare de lyon,470195,idfm
+14,12,châtelet,22364,idfm
+14,13,pyramides,463283,idfm
+14,14,madeleine,22194,idfm
+14,15,saint-lazare,462969,idfm
+14,16,pont cardinet,45493,idfm
+14,17,porte de clichy,44514,idfm
+14,18,saint-ouen,43203,idfm
+14,19,mairie de saint-ouen,480290,idfm
+14,20,saint-denis - pleyel,490794,idfm
+180A,1,toulouse matabiau,87611004,sncf
+180A,2,carcassonne,87615286,sncf
+180A,3,narbonne,87781104,sncf
+180A,4,béziers,87781005,sncf
+180A,5,montpellier saint-roch,87773002,sncf
+180A,6,nîmes centre,87775007,sncf
+180A,7,marseille saint-charles,87751008,sncf
+2,0,porte dauphine,22111,idfm
+2,1,victor hugo,463322,idfm
+2,2,charles de gaulle - etoile,58759,idfm
+2,3,ternes,22108,idfm
+2,4,courcelles,22121,idfm
+2,5,monceau,22117,idfm
+2,6,villiers,22106,idfm
+2,7,rome,22110,idfm
+2,8,place de clichy,22115,idfm
+2,9,blanche,22125,idfm
+2,10,pigalle,22114,idfm
+2,11,anvers,22123,idfm
+2,12,barbès - rochechouart,22130,idfm
+2,13,la chapelle,22119,idfm
+2,14,stalingrad,22107,idfm
+2,15,jaurès,22118,idfm
+2,16,colonel fabien,22120,idfm
+2,17,belleville,87141804,idfm
+2,18,couronnes,22126,idfm
+2,19,ménilmontant,22116,idfm
+2,20,père lachaise,22112,idfm
+2,21,philippe auguste,22113,idfm
+2,22,alexandre dumas,22122,idfm
+2,23,avron,22124,idfm
+2,24,nation,473875,idfm
+251A,1,gare du nord,87271007,sncf
+251A,2,lille flandres,87286005,sncf
+261A,1,valenciennes,87343004,sncf
+261A,2,douai,87345009,sncf
+261A,3,arras,87342014,sncf
+261A,4,gare du nord,87271007,sncf
+261B,1,lille flandres,87286005,sncf
+261B,2,arras,87342014,sncf
+261B,3,gare du nord,87271007,sncf
+261C,1,dunkerque,87281006,sncf
+261C,2,hazebrouck,87286302,sncf
+261C,3,béthune,87342006,sncf
+261C,4,lens,87345025,sncf
+261C,5,arras,87342014,sncf
+261C,6,gare du nord,87271007,sncf
+261E,1,boulogne sur mer,87317586,sncf
+261E,2,calais - fréthun,87281071,sncf
+261E,3,lille europe,87223263,sncf
+261E,4,arras,87342014,sncf
+261E,5,gare du nord,87271007,sncf
+3,0,gallieni,463174,idfm
+3,1,porte de bagnolet,463276,idfm
+3,2,gambetta,462991,idfm
+3,3,père lachaise,22112,idfm
+3,4,rue saint-maur,463297,idfm
+3,5,parmentier,463250,idfm
+3,6,république,22199,idfm
+3,7,temple,463316,idfm
+3,8,arts et métiers,463108,idfm
+3,9,réaumur - sébastopol,22142,idfm
+3,10,sentier,22029,idfm
+3,11,bourse,22033,idfm
+3,12,quatre septembre,22024,idfm
+3,13,opéra,22195,idfm
+3,14,havre-caumartin,463189,idfm
+3,15,saint-lazare,462969,idfm
+3,16,europe,22032,idfm
+3,17,villiers,22106,idfm
+3,18,malesherbes,87684415,idfm
+3,19,wagram,22028,idfm
+3,20,pereire,463228,idfm
+3,21,porte de champerret,463258,idfm
+3,22,louise michel,463210,idfm
+3,23,anatole france,463119,idfm
+3,24,pont de levallois - bécon,22035,idfm
+333A,1,paris est,87113001,sncf
+333A,2,strasbourg,87212027,sncf
+361A,1,bruxelles midi,88140010,sncf
+361A,2,mons,88810000,sncf
+361A,3,aulnoye-aymeries,87295600,sncf
+361A,4,gare du nord,87271007,sncf
+3B,0,gambetta,462991,idfm
+3B,1,pelleport,462990,idfm
+3B,2,saint-fargeau,45814,idfm
+3B,3,porte des lilas,463263,idfm
+4,0,porte de clignancourt,22141,idfm
+4,1,simplon,22133,idfm
+4,2,marcadet - poissonniers,22132,idfm
+4,3,château rouge,22152,idfm
+4,4,barbès - rochechouart,22130,idfm
+4,5,gare du nord,87271007,idfm
+4,6,gare de l'est,470519,idfm
+4,7,château d'eau,22153,idfm
+4,8,strasbourg - saint-denis,22134,idfm
+4,9,réaumur - sébastopol,22142,idfm
+4,10,etienne marcel,22147,idfm
+4,11,les halles,22146,idfm
+4,12,châtelet,22364,idfm
+4,13,cité,22150,idfm
+4,14,saint-michel,22137,idfm
+4,15,odéon,22145,idfm
+4,16,saint-germain-des-prés,22136,idfm
+4,17,saint-sulpice,87615344,idfm
+4,18,saint-placide,22138,idfm
+4,19,montparnasse bienvenue,22143,idfm
+4,20,vavin,22135,idfm
+4,21,raspail,22131,idfm
+4,22,denfert-rochereau,473890,idfm
+4,23,mouton-duvernet,22144,idfm
+4,24,alésia,22154,idfm
+4,25,porte d'orléans,22140,idfm
+4,26,mairie de montrouge,26602,idfm
+4,27,barbara,483277,idfm
+4,28,bagneux - lucie aubrac,483423,idfm
+401A,1,paris montparnasse,87391011,sncf
+401A,2,rennes,87471003,sncf
+401A,3,saint-brieuc,87473009,sncf
+401A,4,guingamp,87473207,sncf
+401A,5,morlaix,87474338,sncf
+401A,6,brest,87474007,sncf
+401C,1,paris montparnasse,87391011,sncf
+401C,2,rennes,87471003,sncf
+401D,1,paris montparnasse,87391011,sncf
+401D,2,massy tgv,87393702,sncf
+401D,3,le mans,87396002,sncf
+401D,4,rennes,87471003,sncf
+411A,1,saint-nazaire,87481705,sncf
+411A,2,nantes,87481002,sncf
+411A,3,angers saint-laud,87484006,sncf
+411A,4,paris montparnasse,87391011,sncf
+411B,1,les sables-d'olonne,87486449,sncf
+411B,2,la roche-sur-yon,87486019,sncf
+411B,3,nantes,87481002,sncf
+411B,4,angers saint-laud,87484006,sncf
+411B,5,paris montparnasse,87391011,sncf
+411C,1,nantes,87481002,sncf
+411C,2,angers saint-laud,87484006,sncf
+411C,3,paris montparnasse,87391011,sncf
+421A,1,paris montparnasse,87391011,sncf
+421A,2,bordeaux saint-jean,87581009,sncf
+421A,3,dax,87673202,sncf
+421A,4,bayonne,87673004,sncf
+421A,5,biarritz,87673400,sncf
+421A,6,saint-jean-de-luz - ciboure,87677120,sncf
+421A,7,hendaye,87677005,sncf
+421B,1,tarbes,87671008,sncf
+421B,2,lourdes,87671339,sncf
+421B,3,pau,87672006,sncf
+421B,4,orthez,87672253,sncf
+421B,5,dax,87673202,sncf
+421B,6,bordeaux saint-jean,87581009,sncf
+421B,7,paris montparnasse,87391011,sncf
+421C,1,paris montparnasse,87391011,sncf
+421C,2,bordeaux saint-jean,87581009,sncf
+421D,1,paris montparnasse,87391011,sncf
+421D,2,massy tgv,87393702,sncf
+421D,3,bordeaux saint-jean,87581009,sncf
+421F,1,tours,87571000,sncf
+421F,2,saint-pierre-des-corps,87571240,sncf
+421F,3,vendôme - villiers-sur-loir,87571216,sncf
+421F,4,paris montparnasse,87391011,sncf
+421H,1,bordeaux saint-jean,87581009,sncf
+421H,2,angoulême,87583005,sncf
+421H,3,saint-pierre-des-corps,87571240,sncf
+421H,4,paris montparnasse,87391011,sncf
+421I,1,paris montparnasse,87391011,sncf
+421I,2,saint-pierre-des-corps,87571240,sncf
+421I,3,poitiers,87575001,sncf
+433A,1,paris montparnasse,87391011,sncf
+433A,2,le mans,87396002,sncf
+433A,3,angers saint-laud,87484006,sncf
+433A,4,nantes,87481002,sncf
+433B,1,bordeaux saint-jean,87581009,sncf
+433B,2,angoulême,87583005,sncf
+433B,3,poitiers,87575001,sncf
+433B,4,paris montparnasse,87391011,sncf
+433D,1,paris montparnasse,87391011,sncf
+433D,2,rennes,87471003,sncf
+433E,1,paris montparnasse,87391011,sncf
+433E,2,bordeaux saint-jean,87581009,sncf
+433E,3,agen,87586008,sncf
+433E,4,montauban ville bourbon,87611244,sncf
+433E,5,toulouse matabiau,87611004,sncf
+433F,1,paris montparnasse,87391011,sncf
+433F,2,rennes,87471003,sncf
+433F,3,saint-brieuc,87473009,sncf
+433F,4,guingamp,87473207,sncf
+433F,5,morlaix,87474338,sncf
+433F,6,brest,87474007,sncf
+433G,1,paris montparnasse,87391011,sncf
+433G,2,le mans,87396002,sncf
+433G,3,laval,87478404,sncf
+433G,4,rennes,87471003,sncf
+433G,5,vannes,87476606,sncf
+433G,6,auray,87476200,sncf
+433G,7,lorient,87476002,sncf
+433G,8,quimper,87474098,sncf
+433H,1,paris montparnasse,87391011,sncf
+433H,2,poitiers,87575001,sncf
+433H,3,niort,87485300,sncf
+433H,4,surgères,87485227,sncf
+433H,5,la rochelle,87485003,sncf
+434A,1,austerlitz,87547000,sncf
+434A,2,juvisy,87545244,sncf
+434A,3,les aubrais,87543017,sncf
+434A,4,blois - chambord,87574004,sncf
+434A,5,saint-pierre-des-corps,87571240,sncf
+434A,6,saumur,87487603,sncf
+434A,7,angers saint-laud,87484006,sncf
+434A,8,nantes,87481002,sncf
+5,0,bobigny pablo picasso,463131,idfm
+5,1,bobigny-pantin - raymond queneau,22014,idfm
+5,2,église de pantin,463178,idfm
+5,3,hoche,22017,idfm
+5,4,porte de pantin,463280,idfm
+5,5,ourcq,463027,idfm
+5,6,laumière,22012,idfm
+5,7,jaurès,22118,idfm
+5,8,stalingrad,22107,idfm
+5,9,gare du nord,87271007,idfm
+5,10,gare de l'est,470519,idfm
+5,11,jacques bonsergent,463191,idfm
+5,12,république,22199,idfm
+5,13,oberkampf,463059,idfm
+5,14,richard-lenoir,463096,idfm
+5,15,bréguet-sabin,463138,idfm
+5,16,bastille,22097,idfm
+5,17,quai de la rapée,463289,idfm
+5,18,gare d'austerlitz,43072,idfm
+5,19,saint-marcel,87751701,idfm
+5,20,campo-formio,463020,idfm
+5,21,place d'italie,22168,idfm
+533A,1,lille flandres,87286005,sncf
+533A,2,aéroport charles de gaulle 2 tgv,87271494,sncf
+533A,3,marne-la-vallée chessy,87111849,sncf
+533A,4,lyon perrache,87722025,sncf
+533B,1,bordeaux saint-jean,87581009,sncf
+533B,2,angoulême,87583005,sncf
+533B,3,poitiers,87575001,sncf
+533B,4,saint-pierre-des-corps,87571240,sncf
+533B,5,massy tgv,87393702,sncf
+533B,6,paris montparnasse,87391011,sncf
+552A,1,bayonne,87673004,sncf
+552A,2,orthez,87672253,sncf
+552A,3,pau,87672006,sncf
+552A,4,lourdes,87671339,sncf
+552A,5,tarbes,87671008,sncf
+552A,6,saint-gaudens,87611137,sncf
+552A,7,toulouse matabiau,87611004,sncf
+555A,1,toulouse matabiau,87611004,sncf
+555A,2,montauban ville bourbon,87611244,sncf
+555A,3,les aubrais,87543017,sncf
+555A,4,austerlitz,87547000,sncf
+555B,1,rodez,87613422,sncf
+555B,2,saint-christophe,87613257,sncf
+555B,3,cransac,87613232,sncf
+555B,4,aubin,87613224,sncf
+555B,5,viviez - decazeville,87613661,sncf
+555B,6,capdenac,87613109,sncf
+555B,7,figeac,87613091,sncf
+555B,8,assier,87613075,sncf
+555B,9,gramat,87613059,sncf
+555B,10,rocamadour - padirac,87613042,sncf
+555B,11,saint-denis-près-martel,87594572,sncf
+555B,12,austerlitz,87547000,sncf
+555C,1,austerlitz,87547000,sncf
+555C,2,saint-denis-près-martel,87594572,sncf
+555C,3,bretenoux - biars,87594762,sncf
+555C,4,laroquebrou,87645135,sncf
+555C,5,aurillac,87645002,sncf
+560A,1,brive-la-gaillarde,87594002,sncf
+560A,2,limoges bénédictins,87592006,sncf
+560A,3,la souterraine,87592378,sncf
+560A,4,châteauroux,87597005,sncf
+560A,5,issoudun,87597062,sncf
+560A,6,vierzon,87576009,sncf
+560A,7,austerlitz,87547000,sncf
+560B,1,austerlitz,87547000,sncf
+560B,2,les aubrais,87543017,sncf
+560B,3,vierzon,87576009,sncf
+560B,4,châteauroux,87597005,sncf
+560B,5,la souterraine,87592378,sncf
+560B,6,limoges bénédictins,87592006,sncf
+560B,7,brive-la-gaillarde,87594002,sncf
+560B,8,souillac,87594333,sncf
+560B,9,gourdon,87613141,sncf
+560B,10,cahors,87613000,sncf
+560B,11,caussade,87613356,sncf
+560B,12,montauban ville bourbon,87611244,sncf
+560B,13,toulouse matabiau,87611004,sncf
+560D,1,cahors,87613000,sncf
+560D,2,gourdon,87613141,sncf
+560D,3,souillac,87594333,sncf
+560D,4,brive-la-gaillarde,87594002,sncf
+560D,5,uzerche,87594200,sncf
+560D,6,limoges bénédictins,87592006,sncf
+560D,7,la souterraine,87592378,sncf
+560D,8,argenton-sur-creuse,87597120,sncf
+560D,9,châteauroux,87597005,sncf
+560D,10,vierzon,87576009,sncf
+560D,11,austerlitz,87547000,sncf
+591A,1,nantes,87481002,sncf
+591A,2,la roche-sur-yon,87486019,sncf
+591A,3,luçon,87486258,sncf
+591A,4,la rochelle,87485003,sncf
+591A,5,rochefort,87485144,sncf
+591A,6,saintes,87491001,sncf
+591A,7,jonzac,87491142,sncf
+591A,8,bordeaux saint-jean,87581009,sncf
+6,0,charles de gaulle - etoile,58759,idfm
+6,1,kléber,22170,idfm
+6,2,boissière,22180,idfm
+6,3,trocadéro,22164,idfm
+6,4,passy,87381053,idfm
+6,5,bir-hakeim,22179,idfm
+6,6,dupleix,22171,idfm
+6,7,la motte-picquet - grenelle,22162,idfm
+6,8,cambronne,22176,idfm
+6,9,sèvres-lecourbe,22163,idfm
+6,10,pasteur,22166,idfm
+6,11,montparnasse bienvenue,22143,idfm
+6,12,edgar quinet,22172,idfm
+6,13,raspail,22131,idfm
+6,14,denfert-rochereau,473890,idfm
+6,15,saint-jacques,22160,idfm
+6,16,glacière,22173,idfm
+6,17,corvisart,22175,idfm
+6,18,place d'italie,22168,idfm
+6,19,nationale,22169,idfm
+6,20,chevaleret,22174,idfm
+6,21,quai de la gare,22161,idfm
+6,22,bercy,22178,idfm
+6,23,dugommier,22182,idfm
+6,24,daumesnil,22184,idfm
+6,25,bel-air,87276709,idfm
+6,26,picpus,22167,idfm
+6,27,nation,473875,idfm
+601A,1,lyon perrache,87722025,sncf
+601A,2,lyon part dieu,87723197,sncf
+601A,3,paris gare de lyon hall 1 - 2,87686006,sncf
+601B,1,paris gare de lyon hall 1 - 2,87686006,sncf
+601B,2,le creusot-tgv,87694109,sncf
+601B,3,lyon part dieu,87723197,sncf
+601B,4,lyon perrache,87722025,sncf
+611A,1,paris gare de lyon hall 1 - 2,87686006,sncf
+611A,2,montbard,87713131,sncf
+611A,3,dijon,87713040,sncf
+611B,1,mulhouse,87182063,sncf
+611B,2,belfort - montbéliard tgv,87300822,sncf
+611B,3,besançon franche-comté tgv,87300863,sncf
+611B,4,dijon,87713040,sncf
+611B,5,montbard,87713131,sncf
+611B,6,paris gare de lyon hall 1 - 2,87686006,sncf
+612B,1,paris gare de lyon hall 1 - 2,87686006,sncf
+612B,2,belfort - montbéliard tgv,87300822,sncf
+612B,3,mulhouse,87182063,sncf
+612B,4,basel sbb,85000109,sncf
+612B,5,zuerich hb,85030007,sncf
+612E,1,paris gare de lyon hall 1 - 2,87686006,sncf
+612E,2,dijon,87713040,sncf
+612E,3,dole,87713412,sncf
+612E,4,frasne,87715136,sncf
+612E,5,vallorbe,85011031,sncf
+612E,6,lausanne,85011205,sncf
+621A,1,grenoble,87747006,sncf
+621A,2,lyon saint-exupéry tgv,87762906,sncf
+621A,3,paris gare de lyon hall 1 - 2,87686006,sncf
+621B,1,paris gare de lyon hall 1 - 2,87686006,sncf
+621B,2,mâcon - loché tgv,87725705,sncf
+621B,3,chambéry - challes-les-eaux,87741009,sncf
+621B,4,aix-les-bains le revard,87741132,sncf
+621B,5,annecy,87746008,sncf
+621F,1,paris gare de lyon hall 1 - 2,87686006,sncf
+621F,2,chambéry - challes-les-eaux,87741009,sncf
+621F,3,albertville,87741645,sncf
+621F,4,moûtiers-salins-brides-les-b.,87741728,sncf
+621F,5,aime - la plagne,87741769,sncf
+621F,6,landry,87741777,sncf
+621F,7,bourg-saint-maurice,87741793,sncf
+621G,1,modane,87742007,sncf
+621G,2,saint-michel - valloire,87742361,sncf
+621G,3,saint-jean-de-maurienne arvan,87742320,sncf
+621G,4,saint-avre - la chambre,87741306,sncf
+621G,5,paris gare de lyon hall 1 - 2,87686006,sncf
+621H,1,paris gare de lyon hall 1 - 2,87686006,sncf
+621H,2,bellegarde,87745000,sncf
+621H,3,annemasse,87745497,sncf
+621H,4,thonon-les-bains,87745646,sncf
+621H,5,évian-les-bains,87745679,sncf
+621I,1,paris gare de lyon hall 1 - 2,87686006,sncf
+621I,2,bellegarde,87745000,sncf
+621I,3,annemasse,87745497,sncf
+621I,4,cluses,87746370,sncf
+621I,5,sallanches - combloux - megève,87746438,sncf
+621I,6,saint-gervais-les-bains-le fayet,87746479,sncf
+622E,1,genève cornavin,85010082,sncf
+622E,2,bellegarde,87745000,sncf
+622E,3,bourg-en-bresse,87743005,sncf
+622E,4,paris gare de lyon hall 1 - 2,87686006,sncf
+631A,1,marseille saint-charles,87751008,sncf
+631A,2,paris gare de lyon hall 1 - 2,87686006,sncf
+631B,1,marseille saint-charles,87751008,sncf
+631B,2,aix-en-provence tgv,87319012,sncf
+631B,3,avignon tgv,87318964,sncf
+631B,4,paris gare de lyon hall 1 - 2,87686006,sncf
+631C,1,montpellier saint-roch,87773002,sncf
+631C,2,nîmes centre,87775007,sncf
+631C,3,valence tgv rhône-alpes sud,87763029,sncf
+631C,4,paris gare de lyon hall 1 - 2,87686006,sncf
+631D,1,paris gare de lyon hall 1 - 2,87686006,sncf
+631D,2,lyon saint-exupéry tgv,87762906,sncf
+631D,3,valence ville,87761007,sncf
+631D,4,montélimar,87764001,sncf
+631D,5,orange,87765107,sncf
+631D,6,avignon centre,87765008,sncf
+632A,1,marseille saint-charles,87751008,sncf
+632A,2,aix-en-provence tgv,87319012,sncf
+632A,3,avignon tgv,87318964,sncf
+632A,4,lyon part dieu,87723197,sncf
+632A,5,bellegarde,87745000,sncf
+632A,6,genève cornavin,85010082,sncf
+632A,7,lausanne,85011205,sncf
+633A,1,marseille saint-charles,87751008,sncf
+633A,2,aix-en-provence tgv,87319012,sncf
+633A,3,avignon tgv,87318964,sncf
+633A,4,lyon saint-exupéry tgv,87762906,sncf
+633A,5,paris gare de lyon hall 1 - 2,87686006,sncf
+633B,1,paris gare de lyon hall 1 - 2,87686006,sncf
+633B,2,aix-en-provence tgv,87319012,sncf
+633B,3,toulon,87755009,sncf
+633B,4,saint-raphaël valescure,87757526,sncf
+633B,5,cannes,87757625,sncf
+633B,6,antibes,87757674,sncf
+633B,7,nice-ville,87756056,sncf
+633C,1,montpellier sud de france,87688887,sncf
+633C,2,nîmes pont du gard,87703975,sncf
+633C,3,valence tgv rhône-alpes sud,87763029,sncf
+633C,4,paris gare de lyon hall 1 - 2,87686006,sncf
+633D,1,lyon perrache,87722025,sncf
+633D,2,lyon part dieu,87723197,sncf
+633D,3,paris gare de lyon hall 1 - 2,87686006,sncf
+633G,1,perpignan,87784009,sncf
+633G,2,narbonne,87781104,sncf
+633G,3,béziers,87781005,sncf
+633G,4,agde,87781278,sncf
+633G,5,sète,87773200,sncf
+633G,6,montpellier saint-roch,87773002,sncf
+633G,7,nîmes centre,87775007,sncf
+633G,8,lyon saint-exupéry tgv,87762906,sncf
+633G,9,paris gare de lyon hall 1 - 2,87686006,sncf
+641A,1,milano porta garibaldi,83016451,sncf
+641A,2,torino porta nuova,83002196,sncf
+641A,3,oulx cesana claviere sestriere,83002048,sncf
+641A,4,modane,87742007,sncf
+641A,5,saint-jean-de-maurienne arvan,87742320,sncf
+641A,6,chambéry - challes-les-eaux,87741009,sncf
+641A,7,paris gare de lyon hall 1 - 2,87686006,sncf
+651A,1,francfort sur le main,80110684,sncf
+651A,2,mannheim hbf,80140087,sncf
+651A,3,karlsruhe hbf,80142281,sncf
+651A,4,paris est,87113001,sncf
+651B,1,stuttgart hbf,80290346,sncf
+651B,2,mannheim hbf,80140087,sncf
+651B,3,kaiserslautern hbf,80196980,sncf
+651B,4,sarrebruck,80253914,sncf
+651B,5,paris est,87113001,sncf
+661A,1,munich,80203471,sncf
+661A,2,augsburg hbf,80021402,sncf
+661A,3,ulm hbf,80291039,sncf
+661A,4,stuttgart hbf,80290346,sncf
+661A,5,mannheim hbf,80140087,sncf
+661A,6,kaiserslautern hbf,80196980,sncf
+661A,7,sarrebruck,80253914,sncf
+661A,8,paris est,87113001,sncf
+671A,1,francfort sur le main,80110684,sncf
+671A,2,mannheim hbf,80140087,sncf
+671A,3,kaiserslautern hbf,80196980,sncf
+671A,4,sarrebruck,80253914,sncf
+671A,5,strasbourg,87212027,sncf
+671A,6,mulhouse,87182063,sncf
+671A,7,belfort - montbéliard tgv,87300822,sncf
+671A,8,besançon franche-comté tgv,87300863,sncf
+671A,9,chalon-sur-saône,87725002,sncf
+671A,10,lyon part dieu,87723197,sncf
+671A,11,avignon tgv,87318964,sncf
+671A,12,aix-en-provence tgv,87319012,sncf
+671A,13,marseille saint-charles,87751008,sncf
+7,0,mairie d'ivry,463220,idfm
+7,1,pierre et marie curie,463251,idfm
+7,2,porte d'ivry,463029,idfm
+7,3,porte de choisy,463030,idfm
+7,4,porte d'italie,463235,idfm
+7,5,maison blanche,490841,idfm
+7,6,tolbiac,463267,idfm
+7,7,place d'italie,22168,idfm
+7,8,les gobelins,463216,idfm
+7,9,censier - daubenton,463157,idfm
+7,10,place monge,22366,idfm
+7,11,jussieu,463078,idfm
+7,12,sully - morland,22369,idfm
+7,13,pont marie (cité des arts),463231,idfm
+7,14,châtelet,22364,idfm
+7,15,pont neuf,463232,idfm
+7,16,palais royal - musée du louvre,463227,idfm
+7,17,pyramides,463283,idfm
+7,18,opéra,22195,idfm
+7,19,chaussée d'antin - la fayette,463144,idfm
+7,20,le peletier,463206,idfm
+7,21,cadet,463139,idfm
+7,22,poissonnière,463255,idfm
+7,23,gare de l'est,470519,idfm
+7,24,château landon,22367,idfm
+7,25,louis blanc,463034,idfm
+7,26,stalingrad,22107,idfm
+7,27,riquet,463295,idfm
+7,28,crimée,463155,idfm
+7,29,corentin cariou,463152,idfm
+7,30,porte de la villette,463007,idfm
+7,31,aubervilliers-pantin quatre chemins,463031,idfm
+7,32,fort d'aubervilliers,463179,idfm
+7,33,la courneuve - 8 mai 1945,463200,idfm
+722A,1,clermont-ferrand,87734004,sncf
+722A,2,riom - châtel-guyon,87734053,sncf
+722A,3,vichy,87732008,sncf
+722A,4,saint-germain-des-fossés,87732206,sncf
+722A,5,moulins sur allier,87696328,sncf
+722A,6,nevers,87696005,sncf
+722A,7,paris bercy bourg. pays d'auv.,87686667,sncf
+723A,1,béziers,87781005,sncf
+723A,2,magalas,87781666,sncf
+723A,3,bédarieux,87781609,sncf
+723A,4,le bousquet-d'orb,87781583,sncf
+723A,5,ceilhes - roqueredonde,87781542,sncf
+723A,6,tournemire - roquefort,87783456,sncf
+723A,7,saint-rome-de-cernon,87783431,sncf
+723A,8,saint-georges-de-luzençon,87783423,sncf
+723A,9,millau,87783001,sncf
+723A,10,sévérac-le-château,87783365,sncf
+723A,11,campagnac - saint-geniez,87783340,sncf
+723A,12,banassac - la canourgue,87783324,sncf
+723A,13,le monastier,87783308,sncf
+723A,14,marvejols,87783282,sncf
+723A,15,aumont-aubrac,87783266,sncf
+723A,16,saint-chély-d'apcher,87783241,sncf
+723A,17,saint-flour - chaudes-aigues,87783175,sncf
+723A,18,neussargues,87645507,sncf
+770A,1,austerlitz,87547000,sncf
+770A,2,crest,87761783,sncf
+770A,3,die,87761841,sncf
+770A,4,veynes dévoluy,87763300,sncf
+770A,5,gap,87763003,sncf
+770A,6,chorges,87763425,sncf
+770A,7,embrun,87763466,sncf
+770A,8,mont-dauphin - guillestre,87763508,sncf
+770A,9,l'argentière les écrins,87763557,sncf
+770A,10,briançon,87763607,sncf
+770B,1,nice-ville,87756056,sncf
+770B,2,antibes,87757674,sncf
+770B,3,cannes,87757625,sncf
+770B,4,saint-raphaël valescure,87757526,sncf
+770B,5,les arcs - draguignan,87755447,sncf
+770B,6,toulon,87755009,sncf
+770B,7,marseille blancarde,87751081,sncf
+770B,8,austerlitz,87547000,sncf
+7B,0,pré-saint-gervais,463282,idfm
+7B,1,danube,24687,idfm
+7B,2,botzaris,463134,idfm
+7B,3,buttes chaumont,463156,idfm
+7B,4,bolivar,463132,idfm
+7B,5,jaurès,22118,idfm
+7B,6,louis blanc,463034,idfm
+8,0,pointe du lac,21784,idfm
+8,1,créteil - préfecture,463056,idfm
+8,2,créteil - université,463167,idfm
+8,3,créteil - l'échat,463166,idfm
+8,4,maisons-alfort - les juilliottes,463015,idfm
+8,5,maisons-alfort - stade,463225,idfm
+8,6,ecole vétérinaire de maisons-alfort,463047,idfm
+8,7,charenton - écoles,463142,idfm
+8,8,liberté,463209,idfm
+8,9,porte de charenton,463277,idfm
+8,10,porte dorée,463050,idfm
+8,11,michel bizot,463226,idfm
+8,12,daumesnil,22184,idfm
+8,13,montgallet,463241,idfm
+8,14,reuilly - diderot,463293,idfm
+8,15,faidherbe - chaligny,463172,idfm
+8,16,ledru-rollin,463195,idfm
+8,17,bastille,22097,idfm
+8,18,chemin vert,463146,idfm
+8,19,saint-sébastien - froissart,463309,idfm
+8,20,filles du calvaire,463048,idfm
+8,21,république,22199,idfm
+8,22,strasbourg - saint-denis,22134,idfm
+8,23,bonne nouvelle,22198,idfm
+8,24,grands boulevards,22197,idfm
+8,25,richelieu - drouot,22196,idfm
+8,26,opéra,22195,idfm
+8,27,madeleine,22194,idfm
+8,28,concorde,463151,idfm
+8,29,invalides,87393033,idfm
+8,30,la tour-maubourg,22192,idfm
+8,31,école militaire,22191,idfm
+8,32,la motte-picquet - grenelle,22162,idfm
+8,33,commerce,22190,idfm
+8,34,félix faure,22189,idfm
+8,35,boucicaut,22188,idfm
+8,36,lourmel,22187,idfm
+8,37,balard,22186,idfm
+801A,1,reims,87171009,sncf
+801A,2,paris est,87113001,sncf
+801B,1,bar-le-duc,87175042,sncf
+801B,2,vitry-le-françois,87174276,sncf
+801B,3,châlons-en-champagne,87174003,sncf
+801B,4,champagne-ardenne tgv,87171926,sncf
+801B,5,paris est,87113001,sncf
+803A,1,paris est,87113001,sncf
+803A,2,metz,87192039,sncf
+803B,1,paris est,87113001,sncf
+803B,2,champagne-ardenne tgv,87171926,sncf
+803B,3,metz,87192039,sncf
+803B,4,thionville,87191007,sncf
+803B,5,luxembourg,82001000,sncf
+805A,1,nancy,87141002,sncf
+805A,2,paris est,87113001,sncf
+805B,1,paris est,87113001,sncf
+805B,2,meuse tgv,87147322,sncf
+805B,3,nancy,87141002,sncf
+805B,4,épinal,87144006,sncf
+805B,5,remiremont,87144451,sncf
+807A,1,strasbourg,87212027,sncf
+807A,2,paris est,87113001,sncf
+807B,1,colmar,87182014,sncf
+807B,2,sélestat,87214056,sncf
+807B,3,strasbourg,87212027,sncf
+807B,4,paris est,87113001,sncf
+9,0,mairie de montreuil,463221,idfm
+9,1,croix de chavaux,463176,idfm
+9,2,robespierre,463053,idfm
+9,3,porte de montreuil,463279,idfm
+9,4,maraîchers,463215,idfm
+9,5,buzenval,25084,idfm
+9,6,nation,473875,idfm
+9,7,rue des boulets,463298,idfm
+9,8,charonne,463143,idfm
+9,9,voltaire,463325,idfm
+9,10,saint-ambroise,463299,idfm
+9,11,oberkampf,463059,idfm
+9,12,république,22199,idfm
+9,13,strasbourg - saint-denis,22134,idfm
+9,14,bonne nouvelle,22198,idfm
+9,15,grands boulevards,22197,idfm
+9,16,richelieu - drouot,22196,idfm
+9,17,chaussée d'antin - la fayette,463144,idfm
+9,18,havre-caumartin,463189,idfm
+9,19,saint-augustin,463300,idfm
+9,20,miromesnil,474397,idfm
+9,21,saint-philippe-du-roule,462915,idfm
+9,22,franklin d. roosevelt,22082,idfm
+9,23,alma - marceau,463052,idfm
+9,24,iéna,463190,idfm
+9,25,trocadéro,22164,idfm
+9,26,rue de la pompe,463055,idfm
+9,27,la muette,463203,idfm
+9,28,ranelagh,463290,idfm
+9,29,jasmin,463038,idfm
+9,30,michel-ange - auteuil,463238,idfm
+9,31,michel-ange - molitor,463239,idfm
+9,32,exelmans,462956,idfm
+9,33,porte de saint-cloud,463259,idfm
+9,34,marcel sembat,462914,idfm
+9,35,billancourt,463035,idfm
+9,36,pont de sèvres,463233,idfm
+A,1,marne-la-vallée chessy,87111849,idfm
+A,2,val d'europe,43213,idfm
+A,3,bussy-saint-georges,58874,idfm
+A,4,torcy,43207,idfm
+A,5,lognes,43152,idfm
+A,6,noisiel,44199,idfm
+A,7,noisy - champs,58937,idfm
+A,8,noisy-le-grand - mont d'est,474082,idfm
+A,9,bry-sur-marne,87271361,idfm
+A,10,neuilly-plaisance,43172,idfm
+A,11,val de fontenay,47900,idfm
+A,12,vincennes,43224,idfm
+A,13,nation,473875,idfm
+A,14,gare de lyon,470195,idfm
+A,15,châtelet les halles,45102,idfm
+A,16,auber,45873,idfm
+A,17,charles de gaulle - etoile,58759,idfm
+A,18,la défense,87382218,idfm
+A,19,nanterre préfecture,43169,idfm
+A,20,houilles - carrières-sur-seine,43082,idfm
+A,21,sartrouville,87386417,idfm
+A,22,maisons-laffitte,87386425,idfm
+A,23,achères ville,46647,idfm
+A,24,conflans fin d'oise,43114,idfm
+A,25,neuville université,47879,idfm
+A,26,cergy préfecture,44559,idfm
+A,27,cergy saint-christophe,47897,idfm
+A,28,cergy le haut,43104,idfm
+A01,1,saint-pierre-des-corps,87571240,sncf
+A01,2,tours,87571000,sncf
+B,1,aéroport charles de gaulle 2 tgv,87271494,idfm
+B,2,aéroport cdg 1 (terminal 3) - rer,462398,idfm
+B,3,parc des expositions,47878,idfm
+B,4,villepinte,87271452,idfm
+B,5,sevran beaudottes,43193,idfm
+B,6,aulnay-sous-bois,87271411,idfm
+B,7,le blanc-mesnil,87271478,idfm
+B,8,drancy,87271403,idfm
+B,9,le bourget,87271395,idfm
+B,10,la courneuve - aubervilliers,43140,idfm
+B,11,la plaine stade de france,43145,idfm
+B,12,gare du nord,87271007,idfm
+B,13,châtelet les halles,45102,idfm
+B,14,saint-michel notre-dame,44877,idfm
+B,15,luxembourg,82001000,idfm
+B,16,port royal,44500,idfm
+B,17,denfert-rochereau,473890,idfm
+B,18,cité universitaire,473843,idfm
+B,19,gentilly,45877,idfm
+B,20,laplace,43607,idfm
+B,21,arcueil - cachan,43067,idfm
+B,22,bagneux,44493,idfm
+B,23,bourg-la-reine,43097,idfm
+B,24,parc de sceaux,43177,idfm
+B,25,la croix de berny,46007,idfm
+B,26,antony,87393140,idfm
+B,27,fontaine michalon,43124,idfm
+B,28,les baconnets,43228,idfm
+B,29,massy - verrières,47940,idfm
+B,30,massy - palaiseau,58774,idfm
+B,31,palaiseau,47009,idfm
+B,32,palaiseau - villebon,43175,idfm
+B,33,lozère,474069,idfm
+B,34,le guichet,43232,idfm
+B,35,orsay ville,43086,idfm
+B,36,bures-sur-yvette,43103,idfm
+B,37,la hacquinière,47046,idfm
+B,38,gif-sur-yvette,47888,idfm
+B,39,courcelle-sur-yvette,47052,idfm
+B,40,saint-rémy-lès-chevreuse,47889,idfm
+C,1,dourdan,87545525,idfm
+C,2,sermaise,87545517,idfm
+C,3,saint-chéron,47952,idfm
+C,4,breuillet village,43099,idfm
+C,5,breuillet - bruyères-le-châtel,47925,idfm
+C,6,égly,87545475,idfm
+C,7,arpajon,87545467,idfm
+C,8,la norville - saint-germain-lès-arpajon,47939,idfm
+C,9,brétigny,87545194,idfm
+C,10,saint-michel-sur-orge,43202,idfm
+C,11,sainte-geneviève-des-bois,43188,idfm
+C,12,épinay-sur-orge,87545228,idfm
+C,13,savigny-sur-orge,87545236,idfm
+C,14,juvisy,87545244,idfm
+C,22,bibliothèque françois mitterrand,45301,idfm
+C,23,gare d'austerlitz,43072,idfm
+C,24,saint-michel notre-dame,44877,idfm
+C,25,musée d'orsay,45705,idfm
+C,26,invalides,87393033,idfm
+C,27,pont de l'alma,415091,idfm
+C,28,champ de mars tour eiffel,58757,idfm
+C,29,avenue du président kennedy maison de radio france,45419,idfm
+C,30,boulainvilliers,87543181,idfm
+C,31,avenue henri martin,45447,idfm
+C,32,avenue foch,45437,idfm
+C,33,neuilly porte maillot,415093,idfm
+C,34,péreire levallois,44314,idfm
+C,35,porte de clichy,44514,idfm
+C,36,saint-ouen,43203,idfm
+C,37,les grésillons,87272146,idfm
+C,38,gennevilliers,87271205,idfm
+C,39,épinay-sur-seine,87271148,idfm
+C,40,saint-gratien,43201,idfm
+C,41,ermont - eaubonne,47898,idfm
+C,42,cernay,87182410,idfm
+C,43,franconville - le plessis-bouchard,43126,idfm
+C,44,montigny - beauchamp,43166,idfm
+C,45,pierrelaye,87276097,idfm
+C,46,saint-ouen-l'aumône liesse,43150,idfm
+C,47,saint-ouen-l'aumône,47599,idfm
+C,48,pontoise,87276139,idfm
+C1,1,chambéry - challes-les-eaux,87741009,sncf
+C1,1,toulouse matabiau,87611004,sncf
+C1,1,avignon centre,87765008,sncf
+C1,1,rouen rive droite,87411017,sncf
+C1,1,saint-vit,87718320,sncf
+C1,1,landerneau,87474239,sncf
+C1,2,grenoble,87747006,sncf
+C1,2,lacourtensourt,87611434,sncf
+C1,2,sorgues - châteauneuf-du-pape,87765206,sncf
+C1,2,oissel,87411207,sncf
+C1,2,franois,87718304,sncf
+C1,2,la forest-landerneau,87474221,sncf
+C1,3,saint-jory,87611657,sncf
+C1,3,entraigues-sur-la-sorgue,87765826,sncf
+C1,3,val-de-reuil,87415877,sncf
+C1,3,kerhuon,87474213,sncf
+C1,4,castelnau-d'estrétefonds,87611665,sncf
+C1,4,monteux,87765818,sncf
+C1,4,gaillon - aubevoye,87415620,sncf
+C1,4,brest,87474007,sncf
+C1,5,grisolles,87611673,sncf
+C1,5,carpentras,87765735,sncf
+C1,5,vernon - giverny,87415604,sncf
+C1,6,dieupentale,87611681,sncf
+C1,6,mantes-la-jolie,87381509,sncf
+C1,7,montbartier,87611699,sncf
+C1,7,paris saint-lazare,87384008,sncf
+C1,8,montauban ville bourbon,87611244,sncf
+C10,1,sète,87773200,sncf
+C10,1,colmar,87182014,sncf
+C10,1,pornic,87481283,sncf
+C10,1,saint-just-en-chaussée,87313270,sncf
+C10,1,thiers,87734475,sncf
+C10,1,yvetot,87413385,sncf
+C10,2,frontignan,87773556,sncf
+C10,2,herrlisheim-près-colmar,87182329,sncf
+C10,2,la bernerie-en-retz,87481267,sncf
+C10,2,clermont de l'oise,87313304,sncf
+C10,2,pont de dore,87734459,sncf
+C10,2,motteville,87411280,sncf
+C10,3,vic - mireval,87773531,sncf
+C10,3,rouffach,87182337,sncf
+C10,3,les moutiers-en-retz,87481259,sncf
+C10,3,liancourt - rantigny,87276212,sncf
+C10,3,lezoux,87734442,sncf
+C10,3,pavilly,87411272,sncf
+C10,4,villeneuve-lès-maguelone,87773515,sncf
+C10,4,rouffach chs,87654475,sncf
+C10,4,bourgneuf-en-retz,87481242,sncf
+C10,4,laigneville,87276204,sncf
+C10,4,vertaizon,87734426,sncf
+C10,4,barentin,87411264,sncf
+C10,5,montpellier saint-roch,87773002,sncf
+C10,5,merxheim,87182725,sncf
+C10,5,saint-hilaire-de-chaléons,87481234,sncf
+C10,5,creil,87276006,sncf
+C10,5,malaunay - le houlme,87411256,sncf
+C10,6,merxheim pl. général de gaulle,87654541,sncf
+C10,6,sainte-pazanne,87481226,sncf
+C10,6,maromme,87411249,sncf
+C10,7,raedersheim,87182717,sncf
+C10,7,port-saint-père - saint-mars,87481218,sncf
+C10,7,rouen rive droite,87411017,sncf
+C10,8,bouaye,87481200,sncf
+C10,8,sotteville,87411223,sncf
+C10,9,rezé pont-rousseau,87481036,sncf
+C10,9,saint-étienne-du-rouvray,87411215,sncf
+C10,10,nantes,87481002,sncf
+C10,10,oissel,87411207,sncf
+C10,11,tourville,87411181,sncf
+C10,12,elbeuf - saint-aubin,87411173,sncf
+C11,1,besançon viotte,87718007,sncf
+C11,1,saint-gilles-croix-de-vie,87486571,sncf
+C11,1,valence ville,87761007,sncf
+C11,1,creil,87276006,sncf
+C11,2,saint-vit,87718320,sncf
+C11,2,saint-hilaire-de-riez,87486563,sncf
+C11,2,valence tgv rhône-alpes sud,87763029,sncf
+C11,2,laigneville,87276204,sncf
+C11,3,dole,87713412,sncf
+C11,3,challans,87481390,sncf
+C11,3,romans - bourg-de-péage,87761650,sncf
+C11,3,liancourt - rantigny,87276212,sncf
+C11,4,auxonne,87713347,sncf
+C11,4,machecoul,87481366,sncf
+C11,4,saint-hilaire - saint-nazaire,87761684,sncf
+C11,4,clermont de l'oise,87313304,sncf
+C11,5,genlis,87713313,sncf
+C11,5,sainte-pazanne,87481226,sncf
+C11,5,saint-marcellin,87761718,sncf
+C11,5,saint-just-en-chaussée,87313270,sncf
+C11,6,dijon,87713040,sncf
+C11,6,port-saint-père - saint-mars,87481218,sncf
+C11,6,vinay,87761726,sncf
+C11,7,bouaye,87481200,sncf
+C11,7,poliénas,87761742,sncf
+C11,8,rezé pont-rousseau,87481036,sncf
+C11,8,tullins fures,87761759,sncf
+C11,9,nantes,87481002,sncf
+C11,9,moirans la galifette,87747691,sncf
+C11,10,moirans,87747329,sncf
+C11,11,saint-égrève saint-robert,87747352,sncf
+C11,12,grenoble,87747006,sncf
+C11,13,échirolles,87725895,sncf
+C11,14,grenoble universités - gières,87747402,sncf
+C12,1,lyon-part-dieu gare routière,87697128,sncf
+C12,1,coutances,87447110,sncf
+C12,1,basel sbb,85000109,sncf
+C12,1,gare du nord,87271007,sncf
+C12,2,l'arbresle,87721431,sncf
+C12,2,saint-lô,87447003,sncf
+C12,2,saint-louis,87182139,sncf
+C12,2,orry-la-ville - coye,87276279,sncf
+C12,3,tarare,87721472,sncf
+C12,3,lison,87447219,sncf
+C12,3,bartenheim pharmacie,87659870,sncf
+C12,3,chantilly - gouvieux,87276113,sncf
+C12,4,amplepuis,87721035,sncf
+C12,4,le molay-littry,87444083,sncf
+C12,4,sierentz centre,87659862,sncf
+C12,4,creil,87276006,sncf
+C12,5,roanne-gare-routière,87698639,sncf
+C12,5,bayeux,87444067,sncf
+C12,5,habsheim,87182089,sncf
+C12,6,audrieu,87444059,sncf
+C12,6,rixheim arrêt soléa barrières,87659854,sncf
+C12,7,bretteville - norrey,87444042,sncf
+C12,7,mulhouse,87182063,sncf
+C12,8,caen,87444000,sncf
+C13,1,annecy,87746008,sncf
+C13,1,compiègne,87276691,sncf
+C13,1,nice-ville,87756056,sncf
+C13,1,belfort-ville,87184002,sncf
+C13,1,mulhouse,87182063,sncf
+C13,1,caen,87444000,sncf
+C13,2,la roche-sur-foron,87746305,sncf
+C13,2,pont-sainte-maxence,87276329,sncf
+C13,2,nice saint-augustin,87756254,sncf
+C13,2,montbéliard,87184523,sncf
+C13,2,zillisheim auberge mohn,87182196,sncf
+C13,2,frénouville - cagny,87444182,sncf
+C13,3,creil,87276006,sncf
+C13,3,saint-laurent-du-var,87756346,sncf
+C13,3,besançon viotte,87718007,sncf
+C13,3,illfurth croisement gare-cd68,87654558,sncf
+C13,3,moult - argences,87444190,sncf
+C13,4,gare du nord,87271007,sncf
+C13,4,cros de cagnes,87756338,sncf
+C13,4,altkirch,87182238,sncf
+C13,4,mézidon - canon,87444208,sncf
+C13,5,cagnes-sur-mer,87756320,sncf
+C13,5,dannemarie,87182253,sncf
+C13,5,lisieux,87444265,sncf
+C13,6,villeneuve-loubet-plage,87756304,sncf
+C13,6,montreux-vieux,87184275,sncf
+C13,6,bernay,87444299,sncf
+C13,7,biot,87757690,sncf
+C13,7,serquigny,87444315,sncf
+C13,8,antibes,87757674,sncf
+C13,8,beaumont-le-roger,87387183,sncf
+C13,9,juan les pins,87757666,sncf
+C13,9,romilly-la-puthenaye,87387175,sncf
+C13,10,golfe juan vallauris,87757641,sncf
+C13,10,conches,87387159,sncf
+C13,11,cannes,87757625,sncf
+C13,11,la bonneville-sur-iton,87387142,sncf
+C13,12,évreux normandie,87387001,sncf
+C14,1,creil,87276006,sncf
+C14,2,villers-saint-paul,87276378,sncf
+C14,3,rieux - angicourt,87276352,sncf
+C14,4,pont-sainte-maxence,87276329,sncf
+C14,5,chevrières,87276311,sncf
+C14,6,longueil-sainte-marie,87276303,sncf
+C14,7,le meux - la croix-saint-ouen,87276733,sncf
+C14,8,jaux,87272013,sncf
+C14,9,compiègne,87276691,sncf
+C15,1,tournus,87725622,sncf
+C15,2,fleurville - pont-de-vaux,87725663,sncf
+C15,2,belleville sur sâone,87721357,sncf
+C15,3,senozan,87725671,sncf
+C15,3,villefranche-sur-saône,87721332,sncf
+C15,4,mâcon,87725689,sncf
+C15,4,lyon-part-dieu gare routière,87697128,sncf
+C16,1,colomiers,87611467,sncf
+C16,2,les ramassiers,87353581,sncf
+C16,3,saint-martin du touch,87353599,sncf
+C16,4,lardenne,87611939,sncf
+C16,5,le toec,87353573,sncf
+C16,6,saint-cyprien arènes,87446179,sncf
+C17,1,gare du nord,87271007,sncf
+C17,2,persan - beaumont,87276469,sncf
+C17,3,chambly,87276725,sncf
+C17,4,bornel - belle-église,87276717,sncf
+C17,5,esches,87272096,sncf
+C17,6,méru,87313668,sncf
+C17,7,laboissière - le déluge,87313676,sncf
+C17,8,saint-sulpice - auteuil,87313684,sncf
+C17,9,beauvais,87313510,sncf
+C18,1,ambérieu-en-bugey,87743716,sncf
+C18,2,meximieux - pérouges,87723585,sncf
+C18,3,montluel,87723569,sncf
+C18,4,lyon-part-dieu gare routière,87697128,sncf
+C19,1,sain-bel,87721605,sncf
+C19,2,l'arbresle,87721431,sncf
+C19,3,fleurieux rn7,87698282,sncf
+C19,4,lentilly,87721555,sncf
+C19,5,lentilly charpenay,87566919,sncf
+C19,6,la tour-de-salvagny centre,87698324,sncf
+C19,7,la tour-de-salvagny hippodrome,87698316,sncf
+C19,8,casino lacroix laval,87208553,sncf
+C19,9,charbonnières-les-bains,87721530,sncf
+C19,10,le méridien la ferrière,87721522,sncf
+C19,11,tassin-le-baraillon,87698738,sncf
+C19,12,ecully arrêt tcl demi-lune vauboin,87698274,sncf
+C19,13,lyon gorge de loup,87721175,sncf
+C19,14,lyon saint-paul,87721159,sncf
+C2,1,moulins sur allier,87696328,sncf
+C2,1,toulouse matabiau,87611004,sncf
+C2,1,évreux normandie,87387001,sncf
+C2,1,rennes,87471003,sncf
+C2,1,savenay,87481838,sncf
+C2,1,saint-antoine,87751826,sncf
+C2,2,varennes-sur-allier,87696351,sncf
+C2,2,montastruc-la-conseillère rn 88,87165852,sncf
+C2,2,mantes-la-jolie,87381509,sncf
+C2,2,ker lann,87159947,sncf
+C2,2,cordemais,87481820,sncf
+C2,2,saint-joseph le castellas,87759316,sncf
+C2,3,saint-germain-des-fossés,87732206,sncf
+C2,3,saint-sulpice,87615344,sncf
+C2,3,guichen - bourg-des-comptes,87471151,sncf
+C2,3,saint-étienne-de-montluc,87481812,sncf
+C2,3,sainte-marthe en provence,87751842,sncf
+C2,4,vichy,87732008,sncf
+C2,4,gaillac,87615252,sncf
+C2,4,messac - guipry,87471185,sncf
+C2,4,couëron,87481804,sncf
+C2,4,picon busserine,87759290,sncf
+C2,5,albi ville,87615005,sncf
+C2,5,la basse indre - saint-herblain,87481069,sncf
+C2,5,marseille saint-charles,87751008,sncf
+C2,6,chantenay,87481051,sncf
+C2,7,nantes,87481002,sncf
+C20,1,cholet,87484303,sncf
+C20,1,saint-étienne châteaucreux,87726000,sncf
+C20,2,chemillé,87484246,sncf
+C20,2,saint-étienne la terrasse,87726158,sncf
+C20,3,chalonnes,87484204,sncf
+C20,3,la fouillouse,87726232,sncf
+C20,4,la possonnière,87484337,sncf
+C20,4,andrézieux,87726406,sncf
+C20,5,savennières - béhuard,87484329,sncf
+C20,5,bonson,87726414,sncf
+C20,6,angers saint-laud,87484006,sncf
+C20,6,sury-le-comtal,87726422,sncf
+C20,7,trélazé,87484063,sncf
+C20,7,saint-romain-le-puy,87726430,sncf
+C20,8,la bohalle,87487843,sncf
+C20,8,montbrison,87726448,sncf
+C20,9,saint-mathurin,87487892,sncf
+C20,10,la ménitré,87487884,sncf
+C20,11,les rosiers-sur-loire,87487876,sncf
+C20,12,saumur,87487603,sncf
+C20+,1,sélestat,87214056,sncf
+C20+,2,colmar,87182014,sncf
+C20+,3,mulhouse,87182063,sncf
+C21,1,chambéry - challes-les-eaux,87741009,sncf
+C21,2,annecy,87746008,sncf
+C22,1,strasbourg,87212027,sncf
+C22,1,roanne,87726802,sncf
+C22,2,strasbourg roethig,87212191,sncf
+C22,2,le coteau,87726828,sncf
+C22,3,lingolsheim,87214502,sncf
+C22,3,régny,87721050,sncf
+C22,4,entzheim aéroport,87214528,sncf
+C22,4,saint-victor - thizy,87721043,sncf
+C22,5,duppigheim,87214536,sncf
+C22,5,amplepuis,87721035,sncf
+C22,6,duttlenheim,87214544,sncf
+C22,6,tarare,87721472,sncf
+C22,7,dachstein,87214551,sncf
+C22,7,pontcharra - saint-forgeux,87721464,sncf
+C22,8,molsheim,87214577,sncf
+C22,8,saint-romain-de-popey,87721456,sncf
+C22,9,l'arbresle,87721431,sncf
+C22,10,lozanne,87721423,sncf
+C22,11,chazay - marcilly,87721415,sncf
+C22,12,saint-germain-au-mont-d'or,87721282,sncf
+C22,13,lyon vaise,87721001,sncf
+C22,14,lyon perrache,87722025,sncf
+C23,1,barr,87214247,sncf
+C23,1,bourg-en-bresse gare routière,87696013,sncf
+C23,2,gertwiller,87214254,sncf
+C23,2,saint-paul-de-varax,87723783,sncf
+C23,3,goxwiller,87214270,sncf
+C23,3,villars-les-dombes,87723759,sncf
+C23,4,obernai,87214288,sncf
+C23,4,saint-andré-de-corcy,87723734,sncf
+C23,5,bischoffsheim,87214296,sncf
+C23,5,lyon-part-dieu gare routière,87697128,sncf
+C23,6,rosheim,87214320,sncf
+C23,7,dorlisheim,87214338,sncf
+C23,8,molsheim,87214577,sncf
+C23,9,dachstein,87214551,sncf
+C23,10,duttlenheim,87214544,sncf
+C23,11,duppigheim,87214536,sncf
+C23,12,entzheim aéroport,87214528,sncf
+C23,13,strasbourg,87212027,sncf
+C23+,1,barr,87214247,sncf
+C23+,2,eichhoffen carrefour gare,87660936,sncf
+C23+,3,epfig croisement église - rn,87660977,sncf
+C23+,4,dambach-la-ville,87214213,sncf
+C23+,5,scherwiller rue de la gare,87711226,sncf
+C23+,6,sélestat,87214056,sncf
+C24,1,épinal,87144006,sncf
+C24,1,lyon-perrache gare routière,87697136,sncf
+C24,2,arches,87144410,sncf
+C24,2,feyzin,87413781,sncf
+C24,3,bruyères,87144154,sncf
+C24,3,sérézin,87722546,sncf
+C24,4,saint-dié-des-vosges,87144014,sncf
+C24,4,chasse-sur-rhône,87722561,sncf
+C24,5,vienne-gare-routière,87698803,sncf
+C24+,1,saint-dié-des-vosges,87144014,sncf
+C24+,2,bruyères,87144154,sncf
+C24+,3,arches,87144410,sncf
+C24+,4,épinal,87144006,sncf
+C25,1,strasbourg,87212027,sncf
+C25,1,villefranche-sur-saône,87721332,sncf
+C25,2,kehl,80142927,sncf
+C25,2,anse-monument,87697011,sncf
+C25,3,quincieux,87721290,sncf
+C25,4,saint-germain-au-mont-d'or,87721282,sncf
+C25,5,albigny - neuville,87721266,sncf
+C25,6,couzon-au-mont-d'or-arret-tcl-gare,87697037,sncf
+C25,7,collonges - fontaines,87721225,sncf
+C25,8,lyon vaise,87721001,sncf
+C25,9,lyon-perrache gare routière,87697136,sncf
+C26,1,saint-andré-le-gaz,87723494,sncf
+C26,2,la tour-du-pin,87723478,sncf
+C26,3,cessieu,87723452,sncf
+C26,4,bourgoin-jallieu,87723429,sncf
+C26,5,l'isle-d'abeau,87761239,sncf
+C26,6,la verpillière,87723395,sncf
+C26,7,saint-quentin-fallavier,87723387,sncf
+C26,8,saint-priest,87723353,sncf
+C26,9,vénissieux,87723320,sncf
+C26,10,lyon jean macé,87282624,sncf
+C26,11,lyon perrache,87722025,sncf
+C28,1,lyon perrache,87722025,sncf
+C28,2,oullins,87722207,sncf
+C28,3,pierre-bénite,87722231,sncf
+C28,4,irigny - yvours,87722249,sncf
+C28,5,vernaison,87722264,sncf
+C28,6,grigny le sablon,87722298,sncf
+C28,7,givors canal,87722439,sncf
+C28,8,givors ville,87722405,sncf
+C28,9,rive-de-gier,87726331,sncf
+C28,10,saint-chamond,87726307,sncf
+C28,11,saint-étienne châteaucreux,87726000,sncf
+C28,12,saint-étienne carnot,87726901,sncf
+C28,13,saint-étienne le clapier,87726174,sncf
+C28,14,saint-étienne bellevue,87726190,sncf
+C28,15,la ricamarie,87726703,sncf
+C28,16,le chambon-feugerolles,87726711,sncf
+C28,17,firminy,87726729,sncf
+C29,1,lozanne,87721423,sncf
+C29,2,civrieux-d'azergues d 385,87697185,sncf
+C29,3,lissieu-le bois dieu rd306,87697227,sncf
+C29,4,dardilly - le jubin,87721449,sncf
+C29,5,dardilly les mouilles,87721480,sncf
+C29,6,ecully arrêt tcl demi-lune vauboin,87698274,sncf
+C29,7,lyon gorge de loup,87721175,sncf
+C3,1,nice-ville,87756056,sncf
+C3,1,ventimiglia,83045013,sncf
+C3,1,carcassonne,87615286,sncf
+C3,1,besançon viotte,87718007,sncf
+C3,1,montreuil-sur-ille,87478032,sncf
+C3,1,chartres,87394007,sncf
+C3,2,nice riquier,87756353,sncf
+C3,2,menton garavan,87756494,sncf
+C3,2,bram,87615054,sncf
+C3,2,baume-les-dames,87718460,sncf
+C3,2,saint-médard-sur-ille,87478024,sncf
+C3,2,la villette saint-prest,87394171,sncf
+C3,3,villefranche-sur-mer,87756361,sncf
+C3,3,castelnaudary,87615039,sncf
+C3,3,montbéliard,87184523,sncf
+C3,3,saint-germain-sur-ille,87478016,sncf
+C3,3,jouy,87394155,sncf
+C3,4,beaulieu-sur-mer,87756379,sncf
+C3,4,avignonet,87616011,sncf
+C3,4,belfort-ville,87184002,sncf
+C3,4,chevaigné,87471458,sncf
+C3,4,saint-piat,87394148,sncf
+C3,5,monaco-monte-carlo,87756403,sncf
+C3,5,villefranche-de-lauragais,87615013,sncf
+C3,5,betton,87471045,sncf
+C3,5,maintenon,87394130,sncf
+C3,6,roquebrune-cap-martin,87756460,sncf
+C3,6,villenouvelle,87618215,sncf
+C3,6,pontchaillou,87471391,sncf
+C3,6,épernon,87394114,sncf
+C3,7,carnoles,87756478,sncf
+C3,7,baziège,87611723,sncf
+C3,7,rennes,87471003,sncf
+C3,7,gazeran,87393348,sncf
+C3,8,menton,87756486,sncf
+C3,8,montlaur,87618207,sncf
+C3,8,rambouillet,87393314,sncf
+C3,9,escalquens,87611707,sncf
+C3,9,versailles chantiers,87393009,sncf
+C3,10,labège village,87612028,sncf
+C3,10,paris montparnasse,87391011,sncf
+C3,11,labège innopole,87612002,sncf
+C3,12,montaudran,87612010,sncf
+C3,13,toulouse matabiau,87611004,sncf
+C30,1,feurs,87726877,sncf
+C30,2,montrond-les-bains,87726885,sncf
+C30,3,veauche - saint-galmier,87726208,sncf
+C30,4,saint-étienne la terrasse,87726158,sncf
+C30,5,st-etienne-châtcrx. g routière,87698662,sncf
+C30+,1,saverne,87212225,sncf
+C30+,2,strasbourg,87212027,sncf
+C31,1,chambéry - challes-les-eaux,87741009,sncf
+C31,2,montmélian,87741181,sncf
+C31,3,pontcharra sur bréda,87747493,sncf
+C31,4,goncelin,87747477,sncf
+C31,5,brignoud,87747451,sncf
+C31,6,lancey,87417501,sncf
+C31,7,grenoble universités - gières,87747402,sncf
+C31,8,échirolles,87725895,sncf
+C31,9,grenoble,87747006,sncf
+C31,10,voreppe,87747337,sncf
+C31,11,moirans,87747329,sncf
+C31,12,voiron,87747287,sncf
+C31,13,réaumont - saint-cassien,87747279,sncf
+C31,14,rives,87747246,sncf
+C31,15,le grand-lemps,87747220,sncf
+C31,16,châbons,87747212,sncf
+C31,17,virieu sur bourbre,87747204,sncf
+C31,18,saint-andré-le-gaz,87723494,sncf
+C33,1,mommenheim,87212142,sncf
+C33,1,évian-les-bains,87745679,sncf
+C33,2,schwindratzheim général leclerc,87658716,sncf
+C33,2,thonon-les-bains,87745646,sncf
+C33,3,hochfelden,87212167,sncf
+C33,3,bons-en-chablais,87745596,sncf
+C33,4,wilwisheim haute-montée,87658740,sncf
+C33,4,annemasse,87745497,sncf
+C33,5,dettwiller,87212183,sncf
+C33,5,bellegarde,87745000,sncf
+C33,6,steinbourg,87212209,sncf
+C33,7,saverne,87212225,sncf
+C35,1,haguenau,87213058,sncf
+C35,2,haguenau statuette,87659847,sncf
+C35,3,marienthal basilique notre-dame,87659839,sncf
+C35,4,marienthal,87213603,sncf
+C35,5,kaltenhouse rue de bischwiller,87659821,sncf
+C35,6,bischwiller vestra,87659813,sncf
+C35,7,bischwiller,87213611,sncf
+C35,8,bischwiller église catholique,87659805,sncf
+C35,9,kurtzenhouse 71 route principale,87659797,sncf
+C35,10,kurtzenhouse mairie,87659789,sncf
+C35,11,weyersheim rue république,87659771,sncf
+C35,12,hoerdt mairie,87659763,sncf
+C35,13,hoerdt maison de retraite,87659755,sncf
+C35,14,strasbourg,87212027,sncf
+C35+,1,strasbourg,87212027,sncf
+C35+,2,bischwiller,87213611,sncf
+C35+,3,haguenau,87213058,sncf
+C36,1,strasbourg,87212027,sncf
+C36,2,mundolsheim,87212100,sncf
+C36,3,vendenheim,87212118,sncf
+C36,4,hoerdt,87213686,sncf
+C36,5,weyersheim,87213678,sncf
+C36,6,kurtzenhouse,87213660,sncf
+C36,7,bischwiller,87213611,sncf
+C36,8,marienthal,87213603,sncf
+C36,9,haguenau,87213058,sncf
+C36,10,schweighouse-sur-moder,87213108,sncf
+C36,11,mertzwiller,87213207,sncf
+C36,12,gundershoffen,87213223,sncf
+C36,13,reichshoffen,87213249,sncf
+C36,14,niederbronn-les-bains,87213256,sncf
+C36+,1,haguenau,87213058,sncf
+C36+,2,schweighouse-sur-moder,87213108,sncf
+C36+,3,mertzwiller,87213207,sncf
+C36+,4,gundershoffen,87213223,sncf
+C36+,5,reichshoffen,87213249,sncf
+C36+,6,niederbronn-les-bains,87213256,sncf
+C37,1,wissembourg,87213470,sncf
+C37,2,riedseltz,87213462,sncf
+C37,3,hoffen,87213447,sncf
+C37,4,soultz-sous-forêts,87213421,sncf
+C37,5,hoelschloch-surbourg,87213413,sncf
+C37,6,walbourg,87213405,sncf
+C37,7,haguenau,87213058,sncf
+C37,8,marienthal,87213603,sncf
+C37,9,bischwiller,87213611,sncf
+C37,10,kurtzenhouse,87213660,sncf
+C37,11,weyersheim,87213678,sncf
+C37,12,hoerdt,87213686,sncf
+C37,13,vendenheim,87212118,sncf
+C37,14,mundolsheim,87212100,sncf
+C37,15,strasbourg,87212027,sncf
+C37+,1,strasbourg,87212027,sncf
+C37+,2,bischwiller,87213611,sncf
+C37+,3,haguenau,87213058,sncf
+C37+,4,soultz-sous-forêts,87213421,sncf
+C37+,5,wissembourg,87213470,sncf
+C38,1,strasbourg,87212027,sncf
+C38,2,bischheim arrêt cts r. gare,87658930,sncf
+C38,3,hoenheim tram,87338517,sncf
+C38,4,gambsheim,87212332,sncf
+C38,5,herrlisheim,87212340,sncf
+C38,6,roeschwoog,87212407,sncf
+C4,1,miramas,87753004,sncf
+C4,1,vitré,87471508,sncf
+C4,1,foix,87611616,sncf
+C4,1,ancenis,87481192,sncf
+C4,2,istres,87753418,sncf
+C4,2,les lacs,87471516,sncf
+C4,2,saint-jean-de-verges,87611624,sncf
+C4,2,oudon,87481184,sncf
+C4,3,rassuen,87753426,sncf
+C4,3,châteaubourg,87471524,sncf
+C4,3,varilhes,87611327,sncf
+C4,3,le cellier,87481168,sncf
+C4,4,fos-sur-mer,87753442,sncf
+C4,4,servon,87471532,sncf
+C4,4,pamiers,87611343,sncf
+C4,4,mauves-sur-loire,87481150,sncf
+C4,5,port-de-bouc,87753459,sncf
+C4,5,noyal - acigné,87471540,sncf
+C4,5,le vernet d'ariège,87611350,sncf
+C4,5,thouaré,87481143,sncf
+C4,6,croix sainte,87753491,sncf
+C4,6,cesson-sévigné,87334490,sncf
+C4,6,saverdun,87611368,sncf
+C4,6,nantes,87481002,sncf
+C4,7,martigues,87753509,sncf
+C4,7,rennes,87471003,sncf
+C4,7,cintegabelle,87611376,sncf
+C4,8,la couronne carro,87753541,sncf
+C4,8,auterive,87611384,sncf
+C4,9,sausset-les-pins,87753558,sncf
+C4,9,venerque - le vernet,87611392,sncf
+C4,10,carry-le-rouet,87753566,sncf
+C4,10,pins-justaret,87618116,sncf
+C4,11,la redonne ensuès,87753574,sncf
+C4,11,portet saint-simon,87611400,sncf
+C4,12,niolon,87753582,sncf
+C4,12,saint-agne,87611301,sncf
+C4,13,l'estaque,87751602,sncf
+C4,13,toulouse matabiau,87611004,sncf
+C4,14,marseille arenc euroméditerranée,87580340,sncf
+C4,15,marseille saint-charles,87751008,sncf
+C40,1,volvic,87641423,sncf
+C40,1,nancy,87141002,sncf
+C40,1,lille flandres,87286005,sncf
+C40,2,durtol - nohanent,87641449,sncf
+C40,2,champigneulles,87141085,sncf
+C40,2,seclin,87286518,sncf
+C40,3,royat - chamalières,87734038,sncf
+C40,3,frouard,87141077,sncf
+C40,3,libercourt,87345256,sncf
+C40,4,clermont la rotonde,87396895,sncf
+C40,4,pompey,87141788,sncf
+C40,4,douai,87345009,sncf
+C40,5,clermont-ferrand,87734004,sncf
+C40,5,marbache,87141796,sncf
+C40,6,belleville,87141804,sncf
+C40,7,dieulouard,87141812,sncf
+C40,8,pont-à-mousson,87141820,sncf
+C40,9,metz,87192039,sncf
+C40+,1,épinal,87144006,sncf
+C40+,2,thaon,87144097,sncf
+C40+,3,igney,87144089,sncf
+C40+,4,châtel - nomexy,87144071,sncf
+C40+,5,vincey,87144063,sncf
+C40+,6,charmes,87144055,sncf
+C40+,7,bayon,87141218,sncf
+C40+,8,einvaux,87141200,sncf
+C40+,9,nancy,87141002,sncf
+C40+,10,pont-à-mousson,87141820,sncf
+C40+,11,pagny-sur-moselle,87192468,sncf
+C40+,12,metz,87192039,sncf
+C41,1,lunéville,87141150,sncf
+C41,1,lens,87345025,sncf
+C41,2,mont-sur-meurthe,87141143,sncf
+C41,2,hénin-beaumont,87345157,sncf
+C41,3,blainville - damelevières,87141135,sncf
+C41,3,dourges,87345165,sncf
+C41,4,rosières-aux-salines,87141127,sncf
+C41,4,libercourt,87345256,sncf
+C41,5,dombasle-sur-meurthe,87141119,sncf
+C41,5,lille flandres,87286005,sncf
+C41,6,varangéville - saint-nicolas,87141101,sncf
+C41,7,laneuveville-devant-nancy,87141093,sncf
+C41,8,jarville-la-malgrange,87141010,sncf
+C41,9,nancy,87141002,sncf
+C42,1,nancy,87141002,sncf
+C42,1,savenay,87481838,sncf
+C42,2,lunéville,87141150,sncf
+C42,2,cordemais,87481820,sncf
+C42,3,saint-clément - laronxe,87141374,sncf
+C42,3,saint-étienne-de-montluc,87481812,sncf
+C42,4,chenevières,87141382,sncf
+C42,4,couëron,87481804,sncf
+C42,5,azerailles,87141408,sncf
+C42,5,la basse indre - saint-herblain,87481069,sncf
+C42,6,baccarat,87141416,sncf
+C42,6,chantenay,87481051,sncf
+C42,7,bertrichamps,87141424,sncf
+C42,7,nantes,87481002,sncf
+C42,8,raon-l'étape,87144626,sncf
+C42,8,thouaré,87481143,sncf
+C42,9,étival-clairefontaine,87144642,sncf
+C42,9,mauves-sur-loire,87481150,sncf
+C42,10,saint-michel-sur-meurthe,87144683,sncf
+C42,10,le cellier,87481168,sncf
+C42,11,saint-dié-des-vosges,87144014,sncf
+C42,11,oudon,87481184,sncf
+C42,12,ancenis,87481192,sncf
+C42+,1,saint-dié-des-vosges,87144014,sncf
+C42+,2,étival-clairefontaine,87144642,sncf
+C42+,3,raon-l'étape,87144626,sncf
+C42+,4,baccarat,87141416,sncf
+C42+,5,lunéville,87141150,sncf
+C42+,6,nancy,87141002,sncf
+C43,1,charmes,87144055,sncf
+C43,1,saint-gervais-les-bains-le fayet,87746479,sncf
+C43,2,châtel - nomexy,87144071,sncf
+C43,2,sallanches - combloux - megève,87746438,sncf
+C43,3,thaon,87144097,sncf
+C43,3,magland,87746412,sncf
+C43,4,épinal,87144006,sncf
+C43,4,cluses,87746370,sncf
+C43+,1,épinal,87144006,sncf
+C43+,2,arches,87144410,sncf
+C43+,3,pouxeux,87144428,sncf
+C43+,4,éloyes,87144436,sncf
+C43+,5,saint-nabord,87146217,sncf
+C43+,6,remiremont,87144451,sncf
+C44,1,pont-saint-vincent,87141523,sncf
+C44,2,neuves-maisons,87141507,sncf
+C44,3,messein,87141499,sncf
+C44,4,ludres,87141481,sncf
+C44,5,houdemont,87141473,sncf
+C44,6,jarville-la-malgrange,87141010,sncf
+C44,7,nancy,87141002,sncf
+C46,1,bar-le-duc,87175042,sncf
+C46,2,nançois - tronville,87175067,sncf
+C46,3,lérouville,87175240,sncf
+C46,4,commercy,87175257,sncf
+C46,5,pagny-sur-meuse,87175828,sncf
+C46,6,foug,87141036,sncf
+C46,7,toul,87141044,sncf
+C46,8,fontenoy-sur-moselle,87141051,sncf
+C46,9,liverdun,87141069,sncf
+C46,10,champigneulles,87141085,sncf
+C46,11,nancy,87141002,sncf
+C46,12,jarville-la-malgrange,87141010,sncf
+C46,13,laneuveville-devant-nancy,87141093,sncf
+C46,14,varangéville - saint-nicolas,87141101,sncf
+C46,15,dombasle-sur-meurthe,87141119,sncf
+C46,16,rosières-aux-salines,87141127,sncf
+C46,17,blainville - damelevières,87141135,sncf
+C46,18,mont-sur-meurthe,87141143,sncf
+C46,19,lunéville,87141150,sncf
+C46+,1,commercy,87175257,sncf
+C46+,2,bar-le-duc,87175042,sncf
+C5,1,montauban-de-bretagne,87471086,sncf
+C5,1,aubagne,87751750,sncf
+C5,1,muret,87611038,sncf
+C5,1,porrentruy,85001263,sncf
+C5,2,montfort-sur-meu,87471078,sncf
+C5,2,la penne-sur-huveaune,87751743,sncf
+C5,2,portet saint-simon,87611400,sncf
+C5,2,courchavon,85001412,sncf
+C5,3,rennes,87471003,sncf
+C5,3,la barasse,87635581,sncf
+C5,3,saint-agne,87611301,sncf
+C5,3,courtemaîche,85001271,sncf
+C5,4,saint-marcel,87751701,sncf
+C5,4,toulouse matabiau,87611004,sncf
+C5,4,buix,85001446,sncf
+C5,5,la pomme,87751719,sncf
+C5,5,boncourt,85001289,sncf
+C5,6,marseille blancarde,87751081,sncf
+C5,6,delle,87184440,sncf
+C5,7,marseille saint-charles,87751008,sncf
+C50,1,béthune,87342006,sncf
+C50,1,nancy,87141002,sncf
+C50,2,beuvry lès béthune,87342402,sncf
+C50,2,einvaux,87141200,sncf
+C50,3,cuinchy,87342410,sncf
+C50,3,bayon,87141218,sncf
+C50,4,la bassée,87342436,sncf
+C50,4,charmes,87144055,sncf
+C50,5,salomé,87342451,sncf
+C50,5,vincey,87144063,sncf
+C50,6,marquillies,87342469,sncf
+C50,6,châtel - nomexy,87144071,sncf
+C50,7,don - sainghin,87286435,sncf
+C50,7,igney,87144089,sncf
+C50,8,wavrin,87286419,sncf
+C50,8,thaon,87144097,sncf
+C50,9,santes,87286401,sncf
+C50,9,épinal,87144006,sncf
+C50,10,haubourdin,87286096,sncf
+C50,11,loos lez lille,87286112,sncf
+C50,12,lille centre hospitalier régional,87109306,sncf
+C50,13,lille porte de douai,87287250,sncf
+C50,14,lille flandres,87286005,sncf
+C50+,1,thionville,87191007,sncf
+C50+,2,hettange-grande,87191163,sncf
+C50+,3,bettembourg gare,82260018,sncf
+C50+,4,luxembourg gare,82916015,sncf
+C51,1,lens,87345025,sncf
+C51,2,sallaumines,87345215,sncf
+C51,3,loison-sous-lens,87345231,sncf
+C51,4,pont-à-vendin,87345264,sncf
+C51,5,meurchin,87345272,sncf
+C51,6,bauvin - provin,87345280,sncf
+C51,7,don - sainghin,87286435,sncf
+C51,8,la fontaine,87286427,sncf
+C51,9,wavrin,87286419,sncf
+C51,10,santes,87286401,sncf
+C51,11,haubourdin,87286096,sncf
+C51,12,loos lez lille,87286112,sncf
+C51,13,lille centre hospitalier régional,87109306,sncf
+C51,14,lille porte de douai,87287250,sncf
+C51,15,lille flandres,87286005,sncf
+C52,1,forbach,87193003,sncf
+C52,2,béning-lès-saint-avold,87193250,sncf
+C52,3,hombourg-haut,87193276,sncf
+C52,4,saint-avold,87193318,sncf
+C52,5,faulquemont,87193359,sncf
+C52,6,rémilly,87192237,sncf
+C52,7,metz,87192039,sncf
+C53,1,béning-lès-saint-avold,87193250,sncf
+C53,2,farschviller,87193524,sncf
+C53,3,sarreguemines,87193615,sncf
+C6,1,toulon,87755009,sncf
+C6,1,nantes,87481002,sncf
+C6,1,rennes,87471003,sncf
+C6,1,rives,87747246,sncf
+C6,1,auch,87611749,sncf
+C6,2,la seyne - six fours,87755264,sncf
+C6,2,saint-sébastien pas enchantés,87354589,sncf
+C6,2,la poterie,87334508,sncf
+C6,2,le grand-lemps,87747220,sncf
+C6,2,aubiet,87611764,sncf
+C6,3,ollioules - sanary-sur-mer,87755231,sncf
+C6,3,saint-sébastien frêne rond,87354597,sncf
+C6,3,vern,87471029,sncf
+C6,3,châbons,87747212,sncf
+C6,3,gimont cahuzac,87611772,sncf
+C6,4,bandol,87755223,sncf
+C6,4,vertou,87481408,sncf
+C6,4,saint-armel,87471318,sncf
+C6,4,virieu sur bourbre,87747204,sncf
+C6,4,l'isle-jourdain,87611806,sncf
+C6,5,saint-cyr les lecques - la cadière,87755215,sncf
+C6,5,la haie-fouassière,87481416,sncf
+C6,5,corps-nuds,87471326,sncf
+C6,5,saint-andré-le-gaz,87723494,sncf
+C6,5,mérenvielle,87611814,sncf
+C6,6,la ciotat-ceyreste,87751784,sncf
+C6,6,le pallet,87481424,sncf
+C6,6,janzé,87471334,sncf
+C6,6,brax - léguevin,87611822,sncf
+C6,7,cassis,87751776,sncf
+C6,7,gorges,87481432,sncf
+C6,7,le theil-de-bretagne,87471342,sncf
+C6,7,pibrac,87611830,sncf
+C6,8,aubagne,87751750,sncf
+C6,8,clisson,87481440,sncf
+C6,8,retiers,87471359,sncf
+C6,8,colomiers lycée international,87611921,sncf
+C6,9,marseille blancarde,87751081,sncf
+C6,9,colomiers,87611467,sncf
+C6,10,marseille saint-charles,87751008,sncf
+C6,10,toulouse matabiau,87611004,sncf
+C60,1,valenciennes,87343004,sncf
+C60,2,saint-amand-les-eaux,87343103,sncf
+C60,3,rosult,87286567,sncf
+C60,4,landas,87286575,sncf
+C60,5,orchies,87286583,sncf
+C60,6,templeuve,87286625,sncf
+C60,7,fretin,87286641,sncf
+C60,8,lesquin,87286849,sncf
+C60,9,lille flandres,87286005,sncf
+C7,1,alès,87775288,sncf
+C7,1,marseille saint-charles,87751008,sncf
+C7,1,issoire,87734202,sncf
+C7,2,nîmes centre,87775007,sncf
+C7,2,l'estaque,87751602,sncf
+C7,2,jumeaux,87721696,sncf
+C7,3,pas des lanciers,87753285,sncf
+C7,3,brassac-les-mines - sainte-florine,87734244,sncf
+C7,4,vitrolles aéroport marseille p,87439554,sncf
+C7,4,brassac-les-mines lycée rabelais,87395657,sncf
+C7,5,rognac,87753251,sncf
+C7,5,sainte-florine place françois,87409524,sncf
+C7,6,saint-chamas,87753202,sncf
+C7,6,sainte-florine lycée claude favard,87395962,sncf
+C7,7,miramas,87753004,sncf
+C7,7,arrest usine melius,87407502,sncf
+C7,8,arvant,87734251,sncf
+C70,1,hazebrouck,87286302,sncf
+C70,1,reims,87171009,sncf
+C70,2,bailleul,87286179,sncf
+C70,2,franchet d'esperey,87417444,sncf
+C70,3,armentières,87286146,sncf
+C70,3,reims maison blanche,87171272,sncf
+C70,4,lille flandres,87286005,sncf
+C70,4,champagne-ardenne tgv,87171926,sncf
+C70+,1,reims,87171009,sncf
+C70+,2,charleville-mézières,87172007,sncf
+C71,1,châlons-en-champagne,87174003,sncf
+C71,1,vic-le-comte,87734186,sncf
+C71,2,mourmelon-le-petit,87174409,sncf
+C71,2,les martres-de-veyre,87734178,sncf
+C71,3,sept-saulx,87171645,sncf
+C71,3,le cendre - orcet,87734160,sncf
+C71,4,val-de-vesle,87171611,sncf
+C71,4,sarliève - cournon,87734152,sncf
+C71,5,prunay,87171629,sncf
+C71,5,clermont la pardieu,87782607,sncf
+C71,6,reims,87171009,sncf
+C71,6,clermont-ferrand,87734004,sncf
+C71,7,riom - châtel-guyon,87734053,sncf
+C71,8,vichy,87732008,sncf
+C71,9,saint-germain-des-fossés,87732206,sncf
+C71,10,varennes-sur-allier,87696351,sncf
+C71,11,moulins sur allier,87696328,sncf
+C71,12,saint-pierre-le-moûtier,87696294,sncf
+C71,13,nevers,87696005,sncf
+C71+,1,reims,87171009,sncf
+C71+,2,mourmelon-le-petit,87174409,sncf
+C71+,3,châlons-en-champagne,87174003,sncf
+C72,1,culmont - chalindrey,87142125,sncf
+C72,2,langres,87142091,sncf
+C72,3,chaumont,87142000,sncf
+C72,4,froncles,87142240,sncf
+C72,5,joinville,87175091,sncf
+C72,6,saint-dizier,87175000,sncf
+C72,7,vitry-le-françois,87174276,sncf
+C72,8,châlons-en-champagne,87174003,sncf
+C72,9,mourmelon-le-petit,87174409,sncf
+C72,10,sept-saulx,87171645,sncf
+C72,11,val-de-vesle,87171611,sncf
+C72,12,prunay,87171629,sncf
+C72,13,reims,87171009,sncf
+C72+,1,châlons-en-champagne,87174003,sncf
+C72+,2,mourmelon-le-petit,87174409,sncf
+C72+,3,reims,87171009,sncf
+C73,1,château-thierry,87116582,sncf
+C73,2,dormans,87171512,sncf
+C73,3,épernay,87171553,sncf
+C73,4,ay-champagne,87171561,sncf
+C73,5,avenay,87171579,sncf
+C73,6,rilly-la-montagne,87171595,sncf
+C73,7,reims maison blanche,87171272,sncf
+C73,8,franchet d'esperey,87417444,sncf
+C73,9,reims,87171009,sncf
+C76,1,laon,87296012,sncf
+C76,2,coucy-lès-eppes,87171769,sncf
+C76,3,saint-erme,87171751,sncf
+C76,4,amifontaine,87171744,sncf
+C76,5,guignicourt,87171736,sncf
+C76,6,aguilcourt - variscourt,87171702,sncf
+C76,7,loivre,87171728,sncf
+C76,8,courcy - brimont,87171710,sncf
+C76,9,reims,87171009,sncf
+C8,1,avignon centre,87765008,sncf
+C8,2,tarascon-sur-rhône,87765354,sncf
+C8,3,beaucaire,87775023,sncf
+C8,4,nîmes pont du gard,87703975,sncf
+C8,5,nîmes centre,87775007,sncf
+C8,6,saint-césaire,87767871,sncf
+C8,7,vergèze - codognan,87775114,sncf
+C8,8,lunel,87773408,sncf
+C8,9,lunel-viel,87773424,sncf
+C8,10,valergues - lansargues,87773432,sncf
+C8,11,baillargues,87773457,sncf
+C8,12,saint-aunès,87773465,sncf
+C8,13,montpellier saint-roch,87773002,sncf
+C8,14,villeneuve-lès-maguelone,87773515,sncf
+C8,15,vic - mireval,87773531,sncf
+C8,16,frontignan,87773556,sncf
+C8,17,sète,87773200,sncf
+C88,1,nîmes centre,87775007,sncf
+C88,2,saint-césaire,87767871,sncf
+C88,3,générac,87775791,sncf
+C88,4,beauvoisin,87775809,sncf
+C88,5,vauvert,87775817,sncf
+C9,1,brignais,87722728,sncf
+C9,1,narbonne,87781104,sncf
+C9,1,les arcs - draguignan,87755447,sncf
+C9,2,chaponost,87722710,sncf
+C9,2,coursan,87781161,sncf
+C9,2,vidauban,87755421,sncf
+C9,3,francheville,87722702,sncf
+C9,3,béziers,87781005,sncf
+C9,3,le luc - le cannet,87755405,sncf
+C9,4,alaï,87722744,sncf
+C9,4,vias,87781260,sncf
+C9,4,gonfaron,87755397,sncf
+C9,5,écully la demi-lune,87721506,sncf
+C9,5,agde,87781278,sncf
+C9,5,pignans,87755389,sncf
+C9,6,lyon gorge de loup,87721175,sncf
+C9,6,marseillan plage,87781294,sncf
+C9,6,carnoules,87755371,sncf
+C9,7,lyon saint-paul,87721159,sncf
+C9,7,sète,87773200,sncf
+C9,7,puget-ville,87755363,sncf
+C9,8,frontignan,87773556,sncf
+C9,8,cuers - pierrefeu,87755355,sncf
+C9,9,vic - mireval,87773531,sncf
+C9,9,solliès-pont,87755330,sncf
+C9,10,villeneuve-lès-maguelone,87773515,sncf
+C9,10,la pauline,87755314,sncf
+C9,11,montpellier saint-roch,87773002,sncf
+C9,11,la garde,87755306,sncf
+C9,12,saint-aunès,87773465,sncf
+C9,12,toulon sainte-musse,87742262,sncf
+C9,13,baillargues,87773457,sncf
+C9,13,toulon,87755009,sncf
+C9,14,lunel-viel,87773424,sncf
+C9,15,lunel,87773408,sncf
+D,1,corbeil-essonnes,87681007,idfm
+D,2,le bras de fer,45850,idfm
+D,3,évry - courcouronnes,47906,idfm
+D,4,orangis bois de l'épine,48489,idfm
+D,5,grigny centre,43132,idfm
+D,6,viry-châtillon,87681312,idfm
+D,7,juvisy,87545244,idfm
+D,8,vigneux-sur-seine,87681304,idfm
+D,9,villeneuve-saint-georges,45067,idfm
+D,10,villeneuve triage,46304,idfm
+D,11,créteil pompadour,46286,idfm
+D,12,le vert de maisons,464040,idfm
+D,13,maisons-alfort - alfortville,43154,idfm
+D,14,gare de lyon,470195,idfm
+D,15,châtelet les halles,45102,idfm
+D,16,gare du nord,87271007,idfm
+D,17,stade de france saint-denis,43204,idfm
+D,18,saint-denis,412743,idfm
+D,19,pierrefitte - stains,43179,idfm
+D,20,garges - sarcelles,43251,idfm
+D,21,villiers-le-bel - gonesse - arnouville,43222,idfm
+D,22,goussainville,87276246,idfm
+D,23,les noues,87276238,idfm
+D,24,louvres,87276253,idfm
+D,25,survilliers - fosses,47958,idfm
+D,26,la borne blanche,411418,idfm
+D,27,orry-la-ville - coye,87276279,idfm
+D,28,chantilly - gouvieux,87276113,idfm
+D,29,creil,87276006,idfm
+D14,1,poitiers,87575001,sncf
+D14,2,lusignan,87485540,sncf
+D14,3,saint-maixent-l'école,87485490,sncf
+D14,4,niort,87485300,sncf
+D14,5,mauzé,87485250,sncf
+D14,6,surgères,87485227,sncf
+D14,7,la rochelle,87485003,sncf
+D15,1,saint-mariens - saint-yzan,87491209,sncf
+D15,2,montendre,87491183,sncf
+D15,3,jonzac,87491142,sncf
+D15,4,pons,87491100,sncf
+D15,5,saintes,87491001,sncf
+D15,6,rochefort,87485144,sncf
+D15,7,châtelaillon,87485110,sncf
+D15,8,la rochelle,87485003,sncf
+D17,1,saintes,87491001,sncf
+D17,2,saint-jean-d'angély,87491357,sncf
+D17,3,beauvoir-sur-niort,87485342,sncf
+D17,4,marigny,87485334,sncf
+D17,5,fors,87485326,sncf
+D17,6,niort,87485300,sncf
+D22,1,limoges bénédictins,87592006,sncf
+D22,2,pierre-buffière,87592253,sncf
+D22,3,uzerche,87594200,sncf
+D22,4,allassac,87594234,sncf
+D22,5,brive-la-gaillarde,87594002,sncf
+D31,1,limoges bénédictins,87592006,sncf
+D31,2,thiviers,87595124,sncf
+D31,3,périgueux,87595009,sncf
+D33,1,bergerac,87584268,sncf
+D33,2,lalinde,87584441,sncf
+D33,3,le buisson,87595751,sncf
+D33,4,siorac-en-périgord,87595769,sncf
+D33,5,saint-cyprien,87595777,sncf
+D33,6,sarlat,87595827,sncf
+D44,1,bordeaux saint-jean,87581009,sncf
+D44,2,langon,87582775,sncf
+D44,3,la réole,87582866,sncf
+D44,4,marmande,87586545,sncf
+D44,5,tonneins,87586651,sncf
+D44,6,aiguillon,87586693,sncf
+D44,7,port-sainte-marie,87586107,sncf
+D44,8,agen,87586008,sncf
+D45,1,mont-de-marsan,87671016,sncf
+D45,2,morcenx,87673103,sncf
+D45,3,labouheyre,87582551,sncf
+D45,4,ychoux,87582536,sncf
+D45,5,pessac,87581751,sncf
+D45,6,bordeaux saint-jean,87581009,sncf
+D51,1,bayonne,87673004,sncf
+D51,2,saint-vincent-de-tyrosse,87673277,sncf
+D51,3,dax,87673202,sncf
+D51,4,morcenx,87673103,sncf
+D51,5,biganos facture,87582478,sncf
+D52,1,bordeaux saint-jean,87581009,sncf
+D52,2,pessac,87581751,sncf
+D52,3,biganos facture,87582478,sncf
+D52,4,ychoux,87582536,sncf
+D52,5,labouheyre,87582551,sncf
+D52,6,morcenx,87673103,sncf
+D52,7,dax,87673202,sncf
+D52,8,puyoô,87672279,sncf
+D52,9,orthez,87672253,sncf
+D52,10,artix,87672212,sncf
+D52,11,pau,87672006,sncf
+D52,12,assat,87672162,sncf
+D52,13,coarraze - nay,87672139,sncf
+D52,14,lourdes,87671339,sncf
+D52,15,tarbes,87671008,sncf
+E,1,nanterre-la-folie,487011,idfm
+E,2,la défense,87382218,idfm
+E,3,neuilly porte maillot,415093,idfm
+E,4,haussmann saint-lazare,58718,idfm
+E,5,magenta,87281873,idfm
+E,6,rosa parks,87654798,idfm
+E,7,pantin,87113209,idfm
+E,8,noisy-le-sec,87113217,idfm
+E,9,rosny-bois-perrier,87113696,idfm
+E,10,rosny-sous-bois,87113704,idfm
+E,11,val de fontenay,47900,idfm
+E,12,nogent - le perreux,46552,idfm
+E,13,les boullereaux champigny,58267,idfm
+E,14,villiers-sur-marne - le plessis-trévise,43223,idfm
+E,15,les yvris noisy-le-grand,58288,idfm
+E,16,émerainville - pontault-combault,43074,idfm
+E,17,roissy-en-brie,87116038,idfm
+E,18,ozoir-la-ferrière,87116020,idfm
+E,19,gretz-armainvilliers,87116012,idfm
+E,20,tournan,87116210,idfm
+F11,1,châtellerault,87575142,sncf
+F11,2,nerpuy,87575167,sncf
+F11,3,naintré les barres,87575175,sncf
+F11,4,la tricherie,87575183,sncf
+F11,5,dissay,87575191,sncf
+F11,6,jaunay-clan,87575217,sncf
+F11,7,futuroscope,87324095,sncf
+F11,8,chasseneuil-du-poitou,87575225,sncf
+F11,9,poitiers,87575001,sncf
+F15,1,la rochelle porte dauphine,87437798,sncf
+F15,2,la rochelle,87485003,sncf
+F15,3,aytré plage,87437806,sncf
+F15,4,angoulins sur mer,87485102,sncf
+F15,5,châtelaillon,87485110,sncf
+F15,6,saint-laurent-de-la-prée - fouras,87485136,sncf
+F15,7,rochefort,87485144,sncf
+F27,1,tulle,87594499,sncf
+F27,2,cornil,87594481,sncf
+F27,3,aubazines - saint-hilaire,87594465,sncf
+F27,4,brive-la-gaillarde,87594002,sncf
+F32,1,périgueux,87595009,sncf
+F32,2,boulazac isle manoire,87725473,sncf
+F32,3,niversac,87595512,sncf
+F37,1,wissembourg,87213470,sncf
+F37,2,schweighofen,80359349,sncf
+F37,3,kapsweyer,80197871,sncf
+F37,4,steinfeld (pfalz),80359331,sncf
+F37,5,schaidt (pfalz),80194332,sncf
+F37,6,winden (pfalz),80194324,sncf
+F37,7,rohrbach (pfalz),80194316,sncf
+F37,8,insheim,80194308,sncf
+F37,9,landau (pfalz) hbf,80194266,sncf
+F37,10,knöringen-essingen,80194233,sncf
+F37,11,edesheim (pfalz),80194225,sncf
+F37,12,edenkoben,80194217,sncf
+F37,13,maikammer-kirrweiler,80194209,sncf
+F37,14,neustadt (weinstraße) süd,80920793,sncf
+F37,15,neustadt (weinstr) hbf,80194043,sncf
+F38,1,woerth (rhein),80191031,sncf
+F38,2,maximiliansau im ruesten,80646133,sncf
+F38,3,hagenbach,80191049,sncf
+F38,4,neuburg (rhein),80646141,sncf
+F38,5,berg (pfalz),80191064,sncf
+F38,6,lauterbourg,87212464,sncf
+F41,1,bordeaux saint-jean,87581009,sncf
+F41,2,talence-médoquine,87581504,sncf
+F41,3,pessac,87581751,sncf
+F41,4,pessac-alouette,87581793,sncf
+F41,5,gazinet - cestas,87582403,sncf
+F41,6,marcheprime,87582445,sncf
+F41,7,biganos facture,87582478,sncf
+F41,8,le teich,87582601,sncf
+F41,9,gujan-mestras,87582619,sncf
+F41,10,la hume,87582635,sncf
+F41,11,la teste,87582643,sncf
+F41,12,arcachon,87582668,sncf
+F41+,1,la gorp,87584755,sncf
+F41+,2,saint-loubès,87584730,sncf
+F42,1,macau,87581199,sncf
+F42,2,ludon,87581181,sncf
+F42,3,parempuyre,87581710,sncf
+F42,4,blanquefort,87581728,sncf
+F42,5,bruges,87581736,sncf
+F42,6,le bouscat sainte-germaine,87738096,sncf
+F42,7,caudéran-mérignac,87581538,sncf
+F42,8,mérignac arlac,87278259,sncf
+F42,9,pessac,87581751,sncf
+F43,1,saint-mariens - saint-yzan,87491209,sncf
+F43,2,cavignac,87491217,sncf
+F43,3,gauriaguet,87491225,sncf
+F43,4,aubie - saint-antoine,87491233,sncf
+F43,5,saint-andré-de-cubzac,87491241,sncf
+F43,6,cubzac-les-ponts,87491266,sncf
+F43,7,la grave d'ambarès,87491274,sncf
+F43,8,sainte-eulalie - carbon-blanc,87491282,sncf
+F43,9,cenon,87581595,sncf
+F43,10,bordeaux saint-jean,87581009,sncf
+F44,1,bordeaux saint-jean,87581009,sncf
+F44,2,villenave-d'ornon,87581835,sncf
+F44,3,cadaujac,87582684,sncf
+F44,4,saint-médard-d'eyrans,87582692,sncf
+F44,5,beautiran,87582700,sncf
+F44,6,portets,87582718,sncf
+F44,7,arbanats,87582726,sncf
+F44,8,podensac,87582734,sncf
+F44,9,cérons,87582742,sncf
+F44,10,barsac,87582759,sncf
+F44,11,langon,87582775,sncf
+F51,1,dax,87673202,sncf
+F51,2,saint-geours,87673269,sncf
+F51,3,saint-vincent-de-tyrosse,87673277,sncf
+F51,4,bénesse-maremne,87673285,sncf
+F51,5,labenne,87673293,sncf
+F51,6,ondres,87673319,sncf
+F51,7,boucau,87673095,sncf
+F51,8,bayonne,87673004,sncf
+F51,9,biarritz,87673400,sncf
+F51,10,guéthary,87673459,sncf
+F51,11,saint-jean-de-luz - ciboure,87677120,sncf
+F51,12,les deux jumeaux,87677104,sncf
+F51,13,hendaye,87677005,sncf
+F54,1,bayonne,87673004,sncf
+F54,2,villefranque,87673616,sncf
+F54,3,ustaritz-jatxou,87673624,sncf
+F54,4,halsou - larressore,87673640,sncf
+F54,5,cambo-les-bains,87673657,sncf
+H,1,gare du nord,87271007,idfm
+H,2,saint-denis,412743,idfm
+H,3,épinay - villetaneuse,43078,idfm
+H,4,la barre ormesson,46470,idfm
+H,5,enghien-les-bains,87276022,idfm
+H,6,champ de courses d'enghien,46477,idfm
+H,7,ermont - eaubonne,47898,idfm
+H,8,ermont halte,47920,idfm
+H,9,gros noyer saint-prix,46482,idfm
+H,10,saint-leu-la-forêt,48964,idfm
+H,11,vaucelles,87276626,idfm
+H,12,taverny,87276634,idfm
+H,13,bessancourt,87276642,idfm
+H,14,frépillon,87276659,idfm
+H,15,méry-sur-oise,47582,idfm
+H,16,mériel,87276675,idfm
+H,17,valmondois,87276535,idfm
+H,18,l'isle-adam - parmain,47589,idfm
+H,19,champagne-sur-oise,87276519,idfm
+H,20,persan - beaumont,87276469,idfm
+INCONNU,1,martigny,85015008,sncf
+INCONNU,1,barcelone-sants,71718010,sncf
+INCONNU,1,paris est,87113001,sncf
+INCONNU,1,nancy,87141002,sncf
+INCONNU,1,charleville-mézières,87172007,sncf
+INCONNU,1,longwy,87194001,sncf
+INCONNU,1,strasbourg,87212027,sncf
+INCONNU,1,maubeuge,87295006,sncf
+INCONNU,1,paris montparnasse,87391011,sncf
+INCONNU,1,paris montparnasse,87391011,sncf
+INCONNU,1,niort,87485300,sncf
+INCONNU,1,brive-la-gaillarde,87594002,sncf
+INCONNU,1,marseille saint-charles,87751008,sncf
+INCONNU,1,monaco-monte-carlo,87756403,sncf
+INCONNU,2,les fumeaux,85303032,sncf
+INCONNU,2,girona,71793000,sncf
+INCONNU,2,dormans,87171512,sncf
+INCONNU,2,toul,87141044,sncf
+INCONNU,2,langres,87142091,sncf
+INCONNU,2,is-sur-tille,87713859,sncf
+INCONNU,2,franchet d'esperey,87417444,sncf
+INCONNU,2,courcy - brimont,87171710,sncf
+INCONNU,2,prunay,87171629,sncf
+INCONNU,2,nouzonville,87172023,sncf
+INCONNU,2,sedan,87172254,sncf
+INCONNU,2,lorraine tgv,87142109,sncf
+INCONNU,2,krimmeri meinau,87338525,sncf
+INCONNU,2,erquelinnes,88716050,sncf
+INCONNU,2,versailles chantiers,87393009,sncf
+INCONNU,2,bordeaux saint-jean,87581009,sncf
+INCONNU,2,fors,87485326,sncf
+INCONNU,2,vendôme - villiers-sur-loir,87571216,sncf
+INCONNU,2,pessac,87581751,sncf
+INCONNU,2,aubazines - saint-hilaire,87594465,sncf
+INCONNU,2,lyon saint-exupéry tgv,87762906,sncf
+INCONNU,2,l'estaque,87751602,sncf
+INCONNU,2,roquebrune-cap-martin,87756460,sncf
+INCONNU,3,vernayaz mc,85015610,sncf
+INCONNU,3,figueres-vilafant,71043075,sncf
+INCONNU,3,épernay,87171553,sncf
+INCONNU,3,neufchâteau,87141291,sncf
+INCONNU,3,chaumont,87142000,sncf
+INCONNU,3,reims maison blanche,87171272,sncf
+INCONNU,3,loivre,87171728,sncf
+INCONNU,3,val-de-vesle,87171611,sncf
+INCONNU,3,joigny-sur-meuse,87172031,sncf
+INCONNU,3,carignan,87172353,sncf
+INCONNU,3,meuse tgv,87147322,sncf
+INCONNU,3,erquelinnes-village,88716472,sncf
+INCONNU,3,dreux,87393488,sncf
+INCONNU,3,chartres,87394007,sncf
+INCONNU,3,biganos facture,87582478,sncf
+INCONNU,3,dax,87673202,sncf
+INCONNU,3,marigny,87485334,sncf
+INCONNU,3,les aubrais,87543017,sncf
+INCONNU,3,auterive,87611384,sncf
+INCONNU,3,cornil,87594481,sncf
+INCONNU,3,nîmes pont du gard,87703975,sncf
+INCONNU,3,grenoble,87747006,sncf
+INCONNU,3,pas des lanciers,87753285,sncf
+INCONNU,3,carnoles,87756478,sncf
+INCONNU,4,salvan,85015628,sncf
+INCONNU,4,perpignan,87784009,sncf
+INCONNU,4,châlons-en-champagne,87174003,sncf
+INCONNU,4,culmont - chalindrey,87142125,sncf
+INCONNU,4,bar-sur-aube,87118299,sncf
+INCONNU,4,bologne,87142224,sncf
+INCONNU,4,rilly-la-montagne,87171595,sncf
+INCONNU,4,champagne-ardenne tgv,87171926,sncf
+INCONNU,4,aguilcourt - variscourt,87171702,sncf
+INCONNU,4,sept-saulx,87171645,sncf
+INCONNU,4,bogny-sur-meuse,87172049,sncf
+INCONNU,4,montmédy,87194209,sncf
+INCONNU,4,château-thierry,87116582,sncf
+INCONNU,4,solre-sur-sambre,88716621,sncf
+INCONNU,4,nonancourt,87393553,sncf
+INCONNU,4,le mans,87396002,sncf
+INCONNU,4,arcachon,87582668,sncf
+INCONNU,4,bayonne,87673004,sncf
+INCONNU,4,beauvoir-sur-niort,87485342,sncf
+INCONNU,4,saint-pierre-des-corps,87571240,sncf
+INCONNU,4,saverdun,87611368,sncf
+INCONNU,4,sète,87773200,sncf
+INCONNU,4,ychoux,87582536,sncf
+INCONNU,4,massy tgv,87393702,sncf
+INCONNU,4,tulle,87594499,sncf
+INCONNU,4,montpellier sud de france,87688887,sncf
+INCONNU,4,albertville,87741645,sncf
+INCONNU,4,vitrolles aéroport marseille p,87439554,sncf
+INCONNU,4,menton,87756486,sncf
+INCONNU,5,les marécottes,85015636,sncf
+INCONNU,5,narbonne,87781104,sncf
+INCONNU,5,dijon,87713040,sncf
+INCONNU,5,vendeuvre,87118257,sncf
+INCONNU,5,vignory,87142232,sncf
+INCONNU,5,germaine,87171587,sncf
+INCONNU,5,guignicourt,87171736,sncf
+INCONNU,5,monthermé,87172056,sncf
+INCONNU,5,longuyon,87194274,sncf
+INCONNU,5,aéroport charles de gaulle 2 tgv,87271494,sncf
+INCONNU,5,labuissiere,88716704,sncf
+INCONNU,5,verneuil-sur-avre,87393595,sncf
+INCONNU,5,laval,87478404,sncf
+INCONNU,5,biarritz,87673400,sncf
+INCONNU,5,prissé-la-charrière,87485359,sncf
+INCONNU,5,futuroscope,87324095,sncf
+INCONNU,5,pamiers,87611343,sncf
+INCONNU,5,saint-vincent-de-tyrosse,87673277,sncf
+INCONNU,5,agde,87781278,sncf
+INCONNU,5,labouheyre,87582551,sncf
+INCONNU,5,moûtiers-salins-brides-les-b.,87741728,sncf
+INCONNU,5,rognac,87753251,sncf
+INCONNU,5,menton garavan,87756494,sncf
+INCONNU,5,cap-d'ail,87756395,sncf
+INCONNU,6,la médettaz,85303347,sncf
+INCONNU,6,béziers,87781005,sncf
+INCONNU,6,chalon-sur-saône,87725002,sncf
+INCONNU,6,troyes,87118000,sncf
+INCONNU,6,froncles,87142240,sncf
+INCONNU,6,avenay,87171579,sncf
+INCONNU,6,amifontaine,87171744,sncf
+INCONNU,6,deville,87172064,sncf
+INCONNU,6,audun-le-roman,87194357,sncf
+INCONNU,6,tgv haute picardie,87313882,sncf
+INCONNU,6,fontaine-valmont,88716886,sncf
+INCONNU,6,l'aigle,87444638,sncf
+INCONNU,6,rennes,87471003,sncf
+INCONNU,6,saint-jean-de-luz - ciboure,87677120,sncf
+INCONNU,6,massy-palaiseau,87393579,sncf
+INCONNU,6,villeneuve-la-comtesse,87491258,sncf
+INCONNU,6,poitiers,87575001,sncf
+INCONNU,6,foix,87611616,sncf
+INCONNU,6,morcenx,87673103,sncf
+INCONNU,6,aime - la plagne,87741769,sncf
+INCONNU,6,saint-chamas,87753202,sncf
+INCONNU,6,ventimiglia,83045013,sncf
+INCONNU,6,èze,87756387,sncf
+INCONNU,7,le trétien,85015644,sncf
+INCONNU,7,montpellier saint-roch,87773002,sncf
+INCONNU,7,mâcon,87725689,sncf
+INCONNU,7,donjeux,87142273,sncf
+INCONNU,7,ay-champagne,87171561,sncf
+INCONNU,7,saint-erme,87171751,sncf
+INCONNU,7,laifour,87172072,sncf
+INCONNU,7,hayange,87191239,sncf
+INCONNU,7,lille europe,87223263,sncf
+INCONNU,7,lobbes,88717124,sncf
+INCONNU,7,sainte-gauburge,87444604,sncf
+INCONNU,7,hendaye,87677005,sncf
+INCONNU,7,juvisy,87545244,sncf
+INCONNU,7,loulay,87491290,sncf
+INCONNU,7,angoulême,87583005,sncf
+INCONNU,7,tarascon-sur-ariège,87611590,sncf
+INCONNU,7,orthez,87672253,sncf
+INCONNU,7,bourg-saint-maurice,87741793,sncf
+INCONNU,7,miramas,87753004,sncf
+INCONNU,7,beaulieu-sur-mer,87756379,sncf
+INCONNU,8,finhaut,85015651,sncf
+INCONNU,8,nîmes centre,87775007,sncf
+INCONNU,8,lyon part dieu,87723197,sncf
+INCONNU,8,joinville,87175091,sncf
+INCONNU,8,coucy-lès-eppes,87171769,sncf
+INCONNU,8,anchamps,87172858,sncf
+INCONNU,8,thionville,87191007,sncf
+INCONNU,8,thuin,88718114,sncf
+INCONNU,8,surdon,87444562,sncf
+INCONNU,8,austerlitz,87547000,sncf
+INCONNU,8,saint-jean-d'angély,87491357,sncf
+INCONNU,8,les cabannes,87611574,sncf
+INCONNU,8,pau,87672006,sncf
+INCONNU,8,puyoô,87672279,sncf
+INCONNU,8,villefranche-sur-mer,87756361,sncf
+INCONNU,9,le chatelard vs,85015669,sncf
+INCONNU,9,valence tgv rhône-alpes sud,87763029,sncf
+INCONNU,9,lyon perrache,87722025,sncf
+INCONNU,9,chevillon,87175117,sncf
+INCONNU,9,laon,87296012,sncf
+INCONNU,9,revin,87172080,sncf
+INCONNU,9,landelies,88718379,sncf
+INCONNU,9,argentan,87444539,sncf
+INCONNU,9,saint-hilaire - brizambourg,87491324,sncf
+INCONNU,9,luzenac - garanou,87611558,sncf
+INCONNU,9,lourdes,87671339,sncf
+INCONNU,9,elne,87784207,sncf
+INCONNU,9,nice riquier,87756353,sncf
+INCONNU,10,le châtelard frontière,85015685,sncf
+INCONNU,10,paris gare de lyon hall 1 - 2,87686006,sncf
+INCONNU,10,saint-dizier,87175000,sncf
+INCONNU,10,fumay,87172098,sncf
+INCONNU,10,marchienne-zone,88718528,sncf
+INCONNU,10,saintes,87491001,sncf
+INCONNU,10,ax-les-thermes,87611533,sncf
+INCONNU,10,tarbes,87671008,sncf
+INCONNU,10,argelès-sur-mer,87784231,sncf
+INCONNU,10,artix,87672212,sncf
+INCONNU,10,nice-ville,87756056,sncf
+INCONNU,11,vallorcine,87746875,sncf
+INCONNU,11,vitry-le-françois,87174276,sncf
+INCONNU,11,haybes,87172106,sncf
+INCONNU,11,charleroi-central,88720090,sncf
+INCONNU,11,mérens-les-vals,87611525,sncf
+INCONNU,11,collioure,87784256,sncf
+INCONNU,12,fépin,87172874,sncf
+INCONNU,12,andorre l'hospitalet,87611517,sncf
+INCONNU,12,port-vendres,87784264,sncf
+INCONNU,12,assat,87672162,sncf
+INCONNU,13,mourmelon-le-petit,87174409,sncf
+INCONNU,13,vireux-molhain,87172114,sncf
+INCONNU,13,porté-puymorens,87611509,sncf
+INCONNU,13,banyuls-sur-mer,87784298,sncf
+INCONNU,13,coarraze - nay,87672139,sncf
+INCONNU,13,toulouse matabiau,87611004,sncf
+INCONNU,14,reims,87171009,sncf
+INCONNU,14,aubrives,87172122,sncf
+INCONNU,14,latour-de-carol - enveitg,87611483,sncf
+INCONNU,14,cerbère,87785006,sncf
+INCONNU,15,givet,87172130,sncf
+J,1,gisors,87381244,idfm
+J,2,trie-château,87381236,idfm
+J,3,chaumont-en-vexin,87381228,idfm
+J,4,liancourt-saint-pierre,411342,idfm
+J,5,lavilletertre,87381202,idfm
+J,6,chars,87381194,idfm
+J,7,santeuil - le perchay,47949,idfm
+J,8,us,87381178,idfm
+J,9,montgeroult - courcelles,44161,idfm
+J,10,boissy-l'aillerie,87381152,idfm
+J,11,osny,87381145,idfm
+J,12,pontoise,87276139,idfm
+J,13,saint-ouen-l'aumône quartier de l'église,47955,idfm
+J,14,éragny - neuville,43079,idfm
+J,15,conflans-sainte-honorine,47447,idfm
+J,16,herblay,87381889,idfm
+J,17,la frette - montigny,43143,idfm
+J,18,cormeilles-en-parisis,87381863,idfm
+J,19,val d'argenteuil,43212,idfm
+J,20,argenteuil,87381848,idfm
+J,21,le stade,87381095,idfm
+J,22,colombes,87381087,idfm
+J,23,bois-colombes,87381079,idfm
+J,24,asnières-sur-seine,87381137,idfm
+J,27,gare saint-lazare,58566,idfm
+K,1,gare du nord,87271007,idfm
+K,7,aulnay-sous-bois,87271411,idfm
+K,11,mitry - claye,87271528,idfm
+K,12,compans,87272047,idfm
+K,13,thieux - nantouillet,47960,idfm
+K,14,dammartin - juilly - saint-mard,87271536,idfm
+K,15,le plessis-belleville,87271551,idfm
+K,16,nanteuil-le-haudouin,87271577,idfm
+K,17,ormoy-villers,87271585,idfm
+K,18,crépy-en-valois,87271593,idfm
+K1,1,montauban ville bourbon,87611244,sncf
+K1,1,saumur,87487603,sncf
+K1,1,dieppe,87415018,sncf
+K1,1,orléans,87543009,sncf
+K1,1,brest,87474007,sncf
+K1,1,château-thierry,87116582,sncf
+K1,2,montbartier,87611699,sncf
+K1,2,la ménitré,87487884,sncf
+K1,2,auffay,87415158,sncf
+K1,2,blois - chambord,87574004,sncf
+K1,2,landerneau,87474239,sncf
+K1,2,dormans,87171512,sncf
+K1,3,dieupentale,87611681,sncf
+K1,3,angers saint-laud,87484006,sncf
+K1,3,clères,87411819,sncf
+K1,3,saint-pierre-des-corps,87571240,sncf
+K1,3,landivisiau,87474270,sncf
+K1,3,épernay,87171553,sncf
+K1,4,grisolles,87611673,sncf
+K1,4,ancenis,87481192,sncf
+K1,4,montville,87411801,sncf
+K1,4,tours,87571000,sncf
+K1,4,morlaix,87474338,sncf
+K1,4,châlons-en-champagne,87174003,sncf
+K1,5,castelnau-d'estrétefonds,87611665,sncf
+K1,5,nantes,87481002,sncf
+K1,5,rouen rive droite,87411017,sncf
+K1,5,plouaret trégor,87473181,sncf
+K1,6,saint-jory,87611657,sncf
+K1,6,paris saint-lazare,87384008,sncf
+K1,6,guingamp,87473207,sncf
+K1,7,toulouse matabiau,87611004,sncf
+K1,7,saint-brieuc,87473009,sncf
+K1,8,lamballe,87473108,sncf
+K1,9,rennes,87471003,sncf
+K1+,1,le havre,87413013,sncf
+K1+,1,bellegarde,87745000,sncf
+K1+,2,bréauté - beuzeville,87413344,sncf
+K1+,2,genève cornavin,85010082,sncf
+K1+,3,yvetot,87413385,sncf
+K1+,4,rouen rive droite,87411017,sncf
+K1+,5,paris saint-lazare,87384008,sncf
+K10,1,gare du nord,87271007,sncf
+K10,2,creil,87276006,sncf
+K10,3,clermont de l'oise,87313304,sncf
+K10,4,saint-just-en-chaussée,87313270,sncf
+K10,5,longueau,87313049,sncf
+K10,6,amiens,87313874,sncf
+K11,1,grenoble,87747006,sncf
+K11,1,amiens,87313874,sncf
+K11,1,nancy,87141002,sncf
+K11,1,dieppe,87415018,sncf
+K11,2,moirans,87747329,sncf
+K11,2,longueau,87313049,sncf
+K11,2,varangéville - saint-nicolas,87141101,sncf
+K11,2,auffay,87415158,sncf
+K11,3,tullins fures,87761759,sncf
+K11,3,gare du nord,87271007,sncf
+K11,3,blainville - damelevières,87141135,sncf
+K11,3,clères,87411819,sncf
+K11,4,vinay,87761726,sncf
+K11,4,bayon,87141218,sncf
+K11,4,montville,87411801,sncf
+K11,5,saint-marcellin,87761718,sncf
+K11,5,charmes,87144055,sncf
+K11,5,rouen rive droite,87411017,sncf
+K11,6,romans - bourg-de-péage,87761650,sncf
+K11,6,châtel - nomexy,87144071,sncf
+K11,7,valence tgv rhône-alpes sud,87763029,sncf
+K11,7,thaon,87144097,sncf
+K11,8,valence ville,87761007,sncf
+K11,8,épinal,87144006,sncf
+K11,9,arches,87144410,sncf
+K11,10,pouxeux,87144428,sncf
+K11,11,éloyes,87144436,sncf
+K11,12,saint-nabord,87146217,sncf
+K11,13,remiremont,87144451,sncf
+K12,1,lille flandres,87286005,sncf
+K12,1,nantes,87481002,sncf
+K12,2,douai,87345009,sncf
+K12,2,redon,87471300,sncf
+K12,2,questembert,87476671,sncf
+K12,3,arras,87342014,sncf
+K12,3,vannes,87476606,sncf
+K12,4,longueau,87313049,sncf
+K12,4,lorient,87476002,sncf
+K12,4,auray,87476200,sncf
+K12,5,creil,87276006,sncf
+K12,5,quimper,87474098,sncf
+K12,5,hennebont,87476259,sncf
+K12,6,gare du nord,87271007,sncf
+K13,1,carcassonne,87615286,sncf
+K13,1,lons-le-saunier,87718239,sncf
+K13,1,cambrai,87345520,sncf
+K13,2,lézignan-corbières,87615112,sncf
+K13,2,domblans - voiteur,87718213,sncf
+K13,2,caudry,87345561,sncf
+K13,3,narbonne,87781104,sncf
+K13,3,saint-lothain,87718197,sncf
+K13,3,busigny,87296244,sncf
+K13,4,coursan,87781161,sncf
+K13,4,poligny,87718189,sncf
+K13,4,saint-quentin,87296004,sncf
+K13,5,béziers,87781005,sncf
+K13,5,arbois,87718155,sncf
+K13,5,compiègne,87276691,sncf
+K13,6,vias,87781260,sncf
+K13,6,mouchard,87718833,sncf
+K13,6,gare du nord,87271007,sncf
+K13,7,agde,87781278,sncf
+K13,7,arc-et-senans,87718841,sncf
+K13,8,marseillan plage,87781294,sncf
+K13,8,liesle,87718130,sncf
+K13,9,sète,87773200,sncf
+K13,9,byans,87718122,sncf
+K13,10,frontignan,87773556,sncf
+K13,10,torpes - boussières,87718114,sncf
+K13,11,vic - mireval,87773531,sncf
+K13,11,montferrand - thoraise,87718106,sncf
+K13,12,villeneuve-lès-maguelone,87773515,sncf
+K13,12,franois,87718304,sncf
+K13,13,montpellier saint-roch,87773002,sncf
+K13,13,besançon viotte,87718007,sncf
+K13,14,baillargues,87773457,sncf
+K13,14,baume-les-dames,87718460,sncf
+K13,15,lunel,87773408,sncf
+K13,15,clerval,87184622,sncf
+K13,16,vergèze - codognan,87775114,sncf
+K13,16,l'isle-sur-le-doubs,87184572,sncf
+K13,17,nîmes centre,87775007,sncf
+K13,17,montbéliard,87184523,sncf
+K13,18,héricourt,87184507,sncf
+K13,19,belfort-ville,87184002,sncf
+K14,1,lorient,87476002,sncf
+K14,1,saint-quentin,87296004,sncf
+K14,1,marseille saint-charles,87751008,sncf
+K14,2,hennebont,87476259,sncf
+K14,2,tergnier,87296442,sncf
+K14,2,vitrolles aéroport marseille p,87439554,sncf
+K14,2,sévérac,87476754,sncf
+K14,3,auray,87476200,sncf
+K14,3,miramas,87753004,sncf
+K14,3,saint-gildas-des-bois,87476762,sncf
+K14,4,vannes,87476606,sncf
+K14,4,saint-martin-de-crau,87753681,sncf
+K14,4,drefféac,87476770,sncf
+K14,5,questembert,87476671,sncf
+K14,5,arles,87753657,sncf
+K14,5,pontchâteau,87481846,sncf
+K14,6,redon,87471300,sncf
+K14,6,avignon centre,87765008,sncf
+K14,6,savenay,87481838,sncf
+K14,7,orange,87765107,sncf
+K14,7,cordemais,87481820,sncf
+K14,8,bollène la croisière,87764357,sncf
+K14,8,saint-étienne-de-montluc,87481812,sncf
+K14,9,pierrelatte,87764308,sncf
+K14,9,couëron,87481804,sncf
+K14,10,montélimar,87764001,sncf
+K14,10,la basse indre - saint-herblain,87481069,sncf
+K14,11,valence ville,87761007,sncf
+K14,11,chantenay,87481051,sncf
+K14,12,tain-l'hermitage - tournon,87761163,sncf
+K14,12,nantes,87481002,sncf
+K14,13,saint-vallier sur rhône,87761130,sncf
+K14,14,saint-rambert-d'albon,87761106,sncf
+K14,15,le péage-de-roussillon,87722678,sncf
+K14,16,saint-clair - les roches,87722652,sncf
+K14,17,vienne-gare-routière,87698803,sncf
+K14,18,lyon part dieu,87723197,sncf
+K15,1,le mans,87396002,sncf
+K15,1,mitry - claye,87271528,sncf
+K15,2,sablé-sur-sarthe,87396408,sncf
+K15,2,crépy-en-valois,87271593,sncf
+K15,3,angers saint-laud,87484006,sncf
+K15,3,villers-cotterêts,87271734,sncf
+K15,4,ancenis,87481192,sncf
+K15,4,soissons,87271817,sncf
+K15,5,nantes,87481002,sncf
+K15,5,anizy - pinon,87296566,sncf
+K15,6,laon,87296012,sncf
+K16,1,lyon part dieu,87723197,sncf
+K16,1,orléans,87543009,sncf
+K16,1,calais ville,87317263,sncf
+K16,2,bourgoin-jallieu,87723429,sncf
+K16,2,meung-sur-loire,87574137,sncf
+K16,2,boulogne sur mer,87317586,sncf
+K16,3,la tour-du-pin,87723478,sncf
+K16,3,beaugency,87574160,sncf
+K16,3,étaples - le touquet,87317065,sncf
+K16,4,pont-de-beauvoisin,87741470,sncf
+K16,4,mer,87574194,sncf
+K16,4,rang-du-fliers - verton - berck,87317057,sncf
+K16,5,lépin-le-lac - la bauche,87741439,sncf
+K16,5,blois - chambord,87574004,sncf
+K16,5,rue,87317404,sncf
+K16,6,chambéry - challes-les-eaux,87741009,sncf
+K16,6,onzain - chaumont-sur-loire,87574319,sncf
+K16,6,noyelles-sur-mer,87317396,sncf
+K16,7,amboise,87574343,sncf
+K16,7,abbeville,87317362,sncf
+K16,8,tours,87571000,sncf
+K16,8,amiens,87313874,sncf
+K16,9,longueau,87313049,sncf
+K16,10,gare du nord,87271007,sncf
+K16+,1,orléans,87543009,sncf
+K16+,2,blois - chambord,87574004,sncf
+K16+,3,saint-pierre-des-corps,87571240,sncf
+K16+,4,tours,87571000,sncf
+K2,1,cherbourg,87444877,sncf
+K2,1,rennes,87471003,sncf
+K2,1,saint-nazaire,87481705,sncf
+K2,1,châlons-en-champagne,87174003,sncf
+K2,1,clermont-ferrand,87734004,sncf
+K2,1,aix-en-provence,87751404,sncf
+K2,2,valognes,87447284,sncf
+K2,2,redon,87471300,sncf
+K2,2,pornichet,87481747,sncf
+K2,2,vitry-le-françois,87174276,sncf
+K2,2,riom - châtel-guyon,87734053,sncf
+K2,2,meyrargues,87751370,sncf
+K2,3,carentan,87447243,sncf
+K2,3,questembert,87476671,sncf
+K2,3,la baule les pins,87481697,sncf
+K2,3,saint-dizier,87175000,sncf
+K2,3,vichy,87732008,sncf
+K2,3,manosque - gréoux-les-bains,87751321,sncf
+K2,4,lison,87447219,sncf
+K2,4,vannes,87476606,sncf
+K2,4,la baule-escoublac,87481754,sncf
+K2,4,roanne,87726802,sncf
+K2,4,la brillanne - oraison,87751271,sncf
+K2,5,bayeux,87444067,sncf
+K2,5,le pouliguen,87481762,sncf
+K2,5,tarare,87721472,sncf
+K2,5,château-arnoux-saint-auban,87751230,sncf
+K2,6,caen,87444000,sncf
+K2,6,batz-sur-mer,87481770,sncf
+K2,6,lyon part dieu,87723197,sncf
+K2,6,sisteron,87751206,sncf
+K2,7,le croisic,87481788,sncf
+K2,7,lyon perrache,87722025,sncf
+K2,7,laragne,87763755,sncf
+K2,8,serres,87763722,sncf
+K2,9,veynes dévoluy,87763300,sncf
+K2,10,gap,87763003,sncf
+K2,11,chorges,87763425,sncf
+K2,12,embrun,87763466,sncf
+K2,13,mont-dauphin - guillestre,87763508,sncf
+K2,14,l'argentière les écrins,87763557,sncf
+K2,15,briançon,87763607,sncf
+K2+,1,paris saint-lazare,87384008,sncf
+K2+,1,nevers,87696005,sncf
+K2+,2,évreux normandie,87387001,sncf
+K2+,2,fourchambault,87696229,sncf
+K2+,3,bernay,87444299,sncf
+K2+,3,pougues-les-eaux,87696211,sncf
+K2+,4,lisieux,87444265,sncf
+K2+,4,la charité-sur-loire,87696195,sncf
+K2+,5,caen,87444000,sncf
+K2+,5,cosne-sur-loire,87696146,sncf
+K2+,6,bayeux,87444067,sncf
+K2+,6,briare,87696088,sncf
+K2+,7,lison,87447219,sncf
+K2+,7,gien,87684290,sncf
+K2+,8,carentan,87447243,sncf
+K2+,8,nogent-sur-vernisson,87684274,sncf
+K2+,9,valognes,87447284,sncf
+K2+,9,montargis,87684001,sncf
+K2+,10,cherbourg,87444877,sncf
+K2+,10,nemours-saint-pierre,87684126,sncf
+K2+,11,paris bercy bourg. pays d'auv.,87686667,sncf
+K20,1,amiens,87313874,sncf
+K20,2,villers-bretonneux,87313437,sncf
+K20,3,ham,87313494,sncf
+K20,4,saint-quentin,87296004,sncf
+K200,1,saint-louis,87182139,sncf
+K200,2,mulhouse,87182063,sncf
+K200,3,colmar,87182014,sncf
+K200,4,sélestat,87214056,sncf
+K200,5,strasbourg,87212027,sncf
+K21,1,abbeville,87317362,sncf
+K21,1,chambéry - challes-les-eaux,87741009,sncf
+K21,2,amiens,87313874,sncf
+K21,2,montmélian,87741181,sncf
+K21,3,pontcharra sur bréda,87747493,sncf
+K21,4,grenoble universités - gières,87747402,sncf
+K21,5,grenoble,87747006,sncf
+K21,6,moirans,87747329,sncf
+K21,7,tullins fures,87761759,sncf
+K21,8,saint-marcellin,87761718,sncf
+K21,9,saint-hilaire - saint-nazaire,87761684,sncf
+K21,10,romans - bourg-de-péage,87761650,sncf
+K21,11,valence tgv rhône-alpes sud,87763029,sncf
+K21,12,valence ville,87761007,sncf
+K21+,1,caen,87444000,sncf
+K21+,2,lisieux,87444265,sncf
+K21+,3,bernay,87444299,sncf
+K21+,4,évreux normandie,87387001,sncf
+K21+,5,paris saint-lazare,87384008,sncf
+K23,1,annecy,87746008,sncf
+K23,2,rumilly,87746149,sncf
+K23,3,albens,87746115,sncf
+K23,4,aix-les-bains le revard,87741132,sncf
+K23,5,ambérieu-en-bugey,87743716,sncf
+K23,6,lyon part dieu,87723197,sncf
+K24,1,avignon centre,87765008,sncf
+K24,2,sorgues - châteauneuf-du-pape,87765206,sncf
+K24,3,courthézon,87765180,sncf
+K24,4,orange,87765107,sncf
+K24,5,bollène la croisière,87764357,sncf
+K24,6,pierrelatte,87764308,sncf
+K24,7,donzère,87764290,sncf
+K24,8,montélimar,87764001,sncf
+K24,9,loriol,87761262,sncf
+K24,10,livron,87761247,sncf
+K24,11,valence ville,87761007,sncf
+K24,12,tain-l'hermitage - tournon,87761163,sncf
+K24,13,saint-vallier sur rhône,87761130,sncf
+K24,14,saint-rambert-d'albon,87761106,sncf
+K24,15,le péage-de-roussillon,87722678,sncf
+K24,16,saint-clair - les roches,87722652,sncf
+K24,17,vienne-gare-routière,87698803,sncf
+K24,18,lyon jean macé,87282624,sncf
+K24,19,lyon perrache,87722025,sncf
+K24,20,lyon vaise,87721001,sncf
+K24,21,saint-germain-au-mont-d'or,87721282,sncf
+K24,22,anse,87721324,sncf
+K24,23,villefranche-sur-saône,87721332,sncf
+K24,24,saint-georges-de-reneins,87721340,sncf
+K24,25,belleville sur sâone,87721357,sncf
+K24,26,romanèche-thorins-maison blanche,87725739,sncf
+K24,27,pontanevaux,87725721,sncf
+K24,28,crêches-sur-saône,87725713,sncf
+K24,29,mâcon,87725689,sncf
+K3,1,le mans,87396002,sncf
+K3,1,lyon part dieu,87723197,sncf
+K3,1,rennes,87471003,sncf
+K3,1,portbou,71793150,sncf
+K3,2,connerré - beillé,87396309,sncf
+K3,2,aix-les-bains le revard,87741132,sncf
+K3,2,montreuil-sur-ille,87478032,sncf
+K3,2,cerbère,87785006,sncf
+K3,3,la ferté-bernard,87396325,sncf
+K3,3,chambéry - challes-les-eaux,87741009,sncf
+K3,3,combourg,87478057,sncf
+K3,3,banyuls-sur-mer,87784298,sncf
+K3,4,nogent-le-rotrou,87394296,sncf
+K3,4,dol-de-bretagne,87478073,sncf
+K3,4,port-vendres,87784264,sncf
+K3,5,la loupe,87394254,sncf
+K3,5,la gouesnière - cancale,87478099,sncf
+K3,5,collioure,87784256,sncf
+K3,6,courville-sur-eure,87394221,sncf
+K3,6,saint-malo,87478107,sncf
+K3,6,argelès-sur-mer,87784231,sncf
+K3,7,chartres,87394007,sncf
+K3,7,elne,87784207,sncf
+K3,8,maintenon,87394130,sncf
+K3,8,perpignan,87784009,sncf
+K3,9,épernon,87394114,sncf
+K3,9,rivesaltes,87784173,sncf
+K3,10,rambouillet,87393314,sncf
+K3,10,salses,87784157,sncf
+K3,11,versailles chantiers,87393009,sncf
+K3,11,leucate la franqui,87781088,sncf
+K3,12,paris montparnasse,87391011,sncf
+K3,12,port-la-nouvelle,87781062,sncf
+K3,13,narbonne,87781104,sncf
+K3,14,lézignan-corbières,87615112,sncf
+K3,15,carcassonne,87615286,sncf
+K3,16,bram,87615054,sncf
+K3,17,castelnaudary,87615039,sncf
+K3,18,villefranche-de-lauragais,87615013,sncf
+K3,19,baziège,87611723,sncf
+K3,20,escalquens,87611707,sncf
+K3,21,labège innopole,87612002,sncf
+K3,22,montaudran,87612010,sncf
+K3,23,toulouse matabiau,87611004,sncf
+K3+,1,trouville - deauville,87444372,sncf
+K3+,2,pont-l'évêque,87444349,sncf
+K3+,3,lisieux,87444265,sncf
+K3+,4,rouen rive droite,87411017,sncf
+K30,1,le mans,87396002,sncf
+K30,2,écommoy,87396564,sncf
+K30,3,château-du-loir,87396606,sncf
+K30,4,saint-paterne,87571554,sncf
+K30,5,tours,87571000,sncf
+K31,1,strasbourg,87212027,sncf
+K31,1,lyon part dieu,87723197,sncf
+K31,2,nancy,87141002,sncf
+K31,2,bourgoin-jallieu,87723429,sncf
+K31,3,la tour-du-pin,87723478,sncf
+K31,4,pont-de-beauvoisin,87741470,sncf
+K31,5,lépin-le-lac - la bauche,87741439,sncf
+K31,6,chambéry - challes-les-eaux,87741009,sncf
+K31,7,montmélian,87741181,sncf
+K31,8,saint-pierre-d'albigny,87741223,sncf
+K31,9,saint-avre - la chambre,87741306,sncf
+K31,10,saint-jean-de-maurienne arvan,87742320,sncf
+K31,11,saint-michel - valloire,87742361,sncf
+K31,12,modane,87742007,sncf
+K32,1,metz,87192039,sncf
+K32,2,strasbourg,87212027,sncf
+K33,1,oyonnax,87743534,sncf
+K33,2,bellignat,87743526,sncf
+K33,3,brion - montréal-la-cluse gare,87131961,sncf
+K33,4,nurieux gare,87743351,sncf
+K33,5,cize - bolozon,87743344,sncf
+K33,6,simandre-sur-suran,87743336,sncf
+K33,7,villereversure,87743328,sncf
+K33,8,ceyzériat,87743302,sncf
+K33,9,bourg-en-bresse,87743005,sncf
+K33,10,ambérieu-en-bugey,87743716,sncf
+K33,11,lyon part dieu,87723197,sncf
+K33,12,lyon perrache,87722025,sncf
+K34,1,valence ville,87761007,sncf
+K34,2,livron,87761247,sncf
+K34,3,loriol,87761262,sncf
+K34,4,montélimar,87764001,sncf
+K34,5,donzère,87764290,sncf
+K34,6,pierrelatte,87764308,sncf
+K34,7,bollène la croisière,87764357,sncf
+K34,8,orange,87765107,sncf
+K34,9,courthézon,87765180,sncf
+K34,10,bédarrides,87765198,sncf
+K34,11,sorgues - châteauneuf-du-pape,87765206,sncf
+K34,12,avignon centre,87765008,sncf
+K34,13,arles,87753657,sncf
+K34,14,saint-martin-de-crau,87753681,sncf
+K34,15,miramas,87753004,sncf
+K34,16,saint-chamas,87753202,sncf
+K34,17,rognac,87753251,sncf
+K34,18,vitrolles aéroport marseille p,87439554,sncf
+K34,19,pas des lanciers,87753285,sncf
+K34,20,l'estaque,87751602,sncf
+K34,21,marseille saint-charles,87751008,sncf
+K39,1,caen,87444000,sncf
+K39,1,tours,87571000,sncf
+K39,2,mézidon - canon,87444208,sncf
+K39,2,château-du-loir,87396606,sncf
+K39,3,saint-pierre-sur-dives,87444216,sncf
+K39,3,écommoy,87396564,sncf
+K39,4,argentan,87444539,sncf
+K39,5,surdon,87444562,sncf
+K39,6,sées,87444695,sncf
+K39,7,alençon,87444711,sncf
+K39,8,vivoin - beaumont,87396077,sncf
+K39,9,montbizot,87396044,sncf
+K39,10,le mans,87396002,sncf
+K4,1,pierrelatte,87764308,sncf
+K4,1,rennes,87471003,sncf
+K4,1,dreux,87393488,sncf
+K4,1,valence ville,87761007,sncf
+K4,1,troyes,87118000,sncf
+K4,1,paris montparnasse,87391011,sncf
+K4,2,montélimar,87764001,sncf
+K4,2,vitré,87471508,sncf
+K4,2,nonancourt,87393553,sncf
+K4,2,livron,87761247,sncf
+K4,2,romilly-sur-seine,87118158,sncf
+K4,3,valence gare routière,87556506,sncf
+K4,3,laval,87478404,sncf
+K4,3,verneuil-sur-avre,87393595,sncf
+K4,3,loriol,87761262,sncf
+K4,3,nogent-sur-seine,87118190,sncf
+K4,4,sablé-sur-sarthe,87396408,sncf
+K4,4,l'aigle,87444638,sncf
+K4,4,montélimar,87764001,sncf
+K4,4,paris est,87113001,sncf
+K4,5,angers saint-laud,87484006,sncf
+K4,5,surdon,87444562,sncf
+K4,5,donzère,87764290,sncf
+K4,6,ancenis,87481192,sncf
+K4,6,argentan,87444539,sncf
+K4,6,sainte-gauburge,87444604,sncf
+K4,7,nantes,87481002,sncf
+K4,7,briouze,87448084,sncf
+K4,7,bollène la croisière,87764357,sncf
+K4,8,flers,87448001,sncf
+K4,8,orange,87765107,sncf
+K4,9,vire,87448159,sncf
+K4,9,courthézon,87765180,sncf
+K4,10,villedieu-les-poêles,87447698,sncf
+K4,10,bédarrides,87765198,sncf
+K4,11,folligny,87447649,sncf
+K4,11,sorgues - châteauneuf-du-pape,87765206,sncf
+K4,12,granville,87447680,sncf
+K4,12,avignon centre,87765008,sncf
+K4,13,arles,87753657,sncf
+K4,14,saint-martin-de-crau,87753681,sncf
+K4,15,miramas,87753004,sncf
+K4,16,saint-chamas,87753202,sncf
+K4,17,rognac,87753251,sncf
+K4,18,vitrolles aéroport marseille p,87439554,sncf
+K4,19,pas des lanciers,87753285,sncf
+K4,20,l'estaque,87751602,sncf
+K4,21,marseille saint-charles,87751008,sncf
+K40,1,cambrai,87345520,sncf
+K40,2,caudry,87345561,sncf
+K40,3,busigny,87296244,sncf
+K40,4,bohain,87296269,sncf
+K40,5,fresnoy-le-grand,87296293,sncf
+K40,6,saint-quentin,87296004,sncf
+K41,1,lyon part dieu,87723197,sncf
+K41,2,bourgoin-jallieu,87723429,sncf
+K41,3,la tour-du-pin,87723478,sncf
+K41,4,pont-de-beauvoisin,87741470,sncf
+K41,5,lépin-le-lac - la bauche,87741439,sncf
+K41,6,chambéry - challes-les-eaux,87741009,sncf
+K41,7,montmélian,87741181,sncf
+K41,8,saint-pierre-d'albigny,87741223,sncf
+K41,9,albertville,87741645,sncf
+K41,10,moûtiers-salins-brides-les-b.,87741728,sncf
+K41,11,aime - la plagne,87741769,sncf
+K41,12,landry,87741777,sncf
+K41,13,bourg-saint-maurice,87741793,sncf
+K43,1,lyon part dieu,87723197,sncf
+K43,2,ambérieu-en-bugey,87743716,sncf
+K43,3,tenay - hauteville,87743757,sncf
+K43,4,culoz,87741074,sncf
+K43,5,seyssel - corbonod,87745828,sncf
+K43,6,bellegarde,87745000,sncf
+K43,7,valleiry,87745414,sncf
+K43,8,saint-julien-en-genevois,87745430,sncf
+K43,9,annemasse,87745497,sncf
+K43,10,reignier,87746511,sncf
+K43,11,la roche-sur-foron,87746305,sncf
+K43,12,saint-pierre-en-faucigny,87746313,sncf
+K43,13,bonneville,87746339,sncf
+K43,14,marignier,87746347,sncf
+K43,15,cluses,87746370,sncf
+K43,16,magland,87746412,sncf
+K43,17,sallanches - combloux - megève,87746438,sncf
+K43,18,saint-gervais-les-bains-le fayet,87746479,sncf
+K44,1,valence ville,87761007,sncf
+K44,1,douai,87345009,sncf
+K44,2,tain-l'hermitage - tournon,87761163,sncf
+K44,2,arras,87342014,sncf
+K44,3,saint-vallier sur rhône,87761130,sncf
+K44,4,saint-rambert-d'albon,87761106,sncf
+K44,5,le péage-de-roussillon,87722678,sncf
+K44,6,saint-clair - les roches,87722652,sncf
+K44,7,vienne-gare-routière,87698803,sncf
+K44,8,lyon jean macé,87282624,sncf
+K44,9,lyon perrache,87722025,sncf
+K45,1,dijon,87713040,sncf
+K45,1,rouen rive droite,87411017,sncf
+K45,2,is-sur-tille,87713859,sncf
+K45,2,morgny,87411439,sncf
+K45,3,culmont - chalindrey,87142125,sncf
+K45,3,montérolier - buchy,87411454,sncf
+K45,4,neufchâteau,87141291,sncf
+K45,4,serqueux,87411470,sncf
+K45,5,nancy,87141002,sncf
+K45,5,abancourt,87313759,sncf
+K45,6,poix-de-picardie,87313395,sncf
+K45,7,saint-roch,87313080,sncf
+K45,8,amiens,87313874,sncf
+K45,9,corbie,87313056,sncf
+K45,10,albert,87313072,sncf
+K45,11,achiet,87342048,sncf
+K45,12,arras,87342014,sncf
+K45,13,douai,87345009,sncf
+K45,14,lille flandres,87286005,sncf
+K5,1,troyes,87118000,sncf
+K5,1,nantes,87481002,sncf
+K5,1,épinal,87144006,sncf
+K5,2,vendeuvre,87118257,sncf
+K5,2,rennes,87471003,sncf
+K5,2,charmes,87144055,sncf
+K5,3,bar-sur-aube,87118299,sncf
+K5,3,bayon,87141218,sncf
+K5,4,chaumont,87142000,sncf
+K5,4,blainville - damelevières,87141135,sncf
+K5,5,langres,87142091,sncf
+K5,5,nancy,87141002,sncf
+K5,6,culmont - chalindrey,87142125,sncf
+K5,7,is-sur-tille,87713859,sncf
+K5,8,dijon porte neuve,87713008,sncf
+K5,9,dijon,87713040,sncf
+K5+,1,austerlitz,87547000,sncf
+K5+,2,les aubrais,87543017,sncf
+K5+,3,salbris,87543165,sncf
+K5+,4,vierzon,87576009,sncf
+K5+,5,bourges,87576207,sncf
+K50,1,lille flandres,87286005,sncf
+K50,2,lille centre hospitalier régional,87109306,sncf
+K50,3,la bassée,87342436,sncf
+K50,4,béthune,87342006,sncf
+K51,1,lille flandres,87286005,sncf
+K51,2,lille porte de douai,87287250,sncf
+K51,3,lille centre hospitalier régional,87109306,sncf
+K51,4,wavrin,87286419,sncf
+K51,5,don - sainghin,87286435,sncf
+K51,6,bauvin - provin,87345280,sncf
+K51,7,meurchin,87345272,sncf
+K51,8,pont-à-vendin,87345264,sncf
+K51,9,sallaumines,87345215,sncf
+K51,10,lens,87345025,sncf
+K52,1,hazebrouck,87286302,sncf
+K52,2,berguette - isbergues,87342279,sncf
+K52,3,lillers,87342238,sncf
+K52,4,béthune,87342006,sncf
+K52,5,noeux-les-mines,87342139,sncf
+K52,6,bully - grenay,87342105,sncf
+K52,7,lens,87345025,sncf
+K52,8,avion,87342584,sncf
+K52,9,arras,87342014,sncf
+K54,1,valence ville,87761007,sncf
+K54,2,tain-l'hermitage - tournon,87761163,sncf
+K54,3,saint-vallier sur rhône,87761130,sncf
+K54,4,saint-rambert-d'albon,87761106,sncf
+K54,5,le péage-de-roussillon,87722678,sncf
+K54,6,saint-clair - les roches,87722652,sncf
+K54,7,vienne-gare-routière,87698803,sncf
+K54,8,lyon part dieu,87723197,sncf
+K59,1,longwy,87194001,sncf
+K59,2,rodange,82009407,sncf
+K6,1,étang-sur-arroux,87694141,sncf
+K6,1,paris est,87113001,sncf
+K6,1,toulon,87755009,sncf
+K6,1,grenoble,87747006,sncf
+K6,2,luzy,87696534,sncf
+K6,2,nogent-sur-seine,87118190,sncf
+K6,2,ollioules - sanary-sur-mer,87755231,sncf
+K6,2,voiron,87747287,sncf
+K6,3,cercy-la-tour,87696492,sncf
+K6,3,romilly-sur-seine,87118158,sncf
+K6,3,la ciotat-ceyreste,87751784,sncf
+K6,3,la tour-du-pin,87723478,sncf
+K6,4,decize,87696484,sncf
+K6,4,troyes,87118000,sncf
+K6,4,aubagne,87751750,sncf
+K6,4,bourgoin-jallieu,87723429,sncf
+K6,5,béard,87696468,sncf
+K6,5,vendeuvre,87118257,sncf
+K6,5,marseille blancarde,87751081,sncf
+K6,5,la verpillière,87723395,sncf
+K6,6,imphy,87696450,sncf
+K6,6,bar-sur-aube,87118299,sncf
+K6,6,marseille saint-charles,87751008,sncf
+K6,6,lyon part dieu,87723197,sncf
+K6,7,nevers le banlay,87559070,sncf
+K6,7,chaumont,87142000,sncf
+K6,8,les perrières,87691600,sncf
+K6,8,langres,87142091,sncf
+K6,9,nevers,87696005,sncf
+K6,9,culmont - chalindrey,87142125,sncf
+K6+,1,tours,87571000,sncf
+K6+,2,saint-pierre-des-corps,87571240,sncf
+K6+,3,amboise,87574343,sncf
+K6+,4,onzain - chaumont-sur-loire,87574319,sncf
+K6+,5,blois - chambord,87574004,sncf
+K6+,6,les aubrais,87543017,sncf
+K6+,7,austerlitz,87547000,sncf
+K60,1,maubeuge,87295006,sncf
+K60,2,aulnoye-aymeries,87295600,sncf
+K61,1,charleville-mézières,87172007,sncf
+K61,2,mon idée,87754549,sncf
+K61,2,anor,87295055,sncf
+K61,3,hirson,87295063,sncf
+K61,3,fourmies,87295048,sncf
+K61,4,sains-du-nord,87295709,sncf
+K61,5,avesnes-sur-helpe,87295733,sncf
+K61,6,aulnoye-aymeries,87295600,sncf
+K64,1,valence ville,87761007,sncf
+K64,2,tain-l'hermitage - tournon,87761163,sncf
+K64,3,saint-vallier sur rhône,87761130,sncf
+K64,4,saint-rambert-d'albon,87761106,sncf
+K64,5,le péage-de-roussillon,87722678,sncf
+K64,6,saint-clair - les roches,87722652,sncf
+K64,7,vienne-gare-routière,87698803,sncf
+K64,8,lyon part dieu,87723197,sncf
+K7,1,marseille saint-charles,87751008,sncf
+K7,1,lyon part dieu,87723197,sncf
+K7,2,vitrolles aéroport marseille p,87439554,sncf
+K7,2,saint-germain-au-mont-d'or,87721282,sncf
+K7,3,rognac,87753251,sncf
+K7,3,villefranche-sur-saône,87721332,sncf
+K7,4,miramas,87753004,sncf
+K7,4,belleville sur sâone,87721357,sncf
+K7,5,mâcon,87725689,sncf
+K7,6,tournus,87725622,sncf
+K7,7,chalon-sur-saône,87725002,sncf
+K7,8,chagny,87713578,sncf
+K7,9,beaune,87713545,sncf
+K7,10,dijon,87713040,sncf
+K70,1,lille flandres,87286005,sncf
+K70,2,armentières,87286146,sncf
+K70,3,bailleul,87286179,sncf
+K70,4,hazebrouck,87286302,sncf
+K70,5,cassel,87281139,sncf
+K70,6,arnèke,87281121,sncf
+K70,7,esquelbecq,87281113,sncf
+K70,8,bergues,87281105,sncf
+K70,9,dunkerque,87281006,sncf
+K71,1,saint-omer,87281444,sncf
+K71,2,hazebrouck,87286302,sncf
+K71,3,bailleul,87286179,sncf
+K71,4,armentières,87286146,sncf
+K71,5,lille flandres,87286005,sncf
+K72,1,dijon,87713040,sncf
+K72,2,is-sur-tille,87713859,sncf
+K72,3,culmont - chalindrey,87142125,sncf
+K72,4,langres,87142091,sncf
+K72,5,chaumont,87142000,sncf
+K72,6,froncles,87142240,sncf
+K72,7,joinville,87175091,sncf
+K72,8,saint-dizier,87175000,sncf
+K72,9,vitry-le-françois,87174276,sncf
+K72,10,châlons-en-champagne,87174003,sncf
+K72,11,mourmelon-le-petit,87174409,sncf
+K72,12,sept-saulx,87171645,sncf
+K72,13,val-de-vesle,87171611,sncf
+K72,14,prunay,87171629,sncf
+K72,15,reims,87171009,sncf
+K8,1,montpellier saint-roch,87773002,sncf
+K8,1,la roche-sur-yon,87486019,sncf
+K8,2,frontignan,87773556,sncf
+K8,2,belleville-vendée,87486142,sncf
+K8,3,sète,87773200,sncf
+K8,3,l'herbergement - les brouzils,87486126,sncf
+K8,4,agde,87781278,sncf
+K8,4,montaigu,87481465,sncf
+K8,5,béziers,87781005,sncf
+K8,5,clisson,87481440,sncf
+K8,6,nantes,87481002,sncf
+K8+,1,les aubrais,87543017,sncf
+K8+,2,blois - chambord,87574004,sncf
+K8+,3,tours,87571000,sncf
+K8+,4,saint-pierre-des-corps,87571240,sncf
+K80,1,lille flandres,87286005,sncf
+K80,2,croix - wasquehal,87286716,sncf
+K80,3,croix l'allumette,87281055,sncf
+K80,4,roubaix,87286732,sncf
+K80,5,tourcoing,87286542,sncf
+K80,6,mouscron,88857040,sncf
+K80,7,courtrai,88960080,sncf
+K82,1,charleroi-central,88720090,sncf
+K82,2,marchienne-zone,88718528,sncf
+K82,3,landelies,88718379,sncf
+K82,4,hourpes,88718296,sncf
+K82,5,thuin,88718114,sncf
+K82,6,lobbes,88717124,sncf
+K82,7,fontaine-valmont,88716886,sncf
+K82,8,labuissiere,88716704,sncf
+K82,9,solre-sur-sambre,88716621,sncf
+K82,10,erquelinnes-village,88716472,sncf
+K82,11,erquelinnes,88716050,sncf
+K82,12,maubeuge,87295006,sncf
+K9,1,la rochelle,87485003,sncf
+K9,1,béziers,87781005,sncf
+K9,1,narbonne,87781104,sncf
+K9,2,luçon,87486258,sncf
+K9,2,agde,87781278,sncf
+K9,3,la roche-sur-yon,87486019,sncf
+K9,3,sète,87773200,sncf
+K9,4,nantes,87481002,sncf
+K9,4,frontignan,87773556,sncf
+K9,5,montpellier saint-roch,87773002,sncf
+K9,6,baillargues,87773457,sncf
+K9,7,lunel,87773408,sncf
+K9,8,vergèze - codognan,87775114,sncf
+K9,9,nîmes centre,87775007,sncf
+K9,10,nîmes pont du gard,87703975,sncf
+K9,11,tarascon-sur-rhône,87765354,sncf
+K9,12,arles,87753657,sncf
+K9,13,saint-martin-de-crau,87753681,sncf
+K9,14,miramas,87753004,sncf
+K9,15,rognac,87753251,sncf
+K9,16,vitrolles aéroport marseille p,87439554,sncf
+K9,17,marseille saint-charles,87751008,sncf
+K90+,1,dunkerque,87281006,sncf
+K90+,2,lille europe,87223263,sncf
+K92+,1,arras,87342014,sncf
+K92+,2,lille europe,87223263,sncf
+K92+,3,calais - fréthun,87281071,sncf
+K94+,1,calais - fréthun,87281071,sncf
+K94+,2,boulogne sur mer,87317586,sncf
+L,1,gare saint-lazare,58566,idfm
+L,2,pont cardinet,45493,idfm
+L,3,clichy - levallois,43112,idfm
+L,4,asnières-sur-seine,87381137,idfm
+L,5,bécon les bruyères,47923,idfm
+L,6,courbevoie,87382200,idfm
+L,7,la défense,87382218,idfm
+L,8,puteaux,87382382,idfm
+L,9,suresnes mont valérien,43205,idfm
+L,10,le val d'or,422065,idfm
+L,11,saint-cloud,43196,idfm
+L,12,garches - marnes-la-coquette,47770,idfm
+L,13,vaucresson,87382267,idfm
+L,14,la celle-saint-cloud,47880,idfm
+L,15,bougival,87382440,idfm
+L,16,louveciennes,87382457,idfm
+L,17,marly-le-roi,87382465,idfm
+L,18,l'étang-la-ville,87382473,idfm
+L,19,saint-nom-la-bretèche forêt de marly,47954,idfm
+L1,1,coppet,85010231,sncf
+L1,2,tannay,85010157,sncf
+L1,3,mies,85010140,sncf
+L1,4,pont-céard,85010132,sncf
+L1,5,versoix,85010223,sncf
+L1,6,creux-de-genthod,85010124,sncf
+L1,7,genthod-bellevue,85010215,sncf
+L1,8,les tuileries,85010116,sncf
+L1,9,chambésy,85010207,sncf
+L1,10,genève-sécheron,85162834,sncf
+L1,11,genève cornavin,85010082,sncf
+L1,12,lancy-pont-rouge,85161554,sncf
+L1,13,lancy-bachet,85171421,sncf
+L1,14,genève-champel,85162727,sncf
+L1,15,genève-eaux-vives,85162735,sncf
+L1,16,chêne-bourg,85162743,sncf
+L1,17,annemasse,87745497,sncf
+L1,18,machilly,87745588,sncf
+L1,19,bons-en-chablais,87745596,sncf
+L1,20,perrignier,87745620,sncf
+L1,21,thonon-les-bains,87745646,sncf
+L1,22,évian-les-bains,87745679,sncf
+L12,1,angoulême,87583005,sncf
+L12,2,luxé,87583823,sncf
+L12,3,ruffec,87583849,sncf
+L12,4,saint-saviol,87575365,sncf
+L12,5,épanvilliers,87575357,sncf
+L12,6,anché - voulon,87575332,sncf
+L12,7,vivonne,87575290,sncf
+L12,8,iteuil,87577403,sncf
+L12,9,ligugé,87575274,sncf
+L12,10,poitiers,87575001,sncf
+L12+,1,poitiers,87575001,sncf
+L12+,2,chasseneuil-du-poitou,87575225,sncf
+L12+,3,futuroscope,87324095,sncf
+L12+,4,jaunay-clan,87575217,sncf
+L12+,5,dissay,87575191,sncf
+L12+,6,la tricherie,87575183,sncf
+L12+,7,naintré les barres,87575175,sncf
+L12+,8,nerpuy,87575167,sncf
+L12+,9,châtellerault,87575142,sncf
+L13,1,libourne,87584052,sncf
+L13,2,saint-denis-de-pile,87584508,sncf
+L13,3,coutras,87584516,sncf
+L13,4,les églisottes,87584532,sncf
+L13,5,saint-aigulin - la roche-chalais,87584540,sncf
+L13,6,chalais,87583690,sncf
+L13,7,montmoreau,87583674,sncf
+L13,8,la couronne charente,87583617,sncf
+L13,9,angoulême,87583005,sncf
+L14,1,niort,87485300,sncf
+L14,2,prin-deyrançon,87485268,sncf
+L14,3,mauzé,87485250,sncf
+L15,1,la rochelle porte dauphine,87437798,sncf
+L15,2,la rochelle,87485003,sncf
+L15,3,aytré plage,87437806,sncf
+L15,4,angoulins sur mer,87485102,sncf
+L15,5,châtelaillon,87485110,sncf
+L15,6,saint-laurent-de-la-prée - fouras,87485136,sncf
+L15,7,rochefort,87485144,sncf
+L15,8,tonnay-charente,87485151,sncf
+L15,9,bords,87491019,sncf
+L15,10,saint-savinien,87491035,sncf
+L15,11,saintes,87491001,sncf
+L16,1,saintes,87491001,sncf
+L16,2,cognac,87491449,sncf
+L16,3,jarnac,87491472,sncf
+L16,4,châteauneuf-sur-charente,87491506,sncf
+L16,5,angoulême,87583005,sncf
+L17,1,niort,87485300,sncf
+L17,2,fors,87485326,sncf
+L17,3,marigny,87485334,sncf
+L17,4,beauvoir-sur-niort,87485342,sncf
+L17,5,prissé-la-charrière,87485359,sncf
+L17,6,villeneuve-la-comtesse,87491258,sncf
+L17,7,loulay,87491290,sncf
+L17,8,saint-jean-d'angély,87491357,sncf
+L17,9,saint-hilaire - brizambourg,87491324,sncf
+L17,10,saintes,87491001,sncf
+L17,11,saujon,87491811,sncf
+L17,12,royan,87491803,sncf
+L18,1,limoges bénédictins,87592006,sncf
+L18,2,limoges montjovis,87592022,sncf
+L18,3,aixe-sur-vienne,87592667,sncf
+L18,4,saint-victurnien,87592683,sncf
+L18,5,saint-brice-sur-vienne,87592691,sncf
+L18,6,saint-junien,87592709,sncf
+L18,7,saillat - chassenon,87592717,sncf
+L2,1,coppet,85010231,sncf
+L2,2,tannay,85010157,sncf
+L2,3,mies,85010140,sncf
+L2,4,pont-céard,85010132,sncf
+L2,5,versoix,85010223,sncf
+L2,6,creux-de-genthod,85010124,sncf
+L2,7,genthod-bellevue,85010215,sncf
+L2,8,les tuileries,85010116,sncf
+L2,9,chambésy,85010207,sncf
+L2,10,genève-sécheron,85162834,sncf
+L2,11,genève cornavin,85010082,sncf
+L2,12,lancy-pont-rouge,85161554,sncf
+L2,13,lancy-bachet,85171421,sncf
+L2,14,genève-champel,85162727,sncf
+L2,15,genève-eaux-vives,85162735,sncf
+L2,16,chêne-bourg,85162743,sncf
+L2,17,annemasse,87745497,sncf
+L2,18,reignier,87746511,sncf
+L2,19,la roche-sur-foron,87746305,sncf
+L2,20,groisy - thorens - la caille,87746248,sncf
+L2,21,pringy,87174268,sncf
+L2,22,annecy,87746008,sncf
+L21,1,la souterraine,87592378,sncf
+L21,2,fromental,87592360,sncf
+L21,3,bersac,87592352,sncf
+L21,4,saint-sulpice-laurière,87592345,sncf
+L21,5,la jonchère,87592337,sncf
+L21,6,ambazac,87592311,sncf
+L21,7,les bardys,87592048,sncf
+L21,8,limoges bénédictins,87592006,sncf
+L22,1,limoges bénédictins,87592006,sncf
+L22,2,solignac - le vigen,87592246,sncf
+L22,3,pierre-buffière,87592253,sncf
+L22,4,magnac - vicq,87592279,sncf
+L22,5,saint-germain-les-belles,87592287,sncf
+L22,6,la porcherie,87592295,sncf
+L22,7,masseret,87594820,sncf
+L22,8,uzerche,87594200,sncf
+L22,9,vigeois,87594218,sncf
+L22,10,allassac,87594234,sncf
+L22,11,brive-la-gaillarde,87594002,sncf
+L23,1,limoges bénédictins,87592006,sncf
+L23,2,l'aiguille,87592634,sncf
+L23,3,nexon,87592725,sncf
+L23,4,la meyze,87592808,sncf
+L23,5,saint-yrieix,87592824,sncf
+L24,1,le dorat,87592543,sncf
+L24,2,bellac,87592485,sncf
+L24,3,nantiat,87592444,sncf
+L24,4,limoges bénédictins,87592006,sncf
+L25,1,limoges bénédictins,87592006,sncf
+L25,2,ambazac,87592311,sncf
+L25,3,saint-sulpice-laurière,87592345,sncf
+L25,4,marsac,87597625,sncf
+L25,5,vieilleville,87597633,sncf
+L25,6,montaigut,87597674,sncf
+L25,7,guéret,87597609,sncf
+L25,8,parsac - gouzon,87597724,sncf
+L25,9,montluçon,87641001,sncf
+L26,1,limoges bénédictins,87592006,sncf
+L26,2,saint-priest-taurion,87592055,sncf
+L26,3,brignac,87592063,sncf
+L26,4,saint-léonard-de-noblat,87592071,sncf
+L26,5,saint-denis-des-murs,87592097,sncf
+L26,6,châteauneuf - bujaleuf,87592105,sncf
+L26,7,eymoutiers vassivière,87592121,sncf
+L26,8,lacelle corrèze,87592147,sncf
+L26,9,bugeat,87592162,sncf
+L26,10,pérols-sur-vézère,87592170,sncf
+L26,11,jassonneix,87594085,sncf
+L26,12,meymac,87594275,sncf
+L26,13,ussel,87594093,sncf
+L27,1,brive-la-gaillarde,87594002,sncf
+L27,2,aubazines - saint-hilaire,87594465,sncf
+L27,3,cornil,87594481,sncf
+L27,4,tulle,87594499,sncf
+L27,5,corrèze,87594119,sncf
+L27,6,montaignac,87594135,sncf
+L27,7,égletons,87594168,sncf
+L27,8,meymac,87594275,sncf
+L27,9,ussel,87594093,sncf
+L3,1,coppet,85010231,sncf
+L3,2,tannay,85010157,sncf
+L3,3,mies,85010140,sncf
+L3,4,pont-céard,85010132,sncf
+L3,5,versoix,85010223,sncf
+L3,6,creux-de-genthod,85010124,sncf
+L3,7,genthod-bellevue,85010215,sncf
+L3,8,les tuileries,85010116,sncf
+L3,9,chambésy,85010207,sncf
+L3,10,genève-sécheron,85162834,sncf
+L3,11,genève cornavin,85010082,sncf
+L3,12,lancy-pont-rouge,85161554,sncf
+L3,13,lancy-bachet,85171421,sncf
+L3,14,genève-champel,85162727,sncf
+L3,15,genève-eaux-vives,85162735,sncf
+L3,16,chêne-bourg,85162743,sncf
+L3,17,annemasse,87745497,sncf
+L3,18,reignier,87746511,sncf
+L3,19,la roche-sur-foron,87746305,sncf
+L3,20,saint-pierre-en-faucigny,87746313,sncf
+L3,21,bonneville,87746339,sncf
+L3,22,marignier,87746347,sncf
+L3,23,cluses,87746370,sncf
+L3,24,magland,87746412,sncf
+L3,25,sallanches - combloux - megève,87746438,sncf
+L3,26,saint-gervais-les-bains-le fayet,87746479,sncf
+L31,1,limoges bénédictins,87592006,sncf
+L31,2,nexon,87592725,sncf
+L31,3,bussière-galant,87592741,sncf
+L31,4,la coquille,87592501,sncf
+L31,5,thiviers,87595124,sncf
+L31,6,négrondes,87595132,sncf
+L31,7,agonac,87595157,sncf
+L31,8,château-l'évêque,87595165,sncf
+L31,9,périgueux,87595009,sncf
+L32,1,brive-la-gaillarde,87594002,sncf
+L32,2,aubazines - saint-hilaire,87594465,sncf
+L32,3,cornil,87594481,sncf
+L32,4,tulle,87594499,sncf
+L33,1,bergerac,87584268,sncf
+L33,2,lamonzie-saint-martin,87584243,sncf
+L33,3,gardonne,87584235,sncf
+L33,4,sainte-foy-la-grande,87584193,sncf
+L33,5,saint-antoine-de-breuilh,87584201,sncf
+L33,6,vélines,87584177,sncf
+L33,7,lamothe-montravel,87584151,sncf
+L33,8,castillon,87584136,sncf
+L33,9,saint-émilion,87584102,sncf
+L33,10,libourne,87584052,sncf
+L34,1,monsempron-libos,87586453,sncf
+L34,2,sauveterre-la-lémance,87586495,sncf
+L34,3,villefranche-du-périgord,87595892,sncf
+L34,4,belvès,87595876,sncf
+L34,5,siorac-en-périgord,87595769,sncf
+L34,6,le buisson,87595751,sncf
+L34,7,le bugue,87595744,sncf
+L34,8,les eyzies,87595736,sncf
+L34,9,périgueux,87595009,sncf
+L4,1,annemasse,87745497,sncf
+L4,2,chêne-bourg,85162743,sncf
+L4,3,genève-eaux-vives,85162735,sncf
+L4,4,genève-champel,85162727,sncf
+L4,5,lancy-bachet,85171421,sncf
+L4,6,lancy-pont-rouge,85161554,sncf
+L4,7,genève cornavin,85010082,sncf
+L4,8,genève-sécheron,85162834,sncf
+L4,9,chambésy,85010207,sncf
+L4,10,les tuileries,85010116,sncf
+L4,11,genthod-bellevue,85010215,sncf
+L4,12,creux-de-genthod,85010124,sncf
+L4,13,versoix,85010223,sncf
+L4,14,pont-céard,85010132,sncf
+L4,15,mies,85010140,sncf
+L4,16,tannay,85010157,sncf
+L4,17,coppet,85010231,sncf
+L42,1,pauillac,87581256,sncf
+L42,2,lesparre,87581314,sncf
+L44,1,bordeaux saint-jean,87581009,sncf
+L44,2,langon,87582775,sncf
+L44,3,la réole,87582866,sncf
+L44,4,marmande,87586545,sncf
+L44,5,tonneins,87586651,sncf
+L44,6,aiguillon,87586693,sncf
+L44,7,port-sainte-marie,87586107,sncf
+L44,8,agen,87586008,sncf
+L45,1,mont-de-marsan,87671016,sncf
+L45,2,saint-martin-d'oney,87671495,sncf
+L45,3,ygos,87671487,sncf
+L45,4,arengosse,87671479,sncf
+L45,5,morcenx,87673103,sncf
+L45,6,labouheyre,87582551,sncf
+L45,7,ychoux,87582536,sncf
+L45,8,biganos facture,87582478,sncf
+L51,1,dax,87673202,sncf
+L51,2,saint-geours,87673269,sncf
+L51,3,saint-vincent-de-tyrosse,87673277,sncf
+L51,4,bénesse-maremne,87673285,sncf
+L51,5,labenne,87673293,sncf
+L51,6,ondres,87673319,sncf
+L51,7,boucau,87673095,sncf
+L51,8,bayonne,87673004,sncf
+L51,9,biarritz,87673400,sncf
+L51,10,guéthary,87673459,sncf
+L51,11,saint-jean-de-luz - ciboure,87677120,sncf
+L51,12,les deux jumeaux,87677104,sncf
+L51,13,hendaye,87677005,sncf
+L52,1,pau,87672006,sncf
+L52,2,artix,87672212,sncf
+L52,3,orthez,87672253,sncf
+L52,4,puyoô,87672279,sncf
+L52,5,dax,87673202,sncf
+L53,1,bayonne,87673004,sncf
+L53,2,urt,87672386,sncf
+L53,3,peyrehorade,87672337,sncf
+L53,4,puyoô,87672279,sncf
+L53,5,orthez,87672253,sncf
+L53,6,artix,87672212,sncf
+L53,7,pau,87672006,sncf
+L53,8,coarraze - nay,87672139,sncf
+L54,1,bayonne,87673004,sncf
+L54,2,villefranque,87673616,sncf
+L54,3,ustaritz-jatxou,87673624,sncf
+L54,4,halsou - larressore,87673640,sncf
+L54,5,cambo-les-bains,87673657,sncf
+L54,6,itxassou,87673665,sncf
+L54,7,bidarray pont noblia,87673699,sncf
+L54,8,ossès - saint-martin-d'arrossa,87673707,sncf
+L54,9,saint-jean-pied-de-port,87673723,sncf
+L55,1,pau,87672006,sncf
+L55,2,croix du prince,87672600,sncf
+L55,3,gan,87672618,sncf
+L55,4,buzy en béarn,87672634,sncf
+L55,5,ogeu-les-bains,87672709,sncf
+L55,6,oloron-sainte-marie,87672725,sncf
+L55,7,bidos,87517912,sncf
+L55,8,lurbe-saint-christau,87672741,sncf
+L55,9,sarrance,87672766,sncf
+L55,10,bedous,87672774,sncf
+L6,1,genève cornavin,85010082,sncf
+L6,2,vernier,85010074,sncf
+L6,3,meyrin,85010066,sncf
+L6,4,zimeysa,85010009,sncf
+L6,5,satigny,85010033,sncf
+L6,6,russin,85010025,sncf
+L6,7,la plaine (suisse),85010017,sncf
+L6,8,pougny - chancy,87745380,sncf
+L6,9,bellegarde,87745000,sncf
+L7,1,lancy-pont-rouge,85161554,sncf
+L7,2,lancy-bachet,85171421,sncf
+L7,3,genève-champel,85162727,sncf
+L7,4,genève-eaux-vives,85162735,sncf
+L7,5,chêne-bourg,85162743,sncf
+L7,6,annemasse,87745497,sncf
+N,1,gare montparnasse,43238,idfm
+N,2,vanves - malakoff,43214,idfm
+N,3,clamart,87391565,idfm
+N,4,meudon,87393108,idfm
+N,5,gare de bellevue,43088,idfm
+N,6,sèvres rive gauche,43195,idfm
+N,7,chaville rive gauche,43108,idfm
+N,8,viroflay rive gauche,462388,idfm
+N,9,versailles chantiers,87393009,idfm
+N,10,saint-cyr,46990,idfm
+N,11,fontenay-le-fleury,87393405,idfm
+N,12,villepreux - les clayes,43221,idfm
+N,13,plaisir - les clayes,43181,idfm
+N,14,plaisir - grignon,47885,idfm
+N,15,beynes,87393363,idfm
+N,16,mareil-sur-mauldre,87381715,idfm
+N,17,maule,87381723,idfm
+N,18,nézel - aulnay,47944,idfm
+N,19,épône - mézières,47882,idfm
+N,21,mantes-la-jolie,87381509,idfm
+P,1,château-thierry,87116582,idfm
+P,2,chézy-sur-marne,87116574,idfm
+P,3,nogent-l'artaud - charly,411384,idfm
+P,4,nanteuil - saâcy,47482,idfm
+P,5,la ferté-sous-jouarre,87116517,idfm
+P,6,changis - saint-jean,47928,idfm
+P,7,trilport,87116491,idfm
+P,8,meaux,87116103,idfm
+P,19,gare de l'est,470519,idfm
+P1,1,port boulet,87571794,sncf
+P1,1,tende,87756882,sncf
+P1,1,brest,87474007,sncf
+P1,1,le havre,87413013,sncf
+P1,1,brive-la-gaillarde,87594002,sncf
+P1,1,saumur,87487603,sncf
+P1,2,langeais,87571828,sncf
+P1,2,la brigue,87756874,sncf
+P1,2,kerhuon,87474213,sncf
+P1,2,étainhus - saint-romain,87413328,sncf
+P1,2,souillac,87594333,sncf
+P1,2,les rosiers-sur-loire,87487876,sncf
+P1,3,cinq-mars-la-pile,87571836,sncf
+P1,3,saint-dalmas de tende,87756866,sncf
+P1,3,la forest-landerneau,87474221,sncf
+P1,3,bréauté - beuzeville,87413344,sncf
+P1,3,gourdon,87613141,sncf
+P1,3,la ménitré,87487884,sncf
+P1,4,tours,87571000,sncf
+P1,4,fontan - saorge,87756858,sncf
+P1,4,landerneau,87474239,sncf
+P1,4,foucart - alvimare,87413377,sncf
+P1,4,cahors,87613000,sncf
+P1,4,saint-mathurin,87487892,sncf
+P1,5,breil-sur-roya,87756833,sncf
+P1,5,la roche-maurice,87474262,sncf
+P1,5,yvetot,87413385,sncf
+P1,5,la bohalle,87487843,sncf
+P1,6,sospel,87756825,sncf
+P1,6,landivisiau,87474270,sncf
+P1,6,pavilly,87411272,sncf
+P1,6,trélazé,87484063,sncf
+P1,7,touët-de-l'escarène,87756817,sncf
+P1,7,morlaix,87474338,sncf
+P1,7,barentin,87411264,sncf
+P1,7,angers saint-laud,87484006,sncf
+P1,8,l'escarène,87756809,sncf
+P1,8,rouen rive droite,87411017,sncf
+P1,8,ancenis,87481192,sncf
+P1,9,peille,87756791,sncf
+P1,9,nantes,87481002,sncf
+P1,10,peillon - sainte-thècle,87756783,sncf
+P1,11,halte de fontanil - lycée de drap,87565143,sncf
+P1,12,drap - cantaron,87756775,sncf
+P1,13,la trinité victor,87756767,sncf
+P1,14,l'ariane la trinité,87751529,sncf
+P1,15,nice pont michel,87590299,sncf
+P1,16,nice-ville,87756056,sncf
+P10,1,vendôme,87574558,sncf
+P10,1,mazamet,87615542,sncf
+P10,1,lannion,87473223,sncf
+P10,1,caen,87444000,sncf
+P10,1,besançon viotte,87718007,sncf
+P10,1,creil,87276006,sncf
+P10,2,pezou,87574541,sncf
+P10,2,labruguière,87615526,sncf
+P10,2,plouaret trégor,87473181,sncf
+P10,2,mézidon - canon,87444208,sncf
+P10,2,ecole-valentin,87710731,sncf
+P10,2,laigneville,87276204,sncf
+P10,3,fréteval - morée,87574533,sncf
+P10,3,castres,87615468,sncf
+P10,3,lisieux,87444265,sncf
+P10,3,besançon franche-comté tgv,87300863,sncf
+P10,3,liancourt - rantigny,87276212,sncf
+P10,4,cloyes,87574509,sncf
+P10,4,vielmur-sur-agout,87615492,sncf
+P10,4,bernay,87444299,sncf
+P10,4,clermont de l'oise,87313304,sncf
+P10,5,châteaudun,87545756,sncf
+P10,5,damiatte - saint-paul,87615484,sncf
+P10,5,serquigny,87444315,sncf
+P10,5,saint-just-en-chaussée,87313270,sncf
+P10,6,bonneval,87545731,sncf
+P10,6,lavaur,87615476,sncf
+P10,6,brionne,87415364,sncf
+P10,6,breteuil-embranchement,87313247,sncf
+P10,7,voves,87545707,sncf
+P10,7,les cauquillous,87328021,sncf
+P10,7,bourgtheroulde - thuit-hébert,87415323,sncf
+P10,7,la faloise,87313239,sncf
+P10,8,auneau,87545657,sncf
+P10,8,saint-sulpice,87615344,sncf
+P10,8,elbeuf - saint-aubin,87411173,sncf
+P10,8,ailly-sur-noye,87313221,sncf
+P10,9,austerlitz,87547000,sncf
+P10,9,montastruc-la-conseillère,87615369,sncf
+P10,9,rouen rive droite,87411017,sncf
+P10,9,dommartin - remiencourt,87316109,sncf
+P10,10,montrabé,87611848,sncf
+P10,10,boves,87313213,sncf
+P10,11,toulouse matabiau,87611004,sncf
+P10,11,longueau,87313049,sncf
+P10,12,amiens,87313874,sncf
+P101,1,tours,87571000,sncf
+P101,2,cinq-mars-la-pile,87571836,sncf
+P101,3,langeais,87571828,sncf
+P101,4,port boulet,87571794,sncf
+P101,5,saumur,87487603,sncf
+P104,1,châteauroux,87597005,sncf
+P104,2,argenton-sur-creuse,87597120,sncf
+P11,1,tours,87571000,sncf
+P11,1,dieppe,87415018,sncf
+P11,1,châtellerault,87575142,sncf
+P11,1,muellheim (baden),80144139,sncf
+P11,1,callac,87473546,sncf
+P11,2,monts,87575035,sncf
+P11,2,saint-aubin-sur-scie,87415125,sncf
+P11,2,nerpuy,87575167,sncf
+P11,2,neuenburg (baden),80144154,sncf
+P11,2,le pénity,87473553,sncf
+P11,3,sainte-maure - noyant,87575050,sncf
+P11,3,longueville-sur-scie,87415141,sncf
+P11,3,naintré les barres,87575175,sncf
+P11,3,bantzenheim,87182840,sncf
+P11,3,carnoët - locarn,87473561,sncf
+P11,4,port-de-piles,87575076,sncf
+P11,4,auffay,87415158,sncf
+P11,4,la tricherie,87575183,sncf
+P11,4,mulhouse,87182063,sncf
+P11,4,carhaix,87473504,sncf
+P11,5,saint-victor-l'abbaye,87415166,sncf
+P11,5,dissay,87575191,sncf
+P11,6,clères,87411819,sncf
+P11,6,jaunay-clan,87575217,sncf
+P11,7,montville,87411801,sncf
+P11,7,futuroscope,87324095,sncf
+P11,8,malaunay - le houlme,87411256,sncf
+P11,8,chasseneuil-du-poitou,87575225,sncf
+P11,9,maromme,87411249,sncf
+P11,9,poitiers,87575001,sncf
+P11,10,rouen rive droite,87411017,sncf
+P12,1,courtalain - saint-pellerin,87394494,sncf
+P12,1,paimpol,87473868,sncf
+P12,1,nevers le banlay,87559070,sncf
+P12,1,redon,87471300,sncf
+P12,1,rodez,87613422,sncf
+P12,2,arrou,87394486,sncf
+P12,2,lancerf,87473850,sncf
+P12,2,les perrières,87691600,sncf
+P12,2,sévérac,87476754,sncf
+P12,2,saint-christophe,87613257,sncf
+P12,3,brou,87394452,sncf
+P12,3,traou nez,87322347,sncf
+P12,3,nevers,87696005,sncf
+P12,3,saint-gildas-des-bois,87476762,sncf
+P12,3,aubin,87613224,sncf
+P12,4,illiers-combray,87394437,sncf
+P12,4,frynaudour,87473876,sncf
+P12,4,vauzelles,87691469,sncf
+P12,4,drefféac,87476770,sncf
+P12,4,viviez - decazeville,87613661,sncf
+P12,5,magny - blandainville,87394429,sncf
+P12,5,pontrieux,87473843,sncf
+P12,5,fourchambault,87696229,sncf
+P12,5,pontchâteau,87481846,sncf
+P12,5,capdenac,87613109,sncf
+P12,6,bailleau-le-pin,87394411,sncf
+P12,6,pontrieux halte,87473835,sncf
+P12,6,pougues-les-eaux,87696211,sncf
+P12,6,savenay,87481838,sncf
+P12,7,la taye,87394403,sncf
+P12,7,brélidy - plouec,87473827,sncf
+P12,7,tronsanges,87696203,sncf
+P12,7,saint-étienne-de-montluc,87481812,sncf
+P12,8,lucé,87394015,sncf
+P12,8,trégonneau - squiffiec,87473819,sncf
+P12,8,la charité-sur-loire,87696195,sncf
+P12,8,nantes,87481002,sncf
+P12,9,chartres,87394007,sncf
+P12,9,gourland,87473801,sncf
+P12,9,mesves - bulcy,87696187,sncf
+P12,10,guingamp,87473207,sncf
+P12,10,pouilly-sur-loire,87696179,sncf
+P12,11,tracy sancerre,87696161,sncf
+P12,12,cosne-sur-loire,87696146,sncf
+P13,1,ambérieu-en-bugey,87743716,sncf
+P13,1,portbou,71793150,sncf
+P13,1,nogent-le-rotrou,87394296,sncf
+P13,1,saint-brieuc,87473009,sncf
+P13,2,pont-d'ain,87743120,sncf
+P13,2,cerbère,87785006,sncf
+P13,2,condé-sur-huisne,87394288,sncf
+P13,2,yffiniac,87473116,sncf
+P13,3,bourg-en-bresse archives,87695999,sncf
+P13,3,banyuls-sur-mer,87784298,sncf
+P13,3,bretoncelles,87394270,sncf
+P13,3,lamballe,87473108,sncf
+P13,4,bourg-en-bresse gare routière,87696013,sncf
+P13,4,port-vendres,87784264,sncf
+P13,4,la loupe,87394254,sncf
+P13,4,landébia,87473264,sncf
+P13,5,collioure,87784256,sncf
+P13,5,pontgouin,87394247,sncf
+P13,5,plancoët,87473272,sncf
+P13,6,argelès-sur-mer,87784231,sncf
+P13,6,courville-sur-eure,87394221,sncf
+P13,6,corseul - languenan,87478180,sncf
+P13,7,elne,87784207,sncf
+P13,7,saint-aubin - saint-luperce,87394213,sncf
+P13,7,dinan,87478164,sncf
+P13,8,perpignan,87784009,sncf
+P13,8,amilly - ouerray,87394205,sncf
+P13,9,chartres,87394007,sncf
+P13,10,maintenon,87394130,sncf
+P13,11,épernon,87394114,sncf
+P13,12,rambouillet,87393314,sncf
+P13,13,versailles chantiers,87393009,sncf
+P13,14,paris montparnasse,87391011,sncf
+P132,1,saint-amand-montrond - orval,87576322,sncf
+P132,2,bigny,87576306,sncf
+P132,3,châteauneuf-sur-cher,87576298,sncf
+P132,4,lunery,87576280,sncf
+P132,5,saint-florent-sur-cher,87576272,sncf
+P132,6,bourges,87576207,sncf
+P14,1,valence ville,87761007,sncf
+P14,1,ribécourt,87276766,sncf
+P14,1,orléans,87543009,sncf
+P14,1,auray,87476200,sncf
+P14,1,kruth,87182642,sncf
+P14,1,villefranche - vernet-les-bains,87784686,sncf
+P14,1,bréauté - beuzeville,87413344,sncf
+P14,2,livron,87761247,sncf
+P14,2,thourotte,87276741,sncf
+P14,2,la ferté-saint-aubin,87543124,sncf
+P14,2,landaul - mendon,87476226,sncf
+P14,2,oderen la poste,87659888,sncf
+P14,2,serdinya,87784702,sncf
+P14,2,goderville,87430785,sncf
+P14,3,loriol,87761262,sncf
+P14,3,longueil-annel,87272195,sncf
+P14,3,lamotte-beuvron,87543140,sncf
+P14,3,landévant,87476234,sncf
+P14,3,fellering église,87659896,sncf
+P14,3,joncet,87784710,sncf
+P14,3,fécamp,87413542,sncf
+P14,4,montélimar,87764001,sncf
+P14,4,compiègne,87276691,sncf
+P14,4,salbris,87543165,sncf
+P14,4,hennebont,87476259,sncf
+P14,4,wesserling,87182618,sncf
+P14,4,olette - canaveilles les bains,87784728,sncf
+P14,5,donzère,87764290,sncf
+P14,5,vierzon,87576009,sncf
+P14,5,lorient,87476002,sncf
+P14,5,ranspach ancienne fonderie,87659904,sncf
+P14,5,nyer,87784736,sncf
+P14,6,pierrelatte,87764308,sncf
+P14,6,saint-amarin hôtel le cheval blanc,87659912,sncf
+P14,6,thuès les bains,87784744,sncf
+P14,7,bollène la croisière,87764357,sncf
+P14,7,moosch mairie,87659938,sncf
+P14,7,thuès carença,87784751,sncf
+P14,8,orange,87765107,sncf
+P14,8,willer-sur-thur mairie,87659946,sncf
+P14,8,fontpédrouse st-thomas les b.,87784769,sncf
+P14,9,courthézon,87765180,sncf
+P14,9,bitschwiller-lès-thann mairie,87659953,sncf
+P14,9,sauto,87784777,sncf
+P14,10,bédarrides,87765198,sncf
+P14,10,thann saint-jacques,87182881,sncf
+P14,10,planès,87784785,sncf
+P14,11,sorgues - châteauneuf-du-pape,87765206,sncf
+P14,11,mont-louis - la cabanasse,87784793,sncf
+P14,12,avignon centre,87765008,sncf
+P14,12,bolquère - eyne,87784801,sncf
+P14,13,font-romeu-odeillo-via,87784819,sncf
+P14,14,estavar,87784827,sncf
+P14,15,saillagouse,87784835,sncf
+P14,16,err,87784843,sncf
+P14,17,sainte-léocadie,87784850,sncf
+P14,18,osséja,87784868,sncf
+P14,19,bourg-madame,87784876,sncf
+P14,20,ur les escaldes,87784884,sncf
+P14,21,bena fanes,87784892,sncf
+P14,22,latour-de-carol - enveitg,87611483,sncf
+P142,1,vierzon,87576009,sncf
+P142,2,saint-florent-sur-cher,87576272,sncf
+P142,3,châteauneuf-sur-cher,87576298,sncf
+P142,4,saint-amand-montrond - orval,87576322,sncf
+P142,5,vallon-en-sully,87641357,sncf
+P142,6,montluçon,87641001,sncf
+P15,1,sablé-sur-sarthe,87396408,sncf
+P15,1,bagnères-de-luchon lycée,87695015,sncf
+P15,1,clamecy,87696807,sncf
+P15,1,crépy-en-valois,87271593,sncf
+P15,1,colmar,87182014,sncf
+P15,2,le mans,87396002,sncf
+P15,2,luchon,87611236,sncf
+P15,2,coulanges-sur-yonne,87696831,sncf
+P15,2,vaumoise,87271601,sncf
+P15,2,turckheim,87182352,sncf
+P15,3,moustajon mairie,87173542,sncf
+P15,3,châtel-censoir,87696856,sncf
+P15,3,villers-cotterêts,87271734,sncf
+P15,3,munster,87182394,sncf
+P15,4,antignac village,87611715,sncf
+P15,4,mailly-la-ville,87683847,sncf
+P15,4,vierzy,87271783,sncf
+P15,4,luttenbach abri route principale,87665505,sncf
+P15,5,gouaux-de-luchon station vallon,87173377,sncf
+P15,5,cravant - bazarnes,87683649,sncf
+P15,5,soissons,87271817,sncf
+P15,5,luttenbach fronzell,87665513,sncf
+P15,6,cier-de-luchon pratviel,87173823,sncf
+P15,6,champs - saint-bris,87683615,sncf
+P15,6,crouy,87271874,sncf
+P15,6,breitenbach restaurant breit's bar,87665562,sncf
+P15,7,cier-de-luchon castéra,87611228,sncf
+P15,7,auxerre saint-gervais,87683573,sncf
+P15,7,vauxaillon,87297283,sncf
+P15,7,muhlbach-sur-munster mairie,87665620,sncf
+P15,8,cazaux-layrisse eglise,87170761,sncf
+P15,8,anizy - pinon,87296566,sncf
+P15,8,metzeral,87182816,sncf
+P15,9,lège pont,87611210,sncf
+P15,9,clacy - mons,87296178,sncf
+P15,10,guran artigueplan,87611970,sncf
+P15,10,laon,87296012,sncf
+P15,11,bachos anos,87170068,sncf
+P15,12,burgalays-muna,87695031,sncf
+P15,13,cierp-gaud,87170811,sncf
+P15,14,cierp-gaud centre,87170795,sncf
+P15,15,marignac - saint-béat,87611194,sncf
+P15,16,cierp-gaud parc aventure,87440099,sncf
+P15,17,esténos pont de chaum,87170787,sncf
+P15,18,esténos mairie,87170878,sncf
+P15,19,saléchan - siradan,87618710,sncf
+P15,20,siradan d825,87173906,sncf
+P15,21,bagiry cimetiére,87170357,sncf
+P15,22,bagiry pont de galié,87618702,sncf
+P15,23,bertren centre,87170555,sncf
+P15,24,luscan-pont de luscan,87173500,sncf
+P15,25,loures - barbazan,87611178,sncf
+P15,26,loures-barousse église,87173468,sncf
+P15,27,labroquère moulin,87611160,sncf
+P15,28,seilhan le bazert,87612358,sncf
+P15,29,gourdan-polignan lycée,87176974,sncf
+P15,30,montréjeau - gourdan-polignan,87611152,sncf
+P16,1,étang-sur-arroux,87694141,sncf
+P16,1,blois - chambord,87574004,sncf
+P16,2,mesvres,87694158,sncf
+P16,2,mer,87574194,sncf
+P16,3,broye,87694166,sncf
+P16,3,beaugency,87574160,sncf
+P16,4,saint-symphorien-de-marmagne,87694174,sncf
+P16,4,baule,87574152,sncf
+P16,5,marmagne sous creusot,87694182,sncf
+P16,5,meung-sur-loire,87574137,sncf
+P16,6,le creusot,87694000,sncf
+P16,6,saint-ay,87574129,sncf
+P16,7,montchanin,87694307,sncf
+P16,7,chaingy fourneaux plage,87574111,sncf
+P16,8,la chapelle-saint-mesmin,87543371,sncf
+P16,9,orléans,87543009,sncf
+P166,1,tours,87571000,sncf
+P166,2,saint-pierre-des-corps,87571240,sncf
+P166,3,montlouis,87571273,sncf
+P166,4,amboise,87574343,sncf
+P166,5,veuves - monteaux,87574327,sncf
+P166,6,onzain - chaumont-sur-loire,87574319,sncf
+P166,7,chouzy,87574301,sncf
+P166,8,blois - chambord,87574004,sncf
+P166,9,mer,87574194,sncf
+P166,10,beaugency,87574160,sncf
+P166,11,baule,87574152,sncf
+P166,12,meung-sur-loire,87574137,sncf
+P166,13,saint-ay,87574129,sncf
+P166,14,chaingy fourneaux plage,87574111,sncf
+P166,15,la chapelle-saint-mesmin,87543371,sncf
+P166,16,orléans,87543009,sncf
+P17,1,bléré - la croix,87574475,sncf
+P17,1,saint-georges-d'aurac,87734301,sncf
+P17,1,nîmes centre,87775007,sncf
+P17,2,saint-martin-le-beau,87574459,sncf
+P17,2,langeac,87734319,sncf
+P17,2,fons - saint-mamert,87775379,sncf
+P17,3,azay-sur-cher,87574442,sncf
+P17,3,saint-geniès-de-malgoirès,87775361,sncf
+P17,4,véretz - montlouis,87574434,sncf
+P17,4,nozières - brignon,87775353,sncf
+P17,5,saint-pierre-des-corps,87571240,sncf
+P17,5,alès,87775288,sncf
+P17,6,tours,87571000,sncf
+P17,6,grand-combe la pise,87775254,sncf
+P17,7,la levade,87775247,sncf
+P17,8,sainte-cécile-d'andorge,87775239,sncf
+P17,9,chamborigaud,87775221,sncf
+P17,10,génolhac,87775213,sncf
+P17,11,villefort,87775197,sncf
+P17,12,la bastide-st-laurent-les-b.,87775171,sncf
+P17,13,luc,87734368,sncf
+P17,14,langogne,87734350,sncf
+P17,15,chapeauroux,87734343,sncf
+P17,16,alleyras,87731885,sncf
+P17,17,monistrol-d'allier,87734335,sncf
+P17,20,brioude,87734269,sncf
+P17,21,arvant,87734251,sncf
+P17,22,brassac-les-mines - sainte-florine,87734244,sncf
+P17,23,issoire,87734202,sncf
+P17,24,clermont la pardieu,87782607,sncf
+P17,25,clermont-ferrand,87734004,sncf
+P18,1,frasne,87715136,sncf
+P18,1,avignon centre,87765008,sncf
+P18,2,pontarlier,87715003,sncf
+P18,2,bagnols-sur-cèze,87764571,sncf
+P18,3,travers,85042150,sncf
+P18,3,pont-saint-esprit,87764555,sncf
+P19,1,marvejols,87783282,sncf
+P19,2,chirac,87783290,sncf
+P19,3,le monastier,87783308,sncf
+P19,4,les salelles,87783514,sncf
+P19,5,chanac,87783530,sncf
+P19,6,le bruel,87783548,sncf
+P19,7,barjac,87783563,sncf
+P19,8,balsièges bourg,87111864,sncf
+P19,9,mende,87783605,sncf
+P2,1,vannes,87476606,sncf
+P2,1,nantes,87481002,sncf
+P2,1,albi ville,87615005,sncf
+P2,1,nevers,87696005,sncf
+P2,2,questembert,87476671,sncf
+P2,2,saint-étienne-de-montluc,87481812,sncf
+P2,2,albi madeleine,87615195,sncf
+P2,2,moulins sur allier,87696328,sncf
+P2,2,saincaize,87696260,sncf
+P2,3,malansac,87476689,sncf
+P2,3,savenay,87481838,sncf
+P2,3,carmaux,87615625,sncf
+P2,3,dompierre sept fons,87696427,sncf
+P2,3,saint-pierre-le-moûtier,87696294,sncf
+P2,4,redon,87471300,sncf
+P2,4,donges,87481721,sncf
+P2,4,gilly-sur-loire,87694869,sncf
+P2,4,chantenay-saint-imbert bourg,87497222,sncf
+P2,5,rennes,87471003,sncf
+P2,5,montoir-de-bretagne,87481713,sncf
+P2,5,digoin,87694695,sncf
+P2,5,chantenay-saint-imbert,87696302,sncf
+P2,6,la croix de méan,87481689,sncf
+P2,6,paray-le-monial,87694687,sncf
+P2,6,villeneuve-sur-allier centre,87668004,sncf
+P2,7,penhoët,87321745,sncf
+P2,7,la clayette - baudemont,87694737,sncf
+P2,8,saint-nazaire,87481705,sncf
+P2,8,chauffailles,87694778,sncf
+P2,9,lamure-sur-azergues,87721860,sncf
+P2,10,bois-d'oingt - légny,87721787,sncf
+P2,11,lozanne,87721423,sncf
+P2,12,lyon part dieu,87723197,sncf
+P2,13,lyon perrache,87722025,sncf
+P20,1,mende,87783605,sncf
+P20,1,is-sur-tille,87713859,sncf
+P20,1,la fère,87296632,sncf
+P20,2,bagnols - chadenet,87783647,sncf
+P20,2,gemeaux,87713842,sncf
+P20,2,tergnier,87296442,sncf
+P20,3,allenc,87783654,sncf
+P20,3,saint-julien - clénay,87713834,sncf
+P20,4,belvezet,87783670,sncf
+P20,4,bretigny - norges,87712265,sncf
+P20,5,chasseradès,87775148,sncf
+P20,5,ruffey,87713826,sncf
+P20,6,la bastide-st-laurent-les-b.,87775171,sncf
+P20,6,dijon porte neuve,87713008,sncf
+P20,7,dijon,87713040,sncf
+P21,1,chinon,87571687,sncf
+P21,1,albert,87313072,sncf
+P21,2,azay-le-rideau,87571638,sncf
+P21,2,corbie,87313056,sncf
+P21,3,tours,87571000,sncf
+P21,3,amiens,87313874,sncf
+P22,1,clermont-ferrand,87734004,sncf
+P22,1,arras,87342014,sncf
+P22,2,riom - châtel-guyon,87734053,sncf
+P22,2,achiet,87342048,sncf
+P22,3,pontmort rn9-d17,87409417,sncf
+P22,3,miraumont,87342030,sncf
+P22,4,aigueperse,87734129,sncf
+P22,4,albert,87313072,sncf
+P22,5,gannat lycee eiffel,87589564,sncf
+P22,5,buire-sur-l'ancre,87316067,sncf
+P22,6,gannat,87732404,sncf
+P22,6,méricourt - ribemont,87313064,sncf
+P22,7,heilly,87316059,sncf
+P22,8,corbie,87313056,sncf
+P22,9,daours,87315044,sncf
+P22,10,amiens,87313874,sncf
+P23,1,hargicourt - pierrepont,87313338,sncf
+P23,1,urcay hôtel du lyon d'or,87409490,sncf
+P23,2,bouillancourt-la-bataille,87316158,sncf
+P23,2,meaulne place centrale,87408906,sncf
+P23,3,vallon-en-sully marché couvert,87765990,sncf
+P23,4,la grave carrefour,87407726,sncf
+P23,5,reugny rn144,87408971,sncf
+P23,6,la ville gozet square h. duna,87589580,sncf
+P23,7,montluçon,87641001,sncf
+P24,1,ille-sur-têt,87784561,sncf
+P24,1,sainte-segrée,87316596,sncf
+P24,1,grenoble,87747006,sncf
+P24,2,vinça,87784611,sncf
+P24,2,poix-de-picardie,87313395,sncf
+P24,2,veynes dévoluy,87763300,sncf
+P24,3,marquixanes,87784629,sncf
+P24,3,gap,87763003,sncf
+P24,4,prades - molitg-les-bains,87784637,sncf
+P24,5,ria,87784660,sncf
+P24,6,villefranche - vernet-les-bains,87784686,sncf
+P25,1,auxerre saint-gervais,87683573,sncf
+P25,1,clelles-mairie,87697193,sncf
+P25,1,laval,87478404,sncf
+P25,2,vincelles,87683631,sncf
+P25,2,clelles - mens,87747626,sncf
+P25,2,montsûrs,87478537,sncf
+P25,3,cravant - bazarnes,87683649,sncf
+P25,3,monestier-de-clermont,87747592,sncf
+P25,3,neau,87478545,sncf
+P25,4,vermenton,87683664,sncf
+P25,4,monestier-de-clermont centre,87697524,sncf
+P25,4,évron,87478552,sncf
+P25,5,arcy-sur-cure,87683680,sncf
+P25,5,vif,87747576,sncf
+P25,5,voutré,87478560,sncf
+P25,6,sermizelles - vézelay,87683722,sncf
+P25,6,saint-georges-de-commiers,87747568,sncf
+P25,6,sillé-le-guillaume,87396234,sncf
+P25,7,avallon,87683789,sncf
+P25,7,jarrie - vizille,87747535,sncf
+P25,7,conlie,87396218,sncf
+P25,8,pont-de-claix l'étoile,87752899,sncf
+P25,8,domfront,87396200,sncf
+P25,9,grenoble,87747006,sncf
+P25,9,le mans hôpital-université,87743872,sncf
+P25,10,le mans,87396002,sncf
+P26,1,nevers,87696005,sncf
+P26,1,bourgoin-jallieu,87723429,sncf
+P26,2,les perrières,87691600,sncf
+P26,2,la tour-du-pin,87723478,sncf
+P26,3,nevers le banlay,87559070,sncf
+P26,3,saint-andré-le-gaz,87723494,sncf
+P26,4,imphy,87696450,sncf
+P26,4,les abrets - fitilieu,87741496,sncf
+P26,5,béard,87696468,sncf
+P26,5,pont-de-beauvoisin,87741470,sncf
+P26,6,decize,87696484,sncf
+P26,6,saint-béron - la bridoire,87741454,sncf
+P26,7,lépin-le-lac - la bauche,87741439,sncf
+P26,8,aiguebelette-le-lac,87741421,sncf
+P26,9,chambéry - challes-les-eaux,87741009,sncf
+P27,1,tessonnières,87615245,sncf
+P27,2,cordes - vindrac,87613802,sncf
+P27,3,lexos,87613489,sncf
+P27,4,laguépie,87613471,sncf
+P27,5,la fouillade,87440016,sncf
+P27,6,villefranche-de-rouergue,87613893,sncf
+P27,7,villeneuve-d'aveyron,87613885,sncf
+P27,8,capdenac,87613109,sncf
+P27,9,figeac,87613091,sncf
+P28,1,lyon-part-dieu gare routière,87697128,sncf
+P28,1,pontarlier,87715003,sncf
+P28,2,givors ville,87722405,sncf
+P28,2,frasne,87715136,sncf
+P28,3,rive-de-gier,87726331,sncf
+P28,3,labergement-sainte-marie,87715219,sncf
+P28,4,saint-chamond,87726307,sncf
+P28,4,vallorbe,85011031,sncf
+P28,5,st-etienne-châtcrx. g routière,87698662,sncf
+P29,1,aurillac,87645002,sncf
+P29,1,le valdahon,87718544,sncf
+P29,2,le rouget,87645192,sncf
+P29,2,avoudrey,87718551,sncf
+P29,3,maurs,87645168,sncf
+P29,3,gilley,87718577,sncf
+P29,4,bagnac,87613604,sncf
+P29,4,morteau,87718619,sncf
+P29,5,figeac,87613091,sncf
+P29,5,le locle col des roches,87598219,sncf
+P29,6,le locle,85043166,sncf
+P29,7,le crêt-du-locle,85043158,sncf
+P29,8,la chaux-de-fonds les forges,85043216,sncf
+P29,9,la chaux-de-fonds,85043141,sncf
+P3,1,limoux,87615161,sncf
+P3,1,chambéry - challes-les-eaux,87741009,sncf
+P3,1,trouville - deauville,87444372,sncf
+P3,1,saint-brieuc,87473009,sncf
+P3,1,nogent-le-rotrou,87394296,sncf
+P3,1,le mans,87396002,sncf
+P3,2,alet-les-bains,87615187,sncf
+P3,2,viviers-du-lac,87741140,sncf
+P3,2,pont-l'évêque,87444349,sncf
+P3,2,lamballe,87473108,sncf
+P3,2,condé-sur-huisne,87394288,sncf
+P3,2,champagné,87396275,sncf
+P3,3,couiza saint-anne,87640714,sncf
+P3,3,aix-les-bains le revard,87741132,sncf
+P3,3,lisieux,87444265,sncf
+P3,3,broons,87473074,sncf
+P3,3,bretoncelles,87394270,sncf
+P3,3,saint-mars-la-brière,87396283,sncf
+P3,4,couiza - montazels,87615203,sncf
+P3,4,chindrieux,87741116,sncf
+P3,4,caulnes,87473066,sncf
+P3,4,la loupe,87394254,sncf
+P3,4,montfort-le-gesnois,87396291,sncf
+P3,5,espéraza,87615211,sncf
+P3,5,vions - chanaz,87741108,sncf
+P3,5,quédillac,87473058,sncf
+P3,5,pontgouin,87394247,sncf
+P3,5,connerré - beillé,87396309,sncf
+P3,6,campagne-sur-aude le vieux pont,87640706,sncf
+P3,6,culoz,87741074,sncf
+P3,6,montauban-de-bretagne,87471086,sncf
+P3,6,courville-sur-eure,87394221,sncf
+P3,6,sceaux - boëssé,87396317,sncf
+P3,7,quillan,87615260,sncf
+P3,7,virieu-le-grand - belley,87741504,sncf
+P3,7,montfort-sur-meu,87471078,sncf
+P3,7,saint-aubin - saint-luperce,87394213,sncf
+P3,7,la ferté-bernard,87396325,sncf
+P3,8,tenay - hauteville,87743757,sncf
+P3,8,breteil,87471102,sncf
+P3,8,amilly - ouerray,87394205,sncf
+P3,8,le theil - la rouge,87396333,sncf
+P3,9,saint-rambert-en-bugey,87743740,sncf
+P3,9,rennes,87471003,sncf
+P3,9,chartres,87394007,sncf
+P3,10,ambérieu-en-bugey,87743716,sncf
+P3,18,maintenon,87394130,sncf
+P3,19,épernon,87394114,sncf
+P3,20,rambouillet,87393314,sncf
+P3,21,versailles chantiers,87393009,sncf
+P3,22,paris montparnasse,87391011,sncf
+P30,1,le mans,87396002,sncf
+P30,1,beauvais,87313510,sncf
+P30,1,montchanin,87694307,sncf
+P30,2,écommoy,87396564,sncf
+P30,2,herchies,87313692,sncf
+P30,2,saint-léger-sur-dheune,87694364,sncf
+P30,3,château-du-loir,87396606,sncf
+P30,3,vaas,87396598,sncf
+P30,3,milly-sur-thérain,87313700,sncf
+P30,3,cheilly-lès-maranges,87694398,sncf
+P30,4,saint-paterne,87571554,sncf
+P30,4,aubigné-racan,87396572,sncf
+P30,4,saint-omer-en-chaussée,87313718,sncf
+P30,4,santenay les bains,87713594,sncf
+P30,5,neuillé-pont-pierre,87571547,sncf
+P30,5,mayet,87396580,sncf
+P30,5,marseille-en-beauvaisis,87313726,sncf
+P30,5,chagny,87713578,sncf
+P30,6,saint-antoine-du-rocher,87571539,sncf
+P30,6,grandvilliers,87313734,sncf
+P30,6,chalon-sur-saône,87725002,sncf
+P30,7,la membrolle-sur-choisille,87571513,sncf
+P30,7,laigné - saint-gervais,87396556,sncf
+P30,7,feuquières - broquiers,87313742,sncf
+P30,8,fondettes - saint-cyr-sur-loire,87571505,sncf
+P30,8,arnage,87396549,sncf
+P30,8,abancourt,87313759,sncf
+P30,9,tours,87571000,sncf
+P31,1,loches,87571471,sncf
+P31,1,trouville - deauville,87444372,sncf
+P31,1,dinan,87478164,sncf
+P31,1,auxerre saint-gervais,87683573,sncf
+P31,1,argentine,87741272,sncf
+P31,2,chambourg-sur-indre chopin,87337543,sncf
+P31,2,blonville-sur-mer - benerville,87444380,sncf
+P31,2,dol-de-bretagne,87478073,sncf
+P31,2,laroche - migennes,87683268,sncf
+P31,2,argentine-la-combe,87697144,sncf
+P31,3,reignac café brulé,87337527,sncf
+P31,3,villers-sur-mer,87444398,sncf
+P31,3,joigny,87683243,sncf
+P31,3,argentine-gemelly-ou-stade,87697151,sncf
+P31,4,courcay rouvre,87644104,sncf
+P31,4,houlgate,87444406,sncf
+P31,4,sens,87683003,sncf
+P31,4,aiton-salle-polyvalente,87741249,sncf
+P31,5,cormery,87571430,sncf
+P31,5,dives-sur-mer port-guillaume,87337378,sncf
+P31,5,paris bercy bourg. pays d'auv.,87686667,sncf
+P31,5,saint-pierre-d'albigny,87741223,sncf
+P31,6,esvres-sur-indre,87571422,sncf
+P31,6,dives - cabourg,87444414,sncf
+P31,7,veigné,87571414,sncf
+P31,8,montbazon,87571406,sncf
+P31,9,la douzillère,87009696,sncf
+P31,10,joué-lès-tours,87571885,sncf
+P31,11,tours,87571000,sncf
+P32,1,montluçon,87641001,sncf
+P32,1,paray-le-monial,87694687,sncf
+P32,1,beauvais,87313510,sncf
+P32,2,vallon-en-sully,87641357,sncf
+P32,2,génelard,87694653,sncf
+P32,2,hermes - berthecourt,87313585,sncf
+P32,3,saint-amand-montrond - orval,87576322,sncf
+P32,3,ciry-le-noble,87694646,sncf
+P32,3,mouy - bury,87313577,sncf
+P32,4,bigny,87576306,sncf
+P32,4,galuzot,87694638,sncf
+P32,4,balagny saint-épin,87313569,sncf
+P32,5,châteauneuf-sur-cher,87576298,sncf
+P32,5,montceau-les-mines,87694620,sncf
+P32,5,cires-lès-mello,87313551,sncf
+P32,6,lunery,87576280,sncf
+P32,6,blanzy,87694612,sncf
+P32,6,creil,87276006,sncf
+P32,7,saint-florent-sur-cher,87576272,sncf
+P32,7,montchanin,87694307,sncf
+P32,8,bourges,87576207,sncf
+P33,1,châteaudun,87545756,sncf
+P33,1,besançon viotte,87718007,sncf
+P33,2,bonneval,87545731,sncf
+P33,2,franois,87718304,sncf
+P33,3,voves,87545707,sncf
+P33,3,montferrand - thoraise,87718106,sncf
+P33,4,chartres,87394007,sncf
+P33,4,torpes - boussières,87718114,sncf
+P33,5,byans,87718122,sncf
+P33,6,liesle,87718130,sncf
+P33,7,arc-et-senans,87718841,sncf
+P33,8,mouchard,87718833,sncf
+P33,9,arbois,87718155,sncf
+P33,10,poligny,87718189,sncf
+P33,11,saint-lothain,87718197,sncf
+P33,12,domblans - voiteur,87718213,sncf
+P33,13,lons-le-saunier,87718239,sncf
+P33,14,cousance,87718270,sncf
+P33,15,saint-amour,87718296,sncf
+P33,16,bourg-en-bresse,87743005,sncf
+P34,1,laroche - migennes,87683268,sncf
+P34,1,diemeringen,87215665,sncf
+P34,1,vendôme,87574558,sncf
+P34,2,joigny,87683243,sncf
+P34,2,oermingen,87215632,sncf
+P34,2,saint-amand de vendôme,87574640,sncf
+P34,3,saint-julien du sault,87683227,sncf
+P34,3,sarreguemines,87193615,sncf
+P34,3,château-renault,87574665,sncf
+P34,4,villeneuve-sur-yonne,87683219,sncf
+P34,4,monnaie,87574681,sncf
+P34,5,étigny - véron,87683201,sncf
+P34,5,notre-dame-d'oé,87574699,sncf
+P34,6,sens,87683003,sncf
+P34,6,fondettes - saint-cyr-sur-loire,87571505,sncf
+P34,7,pont-sur-yonne,87683136,sncf
+P34,7,tours,87571000,sncf
+P34,8,champigny,87758177,sncf
+P34,9,villeneuve-la-guyard,87683102,sncf
+P34,10,montereau,87682302,sncf
+P34,11,champagne-sur-seine,87682450,sncf
+P34,12,paris gare de lyon hall 1 - 2,87686006,sncf
+P35,1,auxerre saint-gervais,87683573,sncf
+P35,2,monéteau - gurgy,87683557,sncf
+P35,3,chemilly - appoigny,87683532,sncf
+P35,4,laroche - migennes,87683268,sncf
+P35,5,joigny,87683243,sncf
+P35,6,saint-julien du sault,87683227,sncf
+P35,7,villeneuve-sur-yonne,87683219,sncf
+P35,8,étigny - véron,87683201,sncf
+P35,9,sens,87683003,sncf
+P35,10,pont-sur-yonne,87683136,sncf
+P35,11,champigny,87758177,sncf
+P35,12,villeneuve-la-guyard,87683102,sncf
+P35,13,montereau,87682302,sncf
+P37,1,brioude,87734269,sncf
+P37,2,paulhaguet,87734293,sncf
+P37,3,paulhaguet monument,87409474,sncf
+P37,4,saint-georges-d'aurac bourg,87731802,sncf
+P37,5,fix saint-geneys rn102 bourg,87680728,sncf
+P37,6,coubladour rond-point,87687400,sncf
+P37,7,lanthenas,87407932,sncf
+P37,8,borne (haute-loire),87734681,sncf
+P37,9,le puy en velay hôpital e.roux,87589598,sncf
+P37,10,le puy-en-velay lafayette,87024380,sncf
+P37,11,le puy-en-velay,87734699,sncf
+P38,1,neuchatel,85042218,sncf
+P38,2,travers,85042150,sncf
+P38,3,pontarlier,87715003,sncf
+P38,4,frasne,87715136,sncf
+P4,1,die,87761841,sncf
+P4,1,rennes,87471003,sncf
+P4,1,saint-sébastien,87592493,sncf
+P4,1,foix,87611616,sncf
+P4,1,gap,87763003,sncf
+P4,1,vierzon,87576009,sncf
+P4,2,saillans,87761817,sncf
+P4,2,cesson-sévigné,87334490,sncf
+P4,2,la souterraine,87592378,sncf
+P4,2,varilhes,87611327,sncf
+P4,2,veynes dévoluy,87763300,sncf
+P4,2,salbris,87543165,sncf
+P4,3,crest,87761783,sncf
+P4,3,noyal - acigné,87471540,sncf
+P4,3,fromental,87592360,sncf
+P4,3,pamiers,87611343,sncf
+P4,3,luc-en-diois,87761874,sncf
+P4,3,lamotte-beuvron,87543140,sncf
+P4,4,livron,87761247,sncf
+P4,4,servon,87471532,sncf
+P4,4,bersac,87592352,sncf
+P4,4,le vernet d'ariège,87611350,sncf
+P4,4,la ferté-saint-aubin,87543124,sncf
+P4,5,valence ville,87761007,sncf
+P4,5,châteaubourg,87471524,sncf
+P4,5,saint-sulpice-laurière,87592345,sncf
+P4,5,saverdun,87611368,sncf
+P4,5,saint-cyr-en-val,87543116,sncf
+P4,6,valence tgv rhône-alpes sud,87763029,sncf
+P4,6,vitré,87471508,sncf
+P4,6,la jonchère,87592337,sncf
+P4,6,cintegabelle,87611376,sncf
+P4,6,orléans,87543009,sncf
+P4,7,romans - bourg-de-péage,87761650,sncf
+P4,7,saint-pierre-la-cour,87478768,sncf
+P4,7,ambazac,87592311,sncf
+P4,7,auterive,87611384,sncf
+P4,8,port-brillet,87478750,sncf
+P4,8,les bardys,87592048,sncf
+P4,8,venerque - le vernet,87611392,sncf
+P4,9,le genest,87478743,sncf
+P4,9,limoges bénédictins,87592006,sncf
+P4,9,pins-justaret,87618116,sncf
+P4,10,laval,87478404,sncf
+P4,10,portet saint-simon,87611400,sncf
+P4,11,toulouse matabiau,87611004,sncf
+P40,1,saint-quentin,87296004,sncf
+P40,2,fresnoy-le-grand,87296293,sncf
+P40,3,bohain,87296269,sncf
+P40,4,busigny,87296244,sncf
+P40,5,maurois,87345546,sncf
+P40,6,bertry,87345553,sncf
+P40,7,caudry,87345561,sncf
+P40,8,cattenières,87345587,sncf
+P40,9,wambaix,87345595,sncf
+P40,10,cambrai,87345520,sncf
+P40,11,aubigny-au-bac,87345447,sncf
+P40,12,arleux,87345421,sncf
+P40,13,cantin,87345413,sncf
+P40,14,sin-le-noble,87345405,sncf
+P40,15,douai,87345009,sncf
+P41,1,douai,87345009,sncf
+P41,1,bourg-saint-maurice,87741793,sncf
+P41,1,rennes,87471003,sncf
+P41,2,sin-le-noble,87345405,sncf
+P41,2,landry,87741777,sncf
+P41,2,châteaubourg,87471524,sncf
+P41,3,cantin,87345413,sncf
+P41,3,aime - la plagne,87741769,sncf
+P41,3,vitré,87471508,sncf
+P41,4,arleux,87345421,sncf
+P41,4,moûtiers-salins-brides-les-b.,87741728,sncf
+P41,4,saint-pierre-la-cour,87478768,sncf
+P41,4,neau,87478545,sncf
+P41,5,aubigny-au-bac,87345447,sncf
+P41,5,notre-dame de briançon,87741694,sncf
+P41,5,port-brillet,87478750,sncf
+P41,5,montsûrs,87478537,sncf
+P41,6,cambrai,87345520,sncf
+P41,6,albertville,87741645,sncf
+P41,6,le genest,87478743,sncf
+P41,7,frontenex,87741629,sncf
+P41,7,laval,87478404,sncf
+P41,8,grésy-sur-isère,87741611,sncf
+P41,8,évron,87478552,sncf
+P41,9,saint-pierre-d'albigny,87741223,sncf
+P41,9,sillé-le-guillaume,87396234,sncf
+P41,10,montmélian,87741181,sncf
+P41,10,conlie,87396218,sncf
+P41,11,chambéry - challes-les-eaux,87741009,sncf
+P41,11,le mans,87396002,sncf
+P41,11,servon,87471532,sncf
+P41,12,noyal - acigné,87471540,sncf
+P41,13,cesson-sévigné,87334490,sncf
+P42,1,vierzon,87576009,sncf
+P42,1,douai,87345009,sncf
+P42,2,saint-florent-sur-cher,87576272,sncf
+P42,2,ostricourt,87345249,sncf
+P42,2,vallon-en-sully marché couvert,87765990,sncf
+P42,3,châteauneuf-sur-cher,87576298,sncf
+P42,3,dourges,87345165,sncf
+P42,4,saint-amand-montrond - orval,87576322,sncf
+P42,4,hénin-beaumont,87345157,sncf
+P42,5,vallon-en-sully,87641357,sncf
+P42,5,billy-montigny,87345140,sncf
+P42,6,montluçon,87641001,sncf
+P42,6,coron de méricourt,87345132,sncf
+P42,7,pont de sallaumines,87345124,sncf
+P42,8,lens,87345025,sncf
+P43,1,valenciennes,87343004,sncf
+P43,2,beuvrages,87343160,sncf
+P43,3,raismes,87343319,sncf
+P43,4,wallers,87343301,sncf
+P43,5,somain,87345314,sncf
+P43,6,montigny-en-ostrevent,87345306,sncf
+P43,7,douai,87345009,sncf
+P44,1,douai,87345009,sncf
+P44,2,corbehem,87345116,sncf
+P44,3,brebières sud,87345108,sncf
+P44,4,vitry-en-artois,87342113,sncf
+P44,5,biache-saint-vaast,87342097,sncf
+P44,6,roeux,87342089,sncf
+P44,7,arras,87342014,sncf
+P45,1,belfort-ville,87184002,sncf
+P45,1,toul,87141044,sncf
+P45,1,amiens,87313874,sncf
+P45,2,trois chênes,87184242,sncf
+P45,2,neufchâteau,87141291,sncf
+P45,2,saint-roch,87313080,sncf
+P45,3,bas évette,87184200,sncf
+P45,3,poix-de-picardie,87313395,sncf
+P45,4,champagney,87185348,sncf
+P45,4,abancourt,87313759,sncf
+P45,5,ronchamp,87185314,sncf
+P45,5,formerie,87313833,sncf
+P45,6,lure,87185249,sncf
+P45,6,serqueux,87411470,sncf
+P45,7,vesoul,87185009,sncf
+P45,7,sommery,87411462,sncf
+P45,8,montérolier - buchy,87411454,sncf
+P45,9,longuerue - vieux-manoir,87411447,sncf
+P45,10,morgny,87411439,sncf
+P45,11,rouen rive droite,87411017,sncf
+P47,1,conflans - jarny,87192666,sncf
+P47,2,baroncourt,87192658,sncf
+P47,3,longuyon,87194274,sncf
+P47,4,longwy,87194001,sncf
+P48,1,nancy,87141002,sncf
+P48,2,verdun,87175778,sncf
+P5,1,angers saint-laud,87484006,sncf
+P5,1,dijon,87713040,sncf
+P5,1,montréjeau - gourdan-polignan,87611152,sncf
+P5,1,châteaubriant,87481648,sncf
+P5,2,la possonnière,87484337,sncf
+P5,2,auxerre saint-gervais,87683573,sncf
+P5,2,saint-gaudens,87611137,sncf
+P5,2,martigné-ferchaud,87471367,sncf
+P5,3,champtocé-sur-loire,87484352,sncf
+P5,3,saint-martory,87611103,sncf
+P5,3,retiers,87471359,sncf
+P5,4,ingrandes,87484360,sncf
+P5,4,boussens,87611095,sncf
+P5,4,le theil-de-bretagne,87471342,sncf
+P5,5,varades - saint-florent-le-vieil,87484386,sncf
+P5,5,janzé,87471334,sncf
+P5,6,ancenis,87481192,sncf
+P5,6,corps-nuds,87471326,sncf
+P5,7,nantes,87481002,sncf
+P5,7,saint-armel,87471318,sncf
+P5,8,vern,87471029,sncf
+P5,9,la poterie,87334508,sncf
+P5,10,rennes,87471003,sncf
+P50,1,aillevillers,87185629,sncf
+P50,2,saint-loup-sur-semouse,87185330,sncf
+P50,3,luxeuil-les-bains,87185595,sncf
+P50,4,lure,87185249,sncf
+P50,5,ronchamp,87185314,sncf
+P50,6,champagney,87185348,sncf
+P50,7,belfort-ville,87184002,sncf
+P51,1,perl gare routière,87697839,sncf
+P51,1,béthune,87342006,sncf
+P51,2,apach église,87635854,sncf
+P51,2,vis à marles,87342535,sncf
+P51,3,sierck-les-bains place morbach,87635847,sncf
+P51,3,calonne-ricouart,87342543,sncf
+P51,4,koenigsmacker metrich école,87703694,sncf
+P51,4,pernes - camblain,87342550,sncf
+P51,5,koenigsmacker centre,87635821,sncf
+P51,5,saint-pol-sur-ternoise,87342337,sncf
+P51,6,basse-ham stade,87703769,sncf
+P51,7,thionville,87191007,sncf
+P52,1,hazebrouck,87286302,sncf
+P52,1,chamonix-mont-blanc,87746784,sncf
+P52,2,steenbecque,87342295,sncf
+P52,2,les praz de chamonix,87746826,sncf
+P52,3,thiennes,87342287,sncf
+P52,3,les tines,87746834,sncf
+P52,4,berguette - isbergues,87342279,sncf
+P52,4,la joux,87746842,sncf
+P52,5,ham-en-artois,87342261,sncf
+P52,5,argentière,87746859,sncf
+P52,6,lillers,87342238,sncf
+P52,6,montroc le planet,87746867,sncf
+P52,7,chocques,87342220,sncf
+P52,7,le buet,87746883,sncf
+P52,8,fouquereuil,87342204,sncf
+P52,8,vallorcine,87746875,sncf
+P52,9,béthune,87342006,sncf
+P52,10,noeux-les-mines,87342139,sncf
+P52,11,mazingarbe,87342121,sncf
+P52,12,bully - grenay,87342105,sncf
+P52,13,liévin,87345041,sncf
+P52,14,loos-en-gohelle,87345033,sncf
+P52,15,lens,87345025,sncf
+P52,16,avion,87342584,sncf
+P52,17,vimy,87342576,sncf
+P52,18,farbus,87342527,sncf
+P52,19,bailleul-sir-berthoult,87342592,sncf
+P52,20,arras,87342014,sncf
+P53,1,arras,87342014,sncf
+P53,2,maroeuil,87342188,sncf
+P53,3,aubigny-en-artois,87342246,sncf
+P53,4,saint-pol-sur-ternoise,87342337,sncf
+P54,1,sarrebourg,87215012,sncf
+P54,1,béthune,87342006,sncf
+P54,2,berthelming,87215335,sncf
+P54,2,noeux-les-mines,87342139,sncf
+P54,3,bénestroff,87192302,sncf
+P54,3,bully - grenay,87342105,sncf
+P54,4,morhange,87192286,sncf
+P54,4,liévin,87345041,sncf
+P54,5,rémilly,87192237,sncf
+P54,5,lens,87345025,sncf
+P54,6,sanry-sur-nied,87192229,sncf
+P54,6,avion,87342584,sncf
+P54,7,courcelles-sur-nied,87192211,sncf
+P54,7,vimy,87342576,sncf
+P54,8,peltre,87192203,sncf
+P54,8,arras,87342014,sncf
+P54,9,metz,87192039,sncf
+P55,1,bourg-en-bresse,87743005,sncf
+P55,1,metz,87192039,sncf
+P55,2,ceyzériat,87743302,sncf
+P55,2,onville,87192435,sncf
+P55,3,villereversure,87743328,sncf
+P55,3,lérouville,87175240,sncf
+P55,4,simandre-sur-suran,87743336,sncf
+P55,4,bar-le-duc,87175042,sncf
+P55,5,cize - bolozon,87743344,sncf
+P55,5,revigny,87175018,sncf
+P55,6,nurieux gare,87743351,sncf
+P55,6,vitry-le-françois,87174276,sncf
+P55,7,brion - montréal-la-cluse gare,87131961,sncf
+P55,7,châlons-en-champagne,87174003,sncf
+P55,8,bellignat,87743526,sncf
+P55,9,oyonnax,87743534,sncf
+P56,1,verdun,87175778,sncf
+P56,2,étain,87175794,sncf
+P56,3,conflans - jarny,87192666,sncf
+P56,4,metz,87192039,sncf
+P57,1,metz,87192039,sncf
+P57,1,saint-denis-près-martel,87594572,sncf
+P57,2,conflans - jarny,87192666,sncf
+P57,2,puybrun,87594754,sncf
+P57,3,étain,87175794,sncf
+P57,3,bretenoux - biars,87594762,sncf
+P57,4,verdun,87175778,sncf
+P57,4,laroquebrou,87645135,sncf
+P57,5,aurillac,87645002,sncf
+P58,1,longwy,87194001,sncf
+P58,2,longuyon,87194274,sncf
+P58,3,audun-le-roman,87194357,sncf
+P58,4,hayange,87191239,sncf
+P58,5,thionville,87191007,sncf
+P6,1,blois - chambord,87574004,sncf
+P6,1,dinan,87478164,sncf
+P6,1,cholet,87484303,sncf
+P6,2,onzain - chaumont-sur-loire,87574319,sncf
+P6,2,pleudihen,87478149,sncf
+P6,2,torfou,87486894,sncf
+P6,3,limeray,87574335,sncf
+P6,3,dol-de-bretagne,87478073,sncf
+P6,3,boussay - la bruffière,87481176,sncf
+P6,4,amboise,87574343,sncf
+P6,4,pontchaillou,87471391,sncf
+P6,4,cugand,87481457,sncf
+P6,5,noizay,87574368,sncf
+P6,5,rennes,87471003,sncf
+P6,5,clisson,87481440,sncf
+P6,6,montlouis,87571273,sncf
+P6,6,nantes,87481002,sncf
+P6,7,saint-pierre-des-corps,87571240,sncf
+P6,8,tours,87571000,sncf
+P60,1,maubeuge,87295006,sncf
+P60,1,longwy,87194001,sncf
+P60,2,hautmont,87295568,sncf
+P60,2,longuyon,87194274,sncf
+P60,3,aulnoye-aymeries,87295600,sncf
+P60,3,montmédy,87194209,sncf
+P60,4,carignan,87172353,sncf
+P60,5,sedan,87172254,sncf
+P61,1,aulnoye-aymeries,87295600,sncf
+P61,2,avesnes-sur-helpe,87295733,sncf
+P61,3,sains-du-nord,87295709,sncf
+P61,4,fourmies,87295048,sncf
+P61,5,anor,87295055,sncf
+P61,6,hirson écoles,87324335,sncf
+P61,7,hirson,87295063,sncf
+P62,1,saint-quentin,87296004,sncf
+P62,1,givet,87172130,sncf
+P62,2,fresnoy-le-grand,87296293,sncf
+P62,2,vireux-molhain,87172114,sncf
+P62,3,bohain,87296269,sncf
+P62,3,haybes,87172106,sncf
+P62,4,busigny,87296244,sncf
+P62,4,fumay,87172098,sncf
+P62,5,revin,87172080,sncf
+P62,6,deville,87172064,sncf
+P62,7,monthermé,87172056,sncf
+P62,8,bogny-sur-meuse,87172049,sncf
+P62,9,nouzonville,87172023,sncf
+P62,10,charleville-mézières,87172007,sncf
+P63,1,valenciennes,87343004,sncf
+P63,2,trith-saint-léger,87343400,sncf
+P63,3,prouvy - thiant,87343418,sncf
+P63,4,denain,87343459,sncf
+P63,5,lourches,87343475,sncf
+P63,6,bouchain,87345389,sncf
+P63,7,iwuy,87345397,sncf
+P63,8,cambrai,87345520,sncf
+P65,1,saumur,87487603,sncf
+P65,1,tours,87571000,sncf
+P65,1,la roche-sur-yon,87486019,sncf
+P65,2,montreuil-bellay,87487637,sncf
+P65,2,cinq-mars-la-pile,87571836,sncf
+P65,2,la chaize-le-vicomte,87486308,sncf
+P65,3,brion-près-thouet,87487611,sncf
+P65,3,langeais,87571828,sncf
+P65,3,fougeré,87486316,sncf
+P65,4,thouars,87487009,sncf
+P65,4,port boulet,87571794,sncf
+P65,4,bournezeau,87486324,sncf
+P65,5,sainte-gemme,87344440,sncf
+P65,5,chantonnay,87486332,sncf
+P65,6,noirterre,87487231,sncf
+P65,7,bressuire,87487249,sncf
+P7,1,nevers,87696005,sncf
+P7,1,dijon,87713040,sncf
+P7,1,nîmes centre,87775007,sncf
+P7,1,landerneau,87474239,sncf
+P7,2,bourges,87576207,sncf
+P7,2,ouges,87712604,sncf
+P7,2,fons - saint-mamert,87775379,sncf
+P7,2,dirinon,87474015,sncf
+P7,3,saulon,87713628,sncf
+P7,3,saint-geniès-de-malgoirès,87775361,sncf
+P7,3,pont-de-buis,87474056,sncf
+P7,4,longecourt,87712620,sncf
+P7,4,nozières - brignon,87775353,sncf
+P7,4,châteaulin,87474791,sncf
+P7,5,aiserey,87713636,sncf
+P7,5,alès,87775288,sncf
+P7,5,quimper,87474098,sncf
+P7,6,brazey-en-plaine,87713644,sncf
+P7,6,grand-combe la pise,87775254,sncf
+P7,7,saint-jean-de-losne,87713651,sncf
+P7,7,la levade,87775247,sncf
+P7,8,chaugey,87712679,sncf
+P7,8,sainte-cécile-d'andorge,87775239,sncf
+P7,9,pagny,87713669,sncf
+P7,9,chamborigaud,87775221,sncf
+P7,10,seurre,87713677,sncf
+P7,10,génolhac,87775213,sncf
+P7,11,villefort,87775197,sncf
+P7,12,la bastide-st-laurent-les-b.,87775171,sncf
+P70,1,dunkerque,87281006,sncf
+P70,2,coudekerque-branche,87281402,sncf
+P70,3,bergues,87281105,sncf
+P70,4,esquelbecq,87281113,sncf
+P70,5,arnèke,87281121,sncf
+P70,6,cassel,87281139,sncf
+P70,7,hazebrouck,87286302,sncf
+P71,1,calais ville,87317263,sncf
+P71,2,les fontinettes,87317305,sncf
+P71,3,pont d'ardres,87281410,sncf
+P71,4,nortkerque,87287292,sncf
+P71,5,audruicq,87281428,sncf
+P71,6,ruminghem,87287300,sncf
+P71,7,watten - éperlecques,87281436,sncf
+P71,8,saint-omer,87281444,sncf
+P71,9,renescure,87281451,sncf
+P71,10,ebblinghem,87281469,sncf
+P71,11,hazebrouck,87286302,sncf
+P72,1,dunkerque,87281006,sncf
+P72,2,grande-synthe,87281311,sncf
+P72,3,bourbourg,87281279,sncf
+P72,4,gravelines,87281246,sncf
+P72,5,beau marais,87317610,sncf
+P72,6,les fontinettes,87317305,sncf
+P72,7,calais ville,87317263,sncf
+P73,1,calais ville,87317263,sncf
+P73,2,les fontinettes,87317305,sncf
+P73,3,calais - fréthun,87281071,sncf
+P73,4,marquise - rinxent,87317339,sncf
+P73,5,wimille - wimereux,87317123,sncf
+P73,6,boulogne - tintelleries,87317016,sncf
+P73,7,boulogne sur mer,87317586,sncf
+P75,1,reims,87171009,sncf
+P75,2,muizon,87171298,sncf
+P75,3,jonchery-sur-vesle,87171314,sncf
+P75,4,breuil - romain,87171322,sncf
+P75,5,magneux - courlandon,87400986,sncf
+P75,6,fismes,87171330,sncf
+P8,1,mouchard,87718833,sncf
+P8,1,orléans,87543009,sncf
+P8,1,le grau-du-roi,87775866,sncf
+P8,2,dole,87713412,sncf
+P8,2,les aubrais,87543017,sncf
+P8,2,aigues-mortes,87775858,sncf
+P8,3,cercottes,87543033,sncf
+P8,3,saint-laurent-d'aigouze,87775841,sncf
+P8,4,chevilly,87543041,sncf
+P8,4,aimargues,87775833,sncf
+P8,5,artenay,87543058,sncf
+P8,5,le cailar,87775825,sncf
+P8,6,château-gaillard,87543066,sncf
+P8,6,vauvert,87775817,sncf
+P8,7,toury,87543074,sncf
+P8,7,beauvoisin,87775809,sncf
+P8,8,générac,87775791,sncf
+P8,9,saint-césaire,87767871,sncf
+P8,10,nîmes centre,87775007,sncf
+P80,1,lille flandres,87286005,sncf
+P80,2,roubaix,87286732,sncf
+P80,3,tourcoing,87286542,sncf
+P81,1,tournai,88850010,sncf
+P81,2,froyennes,88850685,sncf
+P81,3,baisieux,87286872,sncf
+P81,4,ascq,87286864,sncf
+P81,5,lezennes,87287102,sncf
+P81,6,lille flandres,87286005,sncf
+P9,1,béziers,87781005,sncf
+P9,1,lucay-le-mâle champ de foire,87733733,sncf
+P9,1,lannion,87473223,sncf
+P9,1,le mans,87396002,sncf
+P9,2,magalas,87781666,sncf
+P9,2,luçay-le-mâle,87576363,sncf
+P9,2,plouaret trégor,87473181,sncf
+P9,2,le mans hôpital-université,87743872,sncf
+P9,3,bédarieux,87781609,sncf
+P9,3,la gauterie,87576355,sncf
+P9,3,plounérin,87473199,sncf
+P9,3,neuville,87396028,sncf
+P9,4,valençay,87576215,sncf
+P9,4,plouigneau,87474411,sncf
+P9,4,la guierche,87396036,sncf
+P9,5,valençay collège alain fournier,87766824,sncf
+P9,5,morlaix,87474338,sncf
+P9,5,montbizot,87396044,sncf
+P9,6,pleyber-christ,87474320,sncf
+P9,6,teillé,87396051,sncf
+P9,7,landivisiau,87474270,sncf
+P9,7,vivoin - beaumont,87396077,sncf
+P9,8,la roche-maurice,87474262,sncf
+P9,8,la hutte coulombiers,87396093,sncf
+P9,9,landerneau,87474239,sncf
+P9,9,alençon,87444711,sncf
+P9,10,la forest-landerneau,87474221,sncf
+P9,11,kerhuon,87474213,sncf
+P9,12,brest,87474007,sncf
+R,1,gare de lyon,470195,idfm
+R,16,melun,87682005,idfm
+R,17,bois-le-roi,87682203,idfm
+R,19,fontainebleau - avon,87682211,idfm
+R,20,thomery,87682252,idfm
+R,21,moret - veneux-les-sablons,87682278,idfm
+R,22,montigny-sur-loing,87684100,idfm
+R,23,bourron-marlotte - grez,47124,idfm
+R,24,nemours-saint-pierre,87684126,idfm
+R,25,bagneaux-sur-loing,87684191,idfm
+R,26,souppes - château-landon,47118,idfm
+R,27,dordives,87684233,idfm
+R,28,ferrières - fontenay,411488,idfm
+R,29,montargis,87684001,idfm
+R53,1,annemasse,87745497,sncf
+R53,2,chêne-bourg,85162743,sncf
+R53,3,genève-eaux-vives,85162735,sncf
+R53,4,genève-champel,85162727,sncf
+R53,5,lancy-bachet,85171421,sncf
+R53,6,lancy-pont-rouge,85161554,sncf
+R53,7,genève cornavin,85010082,sncf
+R53,8,coppet,85010231,sncf
+R53,9,nyon,85010306,sncf
+R53,10,gland,85010314,sncf
+R53,11,rolle,85010330,sncf
+R53,12,allaman,85010355,sncf
+R53,13,morges,85010371,sncf
+R53,14,renens vd,85011189,sncf
+R53,15,lausanne,85011205,sncf
+R53,16,vevey,85012005,sncf
+R53,17,montreux,85013003,sncf
+R53,18,villeneuve,87751289,sncf
+R53,19,aigle,85014001,sncf
+R53,20,bex,85014027,sncf
+R53,21,st-maurice,85014035,sncf
+TER,1,gare de lyon,470195,idfm
+TER,1,gare montparnasse,43238,idfm
+TER,1,châteaudun,87545756,idfm
+TER,2,bonneval,87545731,idfm
+TER,3,voves,87545707,idfm
+TER,4,château-thierry,87116582,idfm
+TER,4,auneau,87545657,idfm
+TER,5,dourdan,87545525,idfm
+TER,6,vernon - giverny,87415604,idfm
+TER,7,bonnières,87415893,idfm
+TER,8,rosny-sur-seine,87415885,idfm
+TER,8,la ferté-sous-jouarre,87116517,idfm
+TER,9,versailles chantiers,87393009,idfm
+TER,9,mantes-la-jolie,87381509,idfm
+TER,11,saint-quentin en yvelines,87393843,idfm
+TER,14,melun,87682005,idfm
+TER,14,dammartin - juilly - saint-mard,87271536,idfm
+TER,14,montargis,87684001,idfm
+TER,15,bois-le-roi,87682203,idfm
+TER,15,creil,87276006,idfm
+TER,15,le plessis-belleville,87271551,idfm
+TER,15,mantes-la-jolie,87381509,idfm
+TER,16,nanteuil-le-haudouin,87271577,idfm
+TER,16,chantilly - gouvieux,87276113,idfm
+TER,16,bréval,87381624,idfm
+TER,17,fontainebleau - avon,87682211,idfm
+TER,17,rambouillet,87393314,idfm
+TER,17,orry-la-ville - coye,87276279,idfm
+TER,17,bueil,87387092,idfm
+TER,18,gazeran,87393348,idfm
+TER,18,crépy-en-valois,87271593,idfm
+TER,18,évreux normandie,87387001,idfm
+TER,19,moret - veneux-les-sablons,87682278,idfm
+TER,19,épernon,87394114,idfm
+TER,19,nemours-saint-pierre,87684126,idfm
+TER,20,saint-mammès,87682294,idfm
+TER,20,maintenon,87394130,idfm
+TER,20,persan - beaumont,87276469,idfm
+TER,21,montereau,87682302,idfm
+TER,21,saint-piat,87394148,idfm
+TER,22,villeneuve-la-guyard,87683102,idfm
+TER,22,jouy,87394155,idfm
+TER,22,gare de l'est,470519,idfm
+TER,22,dreux,87393488,idfm
+TER,23,champigny-sur-yonne,87758177,idfm
+TER,23,la villette saint-prest,87394171,idfm
+TER,23,montsoult - maffliers,43168,idfm
+TER,23,gare saint-lazare,58566,idfm
+TER,24,pont-sur-yonne,87683136,idfm
+TER,24,chartres,87394007,idfm
+TER,25,sens,87683003,idfm
+TER,26,étigny - véron,87683201,idfm
+TER,27,villeneuve-sur-yonne,87683219,idfm
+TER,27,gare d'austerlitz,43072,idfm
+TER,28,saint-julien du sault,87683227,idfm
+TER,29,joigny,87683243,idfm
+TER,30,laroche - migennes,87683268,idfm
+TER,32,gare du nord,87271007,idfm
+TER,39,paris-bercy bourgogne - pays d'auvergne,479035,idfm
+U,1,la défense,87382218,idfm
+U,2,puteaux,87382382,idfm
+U,3,suresnes mont valérien,43205,idfm
+U,5,saint-cloud,43196,idfm
+U,6,sèvres - ville-d'avray,47767,idfm
+U,7,chaville rive droite,43241,idfm
+U,8,versailles chantiers,87393009,idfm
+U,9,saint-cyr,46990,idfm
+U,10,saint-quentin en yvelines,87393843,idfm
+U,11,trappes,87393835,idfm
+U,12,la verrière,87393256,idfm
+V,1,massy - palaiseau,58774,idfm
+V,2,igny,87393561,idfm
+V,3,bièvres,87393546,idfm
+V,4,vauboyen,87393538,idfm
+V,5,jouy-en-josas,87393512,idfm
+V,6,petit jouy les loges,57674,idfm
+V,7,versailles chantiers,87393009,idfm
