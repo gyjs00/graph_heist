@@ -13,140 +13,92 @@
     * Juba Cochran
 
 ---
+# Graph Heist — Graph-Based Transit Optimization
 
-## Optimizing a Louvre Heist Escape
+## Project Overview
 
-**Finding Best Heist Route From Louvre**
+Graph Heist models French national rail and metro networks as a unified graph to compute optimal escape routes from the Louvre using shortest-path algorithms.
 
----
+The project transforms messy, real-world transit datasets into a structured graph model and evaluates routing tradeoffs under different optimization objectives (distance vs. travel time).
 
-## 1. Repo navigation & context
-We took two approaches to solve this question, and then consolidated them. Here is how to navigate our repo:
-
-**Consolidated Approach**
-- **code/Merge_Datasets.ipynb** merges the two approaches into a combined dataset
-- **code/Shortest_Paths_on_Merge.ipynb** contains the shortest paths algorithms run on the combined datasets
-
-**Distance-Focused SNCF Approach**
-- **code/load_clean.ipynb** loads and cleans the raw SNCF dataset
-- **code/juba_research_stations_lines.ipynb** contains the data loading, feature engineering, and shortest paths, degree centrality, betweenness centrality, and Dijkstra/A* algorithms run on _only_ the SNCF dataset
-- **EntityRelationshipDiagram.mmd** is the Mermaid file that creates the ERD.
-- **EntityRelationshipDiagram.png** is the ERD for the SNCF-only dataset.
-
-**Time/Sequence/Geodesic Distance-Focused SNCF-Metro Approach**
-- **code/metro_national_1st_attempt/** contains a folder with code, data, and exercise subdirectories for the first attempt at creating CSVs that aligned with the optional coding exercise
-- **code/metro_national_1st_attempt/** contains a folder with code, data, and exercise subdirectories for the second attempt at creating CSVs that aligned with the optional coding exercise. This attempt adds stop_id primary keys and is what was ultimately used for the combined approach.
-
-
-## 2. Repository & Branch Policy
-
-GitHub repo:  
-`https://github.com/mids-w205/project-3-jubacochran-uc-berkeley`
-
-**Important:**
-
-- All work happens on the **`project`** branch.
-- **Do NOT commit to `main`** (per course instructions).
-- We've agreed to do the following:
-  1. Pull the latest `project` branch.
-  2. Create a short-lived **feature branch** from `project`.
-  3. Please Do work on that feature branch.
-  4. Pull requests are welcome. For major changes, please open an pull request first to discuss what you're adding.
+The system was containerized with Docker, deployed on AWS EC2, and implemented using Neo4j for graph storage and querying.
 
 ---
 
-## 3. One-Time Setup Per Machine
+## Dataset
 
-You need three tools on every machine:
+**Sources:** SNCF national rail + Paris metro datasets  
+**Scope:** France transit network  
 
-- Git  
-- Git LFS  
-- `uv` (Python environment / dependency manager)
+**Entities:**
+- Stations (nodes)
+- Travel connections (edges)
+- Distance and travel time weights
 
-## Instructions for w205 aws instance
+Key feature engineering:
+- Stable `stop_id` primary keys  
+- Deduplicated and normalized station names  
+- Structured edge tables for graph ingestion  
 
---From your home directory:(not in the jupyter notebook terminal)
+---
 
-```bash
-cd ~
-uname -m        # should print: x86_64
+## Methods
 
-# Download Git LFS binary tarball
-curl -LO https://github.com/git-lfs/git-lfs/releases/download/v3.5.1/git-lfs-linux-amd64-v3.5.1.tar.gz
+### Data Engineering
+- Cleaned inconsistent station names and identifiers  
+- Removed duplicates and invalid records  
+- Designed relational schema (stations, lines, travel_times)  
+- Formalized structure using an ERD  
 
-# Unpack
-tar -xzf git-lfs-linux-amd64-v3.5.1.tar.gz
-cd git-lfs-3.5.1
+### Graph Modeling (Neo4j)
+- Modeled stations as nodes  
+- Modeled connections as weighted relationships  
+- Built and queried the graph using Cypher  
+- Applied shortest-path algorithms directly within the graph database  
 
-# Install (needs sudo on the course VM)
-sudo ./install.sh
+### Algorithms
+- Dijkstra’s algorithm  
+- A* search  
+- Network centrality metrics to identify high-importance hubs  
 
-# Verify Git LFS is on PATH
-command -v git-lfs
-git lfs version
+---
 
-# Initialize LFS for this user
-git lfs install
+## Infrastructure
 
-#UV instuction block
-cd ~
+- Docker containerized environment for reproducibility  
+- Deployed and executed on AWS EC2  
+- Neo4j graph database for storage and path computation  
+- Dependency management via `pyproject.toml` and lockfile  
 
-# Install uv
-curl -LsSf https://astral.sh/uv/install.sh | sh
+This architecture ensured consistent environments across collaborators and scalable graph computations in the cloud.
 
-# Reload shell so uv is on PATH
-exec $SHELL
+---
 
-# Verify
-uv --version
+## Results
 
-# Repo install block
+- Built a fully merged, queryable transit graph in Neo4j  
+- Demonstrated routing differences under multiple weighting schemes  
+- Identified high-centrality transit hubs  
+- Delivered a reproducible, cloud-deployable graph analytics pipeline  
 
-cd ~/user/projects
-git clone https://github.com/mids-w205/project-3-jubacochran-uc-berkeley.git
+---
 
-cd project-3-jubacochran-uc-berkeley
+## Tools & Technologies
 
-# IMPORTANT: use the project branch
-git checkout project
+**Language:** Python  
+**Database:** Neo4j  
+**Libraries:** pandas, numpy  
+**Concepts:** Graph theory, shortest-path algorithms, entity resolution, schema design  
+**Infrastructure:** Docker, AWS EC2  
+**Query Language:** Cypher  
 
-#Enable lfs for the repo instance
+---
 
-git lfs install
-git lfs ls-files    # should list tracked large files (e.g., data/raw/)
+## Next Steps
 
-# Create python env with uv
-
-uv sync
-```
-
-### Instructions for mac
-
-```bash
-brew install git git-lfs uv
-
-git --version
-git lfs version
-uv --version
-
-git lfs install
-
-# ---------------------------
-# Clone repo & switch to project branch
-
-cd ~/projects  # or wherever you keep code
-git clone https://github.com/mids-w205/project-3-jubacochran-uc-berkeley.git
-cd project-3-jubacochran-uc-berkeley
-
-git checkout project
-
-# ---------------------------
-# Sync Python env with uv
-
-uv sync
-
-```
-
+- Add real-time schedule-based routing  
+- Integrate visualization dashboard  
+- Scale to additional transit networks  
 
 
 
