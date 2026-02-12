@@ -85,8 +85,8 @@ This architecture ensured consistent environments across collaborators and scala
 
 ## Tools & Technologies
 
-**Language:** Python  
-**Database:** Neo4j  
+**Language:** Python, SQL, Cypher  
+**Database:** Postgres, Neo4j  
 **Libraries:** pandas, numpy  
 **Concepts:** Graph theory, shortest-path algorithms, entity resolution, schema design  
 **Infrastructure:** Docker, AWS EC2  
